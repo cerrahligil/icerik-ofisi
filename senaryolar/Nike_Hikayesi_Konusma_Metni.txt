@@ -7,7 +7,7 @@ Selam yok, giriş yok. Kayıt başlayınca 5 sn sus, sonra direkt kancayla gir.
 ---------------------------------------------------------------
 KANCA: 3 SEÇENEK (birini seç)
 ---------------------------------------------------------------
-[A - ÖNERİLEN] Çelişki
+[A - SEÇİLDİ ✅] Çelişki
 "Nike'ın kurucusu, Nike'ı kurduktan sonra 5 yıl daha muhasebeci olarak çalıştı."
 
 [B] Şaşırtıcı rakam
