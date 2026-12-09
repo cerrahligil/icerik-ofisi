@@ -14,8 +14,8 @@ KANCA: 3 SEÇENEK (birini seç)
 "Nike'ın logosu 35 dolara çizildi. Ama asıl şaşırtıcı olan bu değil."
 (B'yi seçersen hemen ardından A cümlesini söyle.)
 
-[C] Yanlış inanç
-"'Önce istifa et, sonra işini kur' diyenler, Nike'ın hikâyesini bilmiyor."
+[C] Merak
+"Dünyanın en büyük spor markası, bir arabanın bagajında başladı."
 
 Neden A? İlk cümlede çelişki var: dünyanın en büyük spor markası ve
 "muhasebeci" yan yana geliyor. Vardiyalı çalışan izleyici de kendini
