@@ -28,7 +28,7 @@ KAMERAYA OKUNACAK METİN (v5 - Ferhat'ın düzeltmeleriyle)
 Nike'ın kurucusu, Nike'ı kurduktan sonra 5 yıl daha muhasebeci olarak çalıştı.
 
 Ve bence Nike'ı Nike yapan, bu 5 yılda yaptığı 3 şeydi.
-Üçüncüsü, en sık duyduğumuz tavsiyenin tam tersi.
+Üçüncüsü ise bence hepsinden önemli.
 
 1964 yılında, üniversitedeki koşu antrenörüyle 500'er dolar koyup ortak oldular.
 Ayakkabıları yarışlarda, arabasının bagajından satıyordu.
@@ -44,8 +44,6 @@ Birincisi, evini maaşıyla geçindirdi. Yani maaşı, işinin ilk yatırımcıs
 İstifa kararını heyecanla değil, rakamlarla verdi.
 İş onu geçindirecek hale gelene kadar bekledi.
 
-Oysa en sık duyduğumuz tavsiye tam tersidir: "Önce istifa et, sonra başla."
-
 Bugün herkes Nike'ı dünyanın en büyük spor markası olarak biliyor.
 Ama o, bir muhasebecinin akşam işi olarak başladı.
 
@@ -55,14 +53,16 @@ Ama o, bir muhasebecinin akşam işi olarak başladı.
 Döngü: Son cümle ("bir muhasebecinin akşam işi") kancaya
 ("5 yıl daha muhasebeci olarak çalıştı") bağlanıyor.
 Çıkarılanlar: "Ben de 3 yıldır vardiyamı bırakmadan...",
-"İstifa etmek cesaret ister / akıl ister" (klişe bulundu).
+"İstifa etmek cesaret ister / akıl ister" (klişe bulundu),
+"önce istifa, sonra plan" karşılaştırması (Ferhat ve ekibi kimseye
+işini bırakmayı önermez; yanlış algı yaratmasın).
 
 
 ---------------------------------------------------------------
 VİRAL PUAN
 ---------------------------------------------------------------
 Kanca gücü .................. 5  (marka + "muhasebeci" çelişkisi)
-Merak / açık döngü .......... 4  ("üçüncüsü, en sık duyulan tavsiyenin tam tersi")
+Merak / açık döngü .......... 4  ("üçüncüsü hepsinden önemli" → sona saklandı)
 Özdeşleşme .................. 4  (işini bırakamayan herkes)
 Kaydetme / paylaşma ......... 5  (3 şey + alıntılanacak son cümle)
 Döngü sonu .................. 5  ("bir muhasebecinin akşam işi" → kanca)
