@@ -67,6 +67,8 @@ Her senaryonun altına 1-5 arası puan yaz. Ortalama 4'ün altındaysa senaryoyu
 ## Kurallar
 - Kısa cümleler kur, konuşma dili kullan. Duraklamaları parantez içinde yaz: "(1 sn dur)".
 - Kazanç ve sağlık vaadi yok. Ürün övgüsü yok.
+- "Biz" / "çoğumuz" diyerek istifa etmeyi, işi bırakmayı ya da riskli bir davranışı Ferhat'a veya ekibine mal etme. Ferhat kimseye işini bırakmayı önermez. Yanlış davranışı "en sık duyulan tavsiye" ya da "yaygın bir inanış" olarak anlat.
+- Ferhat'ın kişisel cümlelerini ("Ben de 3 yıldır...") ve klişe sözleri ("İstifa etmek cesaret ister...") kendisi istemedikçe ekleme.
 - Reklam senaryosunda şunlar yok: İskenderun, fabrika, vardiya, Herbalife, PLAN. Bkz. `senaryolar/Reklam_Videosu_Senaryo.txt`.
 
 ## Çıktı dosyası
