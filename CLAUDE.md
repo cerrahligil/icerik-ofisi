@@ -18,6 +18,13 @@ Bu depo Ferhat'ın kişisel marka içerik ofisidir. Claude burada planlamacı, s
 | `OFİS: reklam` + video | Reklam videosunu kurgula (40 ve 20 sn sürümleri), reklam metinlerini hazırla. Bilgisayar bağlıysa kampanyayı `reklam-kur` ile limit içinde kur. |
 | `DUR` | Tüm aktif reklamları duraklat. Paylaşım planlarına dokunma. |
 
+**Her senaryo viral potansiyelli olmalı.** Kurallar `senaryo-yaz` skill'inde:
+- 3 kanca seçeneği
+- açık döngü
+- kaydetme/paylaşma sebebi
+- döngü sonu
+- viral puanı ≥ 4
+
 ## Ön onaylı reklam limiti
 Ferhat değiştirmedikçe geçerlidir.
 - Yalnızca **reklam videosu** için geçerli. Diğer videolar organik kalır.

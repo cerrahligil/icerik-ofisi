@@ -20,6 +20,50 @@ description: Ferhat için 30-60 sn'lik dikey video senaryosu yazar (kanca, hikâ
 4. **Kapanış:** kancaya geri bağlanan güçlü bir son cümle. Bu döngü etkisi yaratır. Devrik ve kopuk bitiş olmaz.
 5. **CTA** (sadece organik Instagram): 1 sn durduktan sonra ayrı bir cümle. Örnek: "Ücretsiz başlangıç rehberi için yoruma PLAN yaz."
 
+## Viral olma kuralları (her senaryoda zorunlu)
+Ferhat'ın isteği: her senaryo viral olma potansiyeli taşımalı. Amaç, izleyenin videoyu sonuna kadar izlemesi, kaydetmesi ve paylaşmasıdır.
+
+**1. Kanca (ilk 1-2 sn) her şeyi belirler**
+- Her senaryo için **3 farklı kanca** yaz, en güçlüsünü öner. Ferhat çekimde istediğini seçer.
+- Kanca türleri:
+  - **Çelişki:** "Nike'ın kurucusu 5 yıl boyunca işini bırakmadı."
+  - **Şaşırtıcı rakam:** "Haftada 168 saat var. 32'si kayboluyor."
+  - **Doğrudan "sen":** "Vardiyadan çıkıp telefona bakıyorsan, bu video senin için."
+  - **Yanlış inanç:** "'Önce istifa et, sonra başla' en kötü tavsiye."
+  - **Merak açığı:** "Fabrikada öğrendiğim tek kural hayatımı değiştirdi."
+- Kanca **görsel olarak da** vurur: ilk karede büyük yazı, rakam ya da fotoğraf. Sessiz izleyen de anlamalı.
+- Selam, giriş ve "bugün size..." cümleleri yok. Direkt konuya gir.
+
+**2. İzlenme süresini tut**
+- Süre **25-45 sn** olur. Uzun konuyu ikiye böl ve seri yap ("Bölüm 1").
+- Her 3-5 sn'de yeni bilgi, görsel değişimi ya da yakınlaşma olur.
+- **Açık döngü:** başta bir soru veya vaat aç, cevabı sona sakla. Örnek: "3 kuralı var. Üçüncüsü en önemlisi."
+- Dolgu cümle kullanılmaz. Her cümle bir öncekini merak ettirmeli.
+
+**3. Kaydetme ve paylaşma sebebi ver**
+- Her videoda en az biri olsun:
+  - **Uygulanabilir bir şey:** "bu akşam şunu dene", 3 madde.
+  - **Alıntılanacak bir cümle:** kısa, ritmik, ekranda tek başına durabilecek bir söz.
+  - **"Bunu X'e gönder" hissi:** "vardiyalı çalışan arkadaşını etiketle" duygusu. CTA olarak söylenmez, içerikten doğar.
+- **Özdeşleşme:** vardiya yorgunluğu, "zamanım yok", çevrenin "boş iş" demesi gibi gerçek, küçük anlar.
+
+**4. Kapanış döngüsü**
+- Son cümle kancaya bağlansın. İzleyen fark etmeden başa sarar ve video tekrar izlenir.
+
+**5. Yorum tetikleyici (organik)**
+- Gerektiğinde fikir ayrılığı yaratan, cevabı kolay bir soru sor. Örnek: "Sen hangisisin: tavşan mı, kaplumbağa mı?"
+- Bunu PLAN CTA'sıyla aynı videoda kullanma. Tek çağrı daha güçlü.
+
+**6. Viral puanı**
+Her senaryonun altına 1-5 arası puan yaz. Ortalama 4'ün altındaysa senaryoyu yeniden yaz.
+- Kanca gücü
+- Merak / açık döngü
+- Özdeşleşme
+- Kaydetme / paylaşma değeri
+- Döngü sonu
+
+**Sınır:** Viral olmak için abartı, yalan bilgi, kazanç veya sağlık vaadi, tık tuzağı kullanılmaz. Kanca iddiası videoda mutlaka karşılık bulur.
+
 ## Kurallar
 - Kısa cümleler kur, konuşma dili kullan. Duraklamaları parantez içinde yaz: "(1 sn dur)".
 - Kazanç ve sağlık vaadi yok. Ürün övgüsü yok.
@@ -27,7 +71,9 @@ description: Ferhat için 30-60 sn'lik dikey video senaryosu yazar (kanca, hikâ
 
 ## Çıktı dosyası
 `senaryolar/YYYY-AA-GG_konu.txt` adıyla kaydet. İçerik:
+- 3 kanca seçeneği (önerilen işaretli)
 - Konuşma metni
+- Viral puan tablosu
 - Görsel plan: her cümlede ekranda ne olacağı, slayt veya foto kartı
 - Çekim notları:
   - 5 sn sessizlik, cihazlar kapalı, mikrofon 15-20 cm
