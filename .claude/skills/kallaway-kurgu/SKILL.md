@@ -1,0 +1,52 @@
+---
+name: kallaway-kurgu
+description: Konuşma videosunu Kallaway tarzında kurgular. Yakın çekim ve bölünmüş ekran dönüşümlü kullanılır, kelime kelime altyazı, slayt veya gerçek fotoğraf kartları, SFX ve renk notu eklenir, Instagram güvenli alanlarına uyulur. Instagram (CTA'lı) ve YouTube Shorts (CTA'sız) sürümlerini üretir.
+---
+# Kallaway kurgu hattı
+
+Referans: `ornek_proje/` (Kaplumbağa ve Tavşan), `belgeler/Kurgu_Stili_ve_Cekim_Notlari.txt`.
+
+## Adımlar
+1. **Proje klasörü** aç: `proje/<video_adi>/`. Ham video repoya girmez.
+2. **Ses:** `ugultu-temizle` skill'i ile `ses_temiz.wav` üret.
+3. **Transkript:** `python3 araclar/transkript.py ses_temiz.wav words.json`.
+   - Kelimeleri senaryo metniyle karşılaştır, yanlış yazılanları düzelt.
+   - Vurgulanacak anahtar kelimeleri seç. Bunlar kırmızı kutuda gösterilir.
+4. **Sahne planı** `scenes.json`:
+   - Her satır `[başla, bitir, "split"|"face", "slayt_adi"]` biçiminde olur.
+   - Konu değişince split'e geç, vurgulu cümlede face'e dön.
+5. **Slaytlar:**
+   - `araclar/gfx_sablon.html` dosyasını projeye `gfx.html` olarak kopyala. `InstrumentSerif-Italic.ttf` dosyasını da yanına koy.
+   - Her slayt için `render(sahne, t)` fonksiyonunu yaz.
+   - Stil: açık zemin veya koyu zemin; kalın başlık ile italik el yazısı karışık; kırmızı vurgu kutusu.
+   - Hikâye videolarında gerçek fotoğraf kartları kullan (`gorsel-bul`). Fotoğraflar kareli kâğıt zemin üzerinde durur, yıl etiketleri ve not kartları eklenir.
+   - Test: `node gshot.js sahne@saniye`.
+   - Tüm kareler: `node gshot.js all [sahne...]`. HTML her değiştiğinde yeniden çalıştır.
+6. **SFX:** `sfx.py` dosyasını projeye kopyala ve zamanları güncelle: kesme→whoosh, etiket→pop, kart→klik, hedef/CTA→ding, punch-in→thump. Sonra `ses_temiz.wav` ve `sfx.wav` dosyalarını `amix normalize=0` ve `alimiter` ile `mix.wav` olarak birleştir.
+7. **Birleştir:** `PROJE=. KAYNAK=<ham_video> SES=mix.wav python3 araclar/comp.py cikti.mp4`.
+   - Önizleme: `... comp.py x 5.0 12.3` komutu `pv_*.jpg` üretir.
+   - `python3 araclar/safe.py pv_*.jpg` ile güvenli alanları kontrol et.
+
+## Sabitler
+- **Güvenli alan (1080x1920):**
+  - Üst 0–200 boş kalır.
+  - Alt y≥1590 boş kalır.
+  - Sağ x≥960, y 1170–1590 boş kalır.
+- **Split düzeni:**
+  - Slayt y 200–930 arasında (`.inner` sarmalayıcı: `translateY(100px) scale(.72)`).
+  - Kart x80, y960, 920x935, köşe yarıçapı 40. Altyazı y1525'te.
+- **Face düzeni:** zoom 1.30 (punch-in 1.48), fy .36, altyazı y1330'da.
+- **Renk notu G:**
+  ```
+  eq=contrast=1.06:saturation=1.25:gamma=1.02,selectivecolor=greens=0.3 -0.18 0.22 0:cyans=0.18 -0.12 0.06 0,vibrance=intensity=0.15
+  ```
+- **Çıktı:** libx264 crf18 yuv420p, AAC 256k, `+faststart`, 30 fps.
+
+## İki sürüm
+- **Instagram:** tam video, "Yoruma PLAN yaz" CTA'sı ile.
+- **YouTube Shorts:** CTA cümlesinden önceki 1 sn'lik durakta kes, son 0.24 sn'de `afade` uygula, CTA slaytını çıkar.
+  - Kapanış ibaresi "@ferhat.cerrahligil · Bağımsız Herbalife Distribütörü" iki sürümde de kalır.
+
+## Teslim
+- `<Konu>_Instagram.mp4` ve `<Konu>_YouTube_Shorts.mp4`.
+- Güvenli alan önizleme karesini Ferhat'a gönder.

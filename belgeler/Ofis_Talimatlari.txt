@@ -1,0 +1,74 @@
+İÇERİK OFİSİ: TEK KOMUT
+=======================
+
+KOMUT: "OFİS"
+-------------
+Senin tek işin video çekmek. Gerisini bu komutla ben yaparım.
+
+A) "OFİS" + VİDEO gönderirsen
+1. Ses: uğultu temizliği (videonun başındaki 5 sn sessizlikten), net ses, -15 LUFS.
+2. Kurgu (Kallaway stili):
+   - Yakın çekim ve bölünmüş ekran sırayla
+   - Kelime kelime altyazı
+   - Slaytlar veya gerçek fotoğraf kartları
+   - Ses efektleri
+   - Instagram güvenli alanları
+3. İki sürüm:
+   - Instagram: CTA'lı
+   - YouTube Shorts: CTA'sız
+4. Reels kapağı. Ayrıca profil ızgarası önizlemesi.
+5. Metinler:
+   - Instagram açıklaması ve sabit yorum
+   - YouTube başlığı ve açıklaması
+   - "Bağımsız Herbalife Distribütörü" ibaresi
+6. Denetim: kazanç ve sağlık vaadi yok, logo yok, telifli müzik yok, ibare var.
+7. Bilgisayar bağlıysa:
+   - Instagram ve Facebook paylaşımını Meta Business Suite'te en uygun saate planlarım.
+   - ManyChat "PLAN" tetikleyicisini kontrol ederim.
+   - Reklam SADECE "OFİS: reklam" ile gelen reklam videosu için kurulur.
+     Aşağıdaki ön onaylı limit içinde yayına alırım.
+8. Bir sonraki videonun senaryosu: çekim notları ve görsel planıyla birlikte hazır olarak gelir.
+9. Sonunda kısa bir özet gönderirim:
+   - Ne yapıldı
+   - Paylaşım ne zaman çıkacak
+   - Reklam bütçesi
+   - Sıradaki çekim
+
+B) Sadece "OFİS" yazarsan (video yok)
+- Sıradaki videonun senaryosunu hazırlarım.
+- "OFİS: <konu>" yazarsan o konuda hazırlarım.
+- "OFİS: hafta" yazarsan haftanın 5 senaryosunu hazırlarım.
+
+
+ÖN ONAYLI REKLAM LİMİTİ (sen değiştirmedikçe geçerli)
+-----------------------------------------------------
+- Sadece reklam videosu için ("Reklam_Videosu_Senaryo.txt").
+- Diğer videolar organik paylaşılır, onlara reklam verilmez.
+- Limit: en fazla günde 550 TL, 5 gün (toplam en fazla 2.750 TL).
+- Hedefleme: İskenderun +30 km, "Reklam_Kampanyasi_Iskenderun.txt" planı.
+- Reklam videosu CTA'sız, kazanç vaadi ve ekip daveti olmadan çekilir (Meta MLM kuralı).
+- Bu limitin dışındaki her harcama için önce sana sorarım:
+  - daha yüksek bütçe
+  - daha uzun süre
+  - yeni bölge
+  - aynı anda birden fazla kampanya
+- Limiti değiştirmek için yaz, örnek: "Reklam limiti günde 400 TL, 7 gün".
+
+
+ACİL DURDURMA: "DUR"
+--------------------
+Tüm aktif reklamları duraklatırım. Paylaşım planlarına dokunmam.
+
+
+HER ZAMAN SENDE KALANLAR
+------------------------
+- Şifreler, doğrulama kodları ve ödeme bilgileri
+- Paket yükseltme (örneğin ManyChat Pro)
+- Bilgisayarın açık olması: Claude uygulaması ve Chrome açık, uyku modu kapalı
+
+
+ŞU AN NE ÇALIŞIYOR?
+-------------------
+- Şimdi çalışanlar: senaryo, kurgu, iki sürüm, kapak, metinler.
+- Bilgisayar kurulumundan sonra çalışacaklar: paylaşım planlama, reklam, ManyChat.
+- GitHub kurulumundan sonra: bu kurallar her yeni sohbette de geçerli olur (CLAUDE.md).

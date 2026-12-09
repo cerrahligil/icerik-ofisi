@@ -1,0 +1,140 @@
+REKLAM KAMPANYASI: İSKENDERUN VE ÇEVRESİ (MANUEL HEDEFLEME)
+==========================================================
+Süre: 5 gün
+Bütçe: günde 550 TL, toplam yaklaşık 2.750 TL
+Amaç: Bölgendeki doğru kişilere videolarını izletmek, seni tanıyan "ılık" bir kitle oluşturmak ve bu kitleyi profiline getirmek.
+- Reklam videosu: "Reklam_Videosu_Senaryo.txt" ile çekilecek video. Aynı çekimden 40 sn ve 20 sn olmak üzere 2 sürüm hazırlanacak.
+- "Yoruma PLAN yaz" ve ekip konuşması organik paylaşımlarda ve DM'de kalır. Bunun nedeni Meta'nın MLM kuralı.
+- Not: Meta arayüzündeki menü adları bazen farklı olabilir. Bulamadığın bir seçenek olursa ekran görüntüsü at.
+
+
+ADIM 0: İLIK KİTLELERİ OLUŞTUR (reklamdan önce, 5 dk)
+----------------------------------------------------
+Reklam Yöneticisi > Hedef Kitleler > Hedef kitle oluştur > Özel hedef kitle:
+
+1) "IG Etkileşim 365"
+   Kaynak: Instagram hesabı (@ferhat.cerrahligil)
+   Olay: "Bu profille etkileşim kuran herkes"
+   Süre: 365 gün
+
+2) "Video İzleyen %50 - 60g"
+   Kaynak: Video
+   Olay: "Videonuzun en az %50'sini izleyen kişiler"
+   Videolar: Instagram'daki tüm Reels videolarını seç
+   Süre: 60 gün
+
+3) "DM Atanlar 365"
+   Kaynak: Instagram hesabı
+   Olay: "Hesabınıza mesaj gönderen herkes"
+   Süre: 365 gün
+   (Bunu hariç tutmak için kullanacağız: zaten konuştuğun kişilere tekrar para harcamayalım.)
+
+
+KAMPANYA AYARI
+--------------
+Reklam Yöneticisi > Oluştur
+- Kampanya hedefi: ETKİLEŞİM
+- Kampanya adı: "Iskenderun | Kaplumbaga | Aralik"
+- Advantage+ kampanya bütçesi: KAPALI (bütçeyi reklam setlerinde biz belirleyeceğiz)
+
+
+REKLAM SETİ A: "ILIK – Seni tanıyanlar"   (günlük 150 TL)
+--------------------------------------------------------
+- Dönüşüm konumu: Instagram profili  (optimizasyon: Instagram profil ziyaretleri)
+- Hedef kitle:
+  - "Orijinal hedef kitle seçeneklerini kullan" seçeneğine tıkla. Advantage+ hedef kitleyi KAPAT.
+  - Özel hedef kitleler: "IG Etkileşim 365" + "Video İzleyen %50 - 60g"
+  - Hariç tut: "DM Atanlar 365"
+- Konum: İskenderun, +30 km yarıçap (Arsuz, Dörtyol, Payas ve Belen'i kapsar)
+  - "Bu konumda yaşayan veya yakın zamanda bulunmuş kişiler" seç.
+- Yaş: 22-50 | Cinsiyet: Tümü | Dil: Türkçe
+- Yerleşimler: Manuel yerleşimler
+  - Instagram Reels
+  - Instagram Akış
+  - Instagram Keşfet
+  - Facebook'u kapat
+- Not: Ilık kitle küçükse (1.000 kişinin altı) Meta harcamayı bitiremeyebilir. O zaman kalan bütçe otomatik olarak harcanmaz. 3. günde B setine kaydırırız.
+
+
+REKLAM SETİ B: "SOĞUK → ILIK – İlgi alanları"   (günlük 400 TL)
+-------------------------------------------------------------
+Bu set bölgede seni henüz tanımayan, ama ilgi alanları uyan kişilere videoyu izletir. İzleyenler 2. günden itibaren otomatik olarak "Video İzleyen %50" kitlesine düşer ve ılık hale gelir.
+
+- Performans hedefi: ThruPlay (videonun 15 sn'sini veya tamamını izleyenler)
+- Hedef kitle:
+  - Orijinal hedef kitle seçenekleri. Advantage+ hedef kitle KAPALI.
+  - Ayrıntılı hedefleme genişletme seçeneği çıkarsa (Advantage+ ayrıntılı hedefleme) KAPALI tut. Bazı hedeflerde Meta bunu zorunlu açık bırakıyor; öyleyse sorun değil.
+- Konum: İskenderun +30 km (A ile aynı)
+- Yaş: 22-45 | Dil: Türkçe
+- Hariç tut: "IG Etkileşim 365" (zaten tanıyanlar A setinde)
+- İlgi alanları (arama kutusuna yaz, çıkanları ekle; aralarında "VEYA" ilişkisi olur):
+  - Girişimcilik
+  - Küçük işletme
+  - Kişisel gelişim
+  - Motivasyon
+  - Verimlilik
+  - Zaman yönetimi
+  - Kitap okuma / Kişisel gelişim kitapları
+  - Fiziksel fitness
+  - Sağlıklı beslenme
+  - Spor salonu / Vücut geliştirme
+  - Davranış: "Küçük işletme sahipleri" (Davranışlar altında çıkarsa)
+  - "Ek gelir", "pasif gelir", "MLM" gibi ilgi alanlarını KULLANMA. Hem politika riski taşırlar hem de yanlış kitle getirirler.
+- Yerleşimler: Instagram Reels, Instagram Akış, Instagram Keşfet, Facebook Reels
+  - Bölgede Facebook kullanan yetişkinler de var. İzlenme ucuzlar.
+
+
+REKLAM (her iki sette de aynı)
+------------------------------
+- Kimlik: Instagram hesabı @ferhat.cerrahligil
+- Reklam kurulumu: "Mevcut gönderiyi kullan" ile organik paylaşılmış reklam videosunu seç.
+  - Alternatif: dosyayı doğrudan yükle.
+  - B setinde 40 sn ve 20 sn sürümleri 2 ayrı reklam olarak eklenir; Meta iyi olana ağırlık verir.
+- Birincil metin:
+  "Haftada 168 saat var. Çoğumuz sadece 45'ini işe veriyoruz ama yine de 'zamanım yok' diyoruz. ⏳
+  Geriye her hafta 32 saat kalıyor. Ben bunun 14'ünü geri aldım: günde 2 saat.
+  O saatlerde neler yaptığımı burada paylaşıyorum."
+- Başlık (istenirse): "Sorun zaman değil. O saatleri kimin yönettiği."
+- Not: Reklam metninde Herbalife geçmiyor, çünkü reklam işten veya üründen bahsetmiyor.
+  Ama Instagram biyografinde "Bağımsız Herbalife Distribütörü" ibaresi kalmalı.
+  Profile gelen herkes bunu orada görür.
+- Reklam metninde KULLANMA:
+  - kazanç / para / ek gelir / "patronun ol" / "finansal özgürlük"
+  - kilo, sağlık vaadi, önce-sonra
+  - "ekibime katıl"
+
+
+5 GÜNLÜK TAKVİM
+---------------
+1. gün (başlangıç):
+- A: 150 TL, B: 400 TL.
+- Hiçbir şeye dokunma. Meta ilk 48 saat öğrenme aşamasında.
+
+2. gün:
+- Sadece bak, değiştirme.
+- Yorumlara 1 saat içinde cevap ver; Meta bunu ödüllendirir.
+
+3. gün (karar günü). Şunlara bak:
+- B: ThruPlay başı maliyet ve "%50 izlenme" sayısı
+- A: profil ziyareti başı maliyet ve yeni takipçi sayısı (Instagram > Profesyonel panel)
+- Kararlar:
+  - A bütçeyi harcayamıyorsa A'yı 100 TL'ye indir, B'yi 450 TL'ye çıkar.
+  - Sıklık (Frekans) 3'ü geçtiyse aynı kişiler videoyu çok görüyor demektir. İkinci bir video ekle (Nike videosu hazırsa o).
+- B'den gelen izleyiciler artık "Video İzleyen %50" kitlesinde, yani A otomatik olarak büyüyor.
+
+4.-5. gün:
+- Bütçeyi A'ya (ılık) kaydır: A 300 TL, B 250 TL.
+- Artık seni bir kez izlemiş insanlara profil ziyareti reklamı gidiyor. Asıl takipçiyi buradan kazanırsın.
+
+5. günün sonunda bana şunların ekran görüntüsünü at, sonuçları birlikte yorumlayalım:
+- Reklam Yöneticisi sütunları: Harcanan tutar, Erişim, Frekans, ThruPlay, ThruPlay başı maliyet, Profil ziyaretleri, Profil ziyareti başı maliyet
+- Instagram panelinde son 7 günün takipçi artışı
+
+
+KÜÇÜK İPUÇLARI
+--------------
+- Reklam süresince her gün 1 organik Reels paylaş ("Yoruma PLAN yaz" CTA'lı olanlar burada).
+  Reklamla gelen takipçiler bunları görür ve PLAN yazanlar ManyChat'e düşer.
+- Profilinin ilk 3 sabit gönderisi ve biyografin hazır olsun. Profil ziyareti, profil iyi görünürse takibe dönüşür.
+- Reklam reddedilirse itiraz etmeden önce bana yaz. Metni birlikte düzeltelim; arka arkaya itirazlar hesabı riske sokabilir.
+- Reklamdan önce sponsoruna veya Herbalife Türkiye'ye ücretli reklam kurallarını sor.

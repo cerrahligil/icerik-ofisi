@@ -1,0 +1,100 @@
+🎯 REKLAM VİDEOSU v3: KONUŞMA METNİ (yaklaşık 40 saniye)
+========================================================
+BU VİDEO REKLAM İÇİN. Çekip "OFİS: reklam" yazarak gönder.
+
+- Konu: "Haftada 168 saat". Çalışan herkesin kendini bulacağı bir hesap.
+- Şunlar yok:
+  - fabrika
+  - şehir
+  - vardiya
+  - Herbalife
+  - kazanç vaadi
+  - "PLAN yaz"
+- Amaç: izleyen kişi "bu hesap bende de var" desin, profiline gelsin ve takip etsin.
+- Aynı çekimden 40 sn ve 20 sn sürümlerini ben çıkaracağım.
+
+Ezberleme. Bir kez oku, sonra kendi cümlelerinle anlat.
+
+---------------------------------------------------------------
+KANCA (ilk 5 saniye)
+---------------------------------------------------------------
+[1 - Bağlam]
+Haftada 168 saat var.
+
+[2 - "Ama" anı]
+Ama çoğumuz bunun sadece 45'ini işe verdiğimiz hâlde "hiç zamanım yok" diyoruz.
+
+[3 - Ters köşe]
+Sorun zaman değil. O saatleri kimin yönettiği.
+
+---------------------------------------------------------------
+ORTA KISIM (hesap)
+---------------------------------------------------------------
+Hesaplayalım.
+45 saat iş.
+56 saat uyku.
+Yol, yemek, ev işleri… cömert olalım, 35 saat daha.
+
+Geriye 32 saat kalıyor. Her hafta.
+
+Peki o 32 saat nereye gidiyor?
+Telefona. Diziye. "Yarın başlarım"a.
+
+---------------------------------------------------------------
+SEN + KAPANIŞ (başa bağlanan son)
+---------------------------------------------------------------
+Ben o 32 saatin hepsini değil, sadece 14'ünü geri aldım. Günde 2 saat.
+
+Telefon biraz bekledi.
+Dizi biraz bekledi.
+"Yarın" bugün oldu.
+
+(yarım saniye dur)
+
+Herkesin haftası 168 saat.
+Farkı yaratan, o 32 saati kimin yönettiği.
+
+(1 saniye dur, kameraya bak)
+
+Ben kendi 32 saatimde neler yaptığımı burada paylaşıyorum. Takip et.
+
+---------------------------------------------------------------
+20 SANİYELİK SÜRÜM (ben keserim, ayrıca çekmene gerek yok)
+---------------------------------------------------------------
+Kanca (3 cümle), ardından "Geriye 32 saat kalıyor. Her hafta.", ardından "Telefona. Diziye. Yarın başlarım'a.", ardından "Herkesin haftası 168 saat. Farkı yaratan, o 32 saati kimin yönettiği.", ardından "Takip et."
+
+---------------------------------------------------------------
+EKRANDA NE OLACAK (ben hazırlayacağım)
+---------------------------------------------------------------
+- Kanca: dev "168" sayısı. "45" söylenince 168'in küçük bir parçası kırmızıyla işaretlenir.
+- Hesap: tek bir çubuk, her söylediğin sayıda parça parça dolar.
+  - iş 45
+  - uyku 56
+  - yol, yemek, ev işleri 35
+  Sonunda boş kalan "32 saat" parlar.
+- "Telefona. Diziye.": telefon, dizi ve takvim kartları tek tek düşer.
+- "14'ünü geri aldım": 32 saatin içinden 14 saat (7 x 2) mor renkle ayrılır.
+- "Telefon biraz bekledi...": kartlar tek tek kenara kayar, takvimde "Yarın" yazısı "Bugün" olur.
+- "Herkesin haftası 168 saat": açılıştaki dev 168 sayısı geri gelir. Video başladığı yerde biter, izleyen başa dönerse döngü oluşur.
+
+---------------------------------------------------------------
+ÇEKİM NOTLARI
+---------------------------------------------------------------
+- KAYDA BAŞLAYINCA 5 SANİYE SESSİZ DUR. Bitince 2-3 saniye sus.
+- "Haftada 168 saat var." cümlesini sakin ve net söyle. Video bununla açılıyor.
+- Hesap kısmında sayıları parmaklarınla sayar gibi söyle. Her sayıdan sonra çok kısa bir an dur, grafik buna göre dolacak.
+- "Telefona. Diziye. Yarın başlarım'a." cümlelerini üç ayrı vuruş gibi söyle.
+- "Telefon biraz bekledi. Dizi biraz bekledi. Yarın bugün oldu." cümlelerini hesaptaki üç vuruşun cevabı gibi aynı ritimde söyle.
+- "Farkı yaratan, o 32 saati kimin yönettiği." cümlesini yavaş söyle. Kancadaki cümlenin geri dönüşü.
+- Kahverengi kazak uygun; diğer videolarla tutarlı olur.
+- Klima, vantilatör ve kombi kapalı olsun. Mikrofon ağzına 15-20 cm uzaklıkta olsun.
+  Kamera göz hizasında olsun.
+
+---------------------------------------------------------------
+EK GÖRÜNTÜLER (isteğe bağlı, her biri 3-5 saniye)
+---------------------------------------------------------------
+1. Telefonun ekranını kapatıp masaya ters çevirmen (yakın plan)
+2. Alarmı kapatman veya saate bakman
+3. Defterine not alman
+4. Akşam masada çalışırken, lamba açık
+Çekemezsen sorun değil, grafiklerle hazırlarım.

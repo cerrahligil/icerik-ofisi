@@ -1,0 +1,9 @@
+proje/
+*.mp4
+*.mov
+*.MOV
+*.wav
+g/
+pv_*.jpg
+sz_*.jpg
+__pycache__/

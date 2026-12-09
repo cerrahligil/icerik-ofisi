@@ -1,0 +1,79 @@
+KURGU STİLİ (bundan sonraki tüm videolar için standart)
+=====================================================
+
+Düzen
+- İki görünüm sırayla gelir:
+  1) Yakın çekim: sadece yüzün, tam ekran.
+  2) Bölünmüş ekran: üstte görsel/slayt, sen altta köşeleri yuvarlatılmış kartta.
+- Her konu değişiminde sert kesme ve kısa bir yakınlaşma olur.
+- Vurgulu cümlelerde yüze ani yakınlaşma (punch-in) yapılır.
+
+Altyazı
+- Kelime kelime çıkar.
+- Renk: açık zeminde siyah, koyu zeminde ve yüz çekiminde beyaz.
+- Kilit kelimeler kırmızı kutu içinde.
+
+Başlıklar
+- Kalın yazı ile italik el yazısı karışık (örnek: "Tavşanın Yolu").
+- Vurgu kırmızı kutuyla yapılır.
+
+Ses efektleri
+- Kesmelerde "whoosh"
+- Etiketlerde "pop"
+- Kartlarda "klik"
+- Önemli anda "ding"
+- Yakınlaşmada hafif darbe sesi
+- Hepsi bizim ürettiğimiz, telifsiz.
+
+Müzik
+- Instagram kütüphanesinden sakin bir parça, ses %10-15.
+
+Ses temizliği
+- Önce sessiz anlardan oda gürültüsünün profili çıkarılır, uğultu o profile göre temizlenir.
+- Ardından hafif tını ayarı yapılır, ses seviyesi -15 LUFS'a getirilir.
+
+Renk
+- Yeşil arka plan canlı, ten rengi doğal kalır.
+
+Kapanış
+- "@ferhat.cerrahligil · Bağımsız Herbalife Distribütörü" yazısı yer alır.
+
+Hikâye videolarında (Nike gibi) görseller
+- Çizgi grafikler yerine gerçek fotoğraflar kullanılır (telifsiz / CC lisanslı, kaynak belirtilerek).
+- Fotoğraflar kareli kâğıt zemin üzerinde "fotoğraf kartı" gibi durur.
+- Yıl/tarih etiketleri ve harita üzerinde konum işaretleri eklenir.
+- Gerçek bilgileri özetleyen not kartları kullanılır.
+- Marka logosu kullanılmaz.
+- Uydurma gazete manşeti veya belge kullanılmaz.
+
+
+ÇEKİM ÖNCESİ KONTROL LİSTESİ (uğultuyu en aza indirmek için)
+===========================================================
+1. Kayda başlamadan önce 5 saniye hiç konuşmadan dur.
+   Bu "oda sesi" ile uğultuyu çok daha temiz silebiliyorum.
+2. Klima, vantilatör, kombi ve bilgisayar fanı gibi sürekli çalışan cihazları mümkünse kapat.
+   Buzdolabının yakınında çekim yapma.
+3. Mikrofonu ağzına 15-20 cm mesafede tut.
+   Uzaklaştıkça oda sesi artar.
+4. Odada perde, halı veya yatak gibi yumuşak eşyalar varsa yankı ve uğultu azalır.
+5. Kayıt bitince de 2-3 saniye sessiz kal, sonra kaydı durdur.
+6. Ayar: 1080p, 30 fps, telefon dikey, ışık önünde (arkanda değil).
+
+
+GÜVENLİ ALANLAR (Instagram + YouTube Shorts, 1080x1920)
+=======================================================
+- Üst 200 px: Instagram başlık şeridi. Burada önemli bir şey olmaz.
+- Alt 330 px (y 1590'dan aşağısı): açıklama, isim ve müzik bilgisi. Yüz ve altyazı buraya girmez.
+- Sağ kenar (x 960'tan sağı, y 1170-1590 arası): beğeni, yorum ve paylaş butonları.
+- Bölünmüş ekran:
+  - Slayt üst yarıda, y 200-930 arası.
+  - Sen y 960'tan başlayan kartta, yüzün y 1100-1450 arasında.
+  - Altyazı y 1525'te.
+- Yakın çekim: yüz ortada, altyazı y 1330'da.
+
+İKİ SÜRÜM KURALI
+================
+- Instagram: "Yoruma PLAN yaz" kapanışıyla.
+- YouTube Shorts: CTA'sız. Video güçlü son cümlede biter, böylece döngüye girer.
+- Çekimde CTA cümlesini EN SONA, ayrı bir cümle olarak ve öncesinde 1 saniye durarak söyle.
+  Böylece YouTube sürümünde temiz kesebilirim.
