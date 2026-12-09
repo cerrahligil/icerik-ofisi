@@ -1,66 +1,133 @@
-NIKE HİKÂYESİ v3 - KONUŞMA METNİ (yaklaşık 60 saniye)
-Kallaway'in 3 adımlı kancası + Onur İrtem / Hormozi tarzı anlatım
-
+NIKE HİKÂYESİ v4 (VİRAL) - KONUŞMA METNİ (yaklaşık 40-45 saniye)
+=================================================================
 Ezberleme. Bir kez oku, sonra kendi cümlelerinle anlat.
-Üstteki videoyu ben senin konuşmana göre yeniden ayarlayacağım.
+Selam yok, giriş yok. Kayıt başlayınca 5 sn sus, sonra direkt kancayla gir.
+
 
 ---------------------------------------------------------------
-KANCA (ilk 6-7 saniye)
+KANCA: 3 SEÇENEK (birini seç)
 ---------------------------------------------------------------
-[1 - Bağlam]
-Nike'ın kurucusu Phil Knight, ilk ayakkabılarını arabasının bagajından sattı.
+[A - ÖNERİLEN] Çelişki
+"Nike'ın kurucusu, Nike'ı kurduktan sonra 5 yıl daha muhasebeci olarak çalıştı."
 
-[2 - "Ama" anı]
-Ama asıl ilginç olan şu: O yıllarda gündüzleri muhasebeci olarak çalışıyordu.
+[B] Şaşırtıcı rakam
+"Nike'ın logosu 35 dolara çizildi. Ama asıl şaşırtıcı olan bu değil."
+(B'yi seçersen hemen ardından A cümlesini söyle.)
 
-[3 - Ters köşe]
-Ve bence Nike'ı büyüten şey ayakkabılar değildi. O muhasebeci kafasıydı.
+[C] Yanlış inanç
+"'Önce istifa et, sonra işini kur' diyenler, Nike'ın hikâyesini bilmiyor."
 
----------------------------------------------------------------
-HİKÂYE
----------------------------------------------------------------
-1964'te antrenörüyle 500'er dolar koyup ortak oldular.
-Ayakkabıları yarış pistlerinde, arabasının bagajından satıyordu.
-İlk yıl toplam satış yaklaşık 8 bin dolardı.
+Neden A? İlk cümlede çelişki var: dünyanın en büyük spor markası ve
+"muhasebeci" yan yana geliyor. Vardiyalı çalışan izleyici de kendini
+hemen bu cümlede görüyor.
 
-Bu parayla geçinemezdi. Ama işini de bırakmadı.
-Maaşıyla evini geçindirdi, ayakkabıdan kazandığı her kuruşu tekrar işe koydu.
-
-Hatta bir dönem üniversitede muhasebe dersi verdi.
-Nike'ın logosunu da orada tanıştığı bir öğrenci tasarladı. 35 dolara.
-
-Ancak yaklaşık beş yıl sonra, iş kendini döndürmeye başlayınca tam zamanlı geçti.
 
 ---------------------------------------------------------------
-3 KURAL (kaydedilecek kısım)
+AÇIK DÖNGÜ (merakı aç, cevabı sona sakla)
 ---------------------------------------------------------------
-Bu hikâyeden ben üç kural çıkardım:
+Ve bu 5 yılda yaptığı 3 şey, bence Nike'ı Nike yaptı.
+Üçüncüsü, çoğumuzun tam tersini yaptığı şey.
 
-Bir: Maaşın, senin ilk yatırımcın.
-İki: Kazandığını harcama, işine geri koy.
-Üç: İşini bırakma kararını heyecanla değil, rakamlarla ver.
 
 ---------------------------------------------------------------
-SEN + KAPANIŞ (paylaşılacak kısım)
+HİKÂYE (hızlı, her cümle yeni bir bilgi)
 ---------------------------------------------------------------
-Ben de işimi bırakmadan, yanında kendi işimi kuruyorum.
-Üç yıldır bu üç kuralla ilerliyorum.
+1964. Antrenörüyle 500'er dolar koydular.
+Ayakkabıları yarış pistlerinde, arabasının bagajından sattı.
+İlk yıl satış: 8 bin dolar. Bununla geçinemezdi.
+Gündüz muhasebeci, akşam ayakkabıcı.
+Logoyu bile 35 dolara, ders verdiği üniversitedeki bir öğrenciye çizdirdi.
 
+
+---------------------------------------------------------------
+3 ŞEY (kaydedilecek kısım, parmaklarınla say)
+---------------------------------------------------------------
+Bir: Evini maaşıyla geçindirdi. Maaşı, ilk yatırımcısıydı.
+İki: Kazandığı her kuruşu işe geri koydu.
+Üç, ve en önemlisi:
+(yarım saniye dur)
+İstifa kararını heyecanla değil, rakamlarla verdi.
+İş kendini döndürene kadar bekledi.
+
+Çoğumuz tam tersini yapıyoruz: önce istifa, sonra plan.
+
+
+---------------------------------------------------------------
+SEN + DÖNGÜ SONU (paylaşılacak kısım)
+---------------------------------------------------------------
+Ben de 3 yıldır, vardiyamı bırakmadan aynı yolda ilerliyorum.
+
+(yavaş)
 İstifa etmek cesaret ister.
-Ama işini bırakmadan başlamak, akıl ister.
+İşini bırakmadan başlamak, akıl ister.
+
+Dünyanın en büyük spor markası da tam böyle başladı.
+(1-2 sn kameraya bakarak sus)
+
+→ YouTube sürümü burada biter. Video başa sardığında kanca
+  "Nike'ın kurucusu... 5 yıl daha muhasebeci olarak çalıştı" diye
+  bu cümleye cevap veriyor. Böylece döngü kesintisiz olur.
+
+
+---------------------------------------------------------------
+CTA (SADECE INSTAGRAM, ayrı cümle olarak)
+---------------------------------------------------------------
+(1 saniye dur)
+Ücretsiz başlangıç rehberi için yoruma PLAN yaz.
+
+
+---------------------------------------------------------------
+VİRAL PUAN
+---------------------------------------------------------------
+Kanca gücü .................. 5  (marka + "muhasebeci" çelişkisi)
+Merak / açık döngü .......... 4  ("üçüncüsü tam tersini yaptığımız şey")
+Özdeşleşme .................. 4  (işini bırakamayan herkes)
+Kaydetme / paylaşma ......... 5  (3 kural + alıntılanacak son cümle)
+Döngü sonu .................. 5  (son cümle kancaya bağlanıyor)
+ORTALAMA .................... 4.6
+
+
+---------------------------------------------------------------
+GÖRSEL PLAN (gerçek fotoğraflar, logo YOK)
+---------------------------------------------------------------
+- Kanca:
+  - Ekranda dev "5 YIL" yazısı.
+  - Altında Phil Knight'ın gençlik fotoğrafı (CC lisanslı), "Muhasebeci" etiketiyle.
+- Açık döngü: "1 · 2 · 3" kutuları belirir. 3 numaralı kutu "?" ile kilitli kalır.
+- 1964: Knight ve Bowerman'ın fotoğrafı + "500$ + 500$" etiketi.
+- Bagaj: koşu pisti fotoğrafı + "1964 · Oregon" konum işareti.
+- 8.000 $: büyük rakam sayacı.
+- "Gündüz / akşam": ekran ikiye bölünür, solda ofis, sağda pist.
+- Logo cümlesi: logo GÖSTERİLMEZ. Sadece "35 $" fiyat etiketi.
+- 3 şey: not kartları tek tek düşer. 3 numara kırmızı kutuyla açılır.
+- Son cümle: "5 YIL" yazısı geri gelir. Böylece görsel döngü kurulur.
+- Fotoğraf kaynakları YouTube açıklamasına yazılır.
+
+
+---------------------------------------------------------------
+BİLGİ KONTROLÜ (hepsi doğrulanabilir)
+---------------------------------------------------------------
+- 1964: Knight ve Bowerman 500'er dolarla Blue Ribbon Sports'u kurdu (Nike'ın ilk adı).
+- Ayakkabıları koşu yarışlarında arabasından sattı.
+- İlk yıl satışları yaklaşık 8.000 $ (Shoe Dog, Phil Knight).
+- Bu yıllarda muhasebeci olarak çalıştı, Portland State'te muhasebe dersi verdi.
+- Swoosh logosu öğrenci Carolyn Davidson tarafından 35 $'a tasarlandı (1971).
+- 1969 civarında, iş onu geçindirecek hale gelince tam zamanlı geçti.
+- Not: "3 şey" bizim hikâyeden çıkardığımız yorumdur. Knight'ın kendi
+  kuralları olarak sunulmaz ("bence" kelimesi bu yüzden var).
+
 
 ---------------------------------------------------------------
 ÇEKİM NOTLARI
 ---------------------------------------------------------------
-- KAYDA BAŞLAYINCA 5 SANİYE HİÇ KONUŞMADAN DUR (uğultuyu temizlemek için şart).
+- KAYDA BAŞLAYINCA 5 SANİYE HİÇ KONUŞMADAN DUR (uğultu temizliği için şart).
   Bitirince de 2-3 saniye sessiz kal, sonra kaydı durdur.
 - Klima, vantilatör ve kombi kapalı olsun. Mikrofon ağzına 15-20 cm uzaklıkta olsun.
 - Kamera göz hizasında olsun. Başının üstünde biraz boşluk bırak.
-  Alttaki kartta yüzün ortada görünecek.
-- İlk üç cümle videonun kaderini belirler. Bunları akıcı, duraksamadan ve
-  biraz daha enerjik söyle.
-- "Ama asıl ilginç olan şu:" dedikten sonra yarım saniye dur, sonra
-  "muhasebeci" kelimesini vurgula.
-- 3 kuralı sayarken parmaklarınla bir, iki, üç göster.
-- Son iki cümleyi yavaş söyle ve sonunda 1-2 saniye kameraya bakarak sus.
-- Tek parça çek; takılırsan cümleyi baştan söyle, ben keserim.
+- İLK CÜMLE HER ŞEY: kancayı 2-3 kez çek, en enerjik olanı seçerim.
+  "5 yıl daha" kısmını vurgula.
+- Hikâye kısmını biraz hızlı anlat. Her cümle kısa ve net olsun.
+- "Üç, ve en önemlisi:" dedikten sonra yarım saniye dur.
+- Son iki cümleyi yavaş söyle, sonra 1-2 saniye kameraya bakarak sus.
+- CTA'yı en sona, 1 saniye durduktan sonra ayrı söyle (YouTube'da keseceğim).
+- Takılırsan cümleyi baştan söyle, ben keserim.
