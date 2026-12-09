@@ -3,7 +3,7 @@
 | Tarih | Video | Durum | Not |
 |---|---|---|---|
 | 2026-12 | Kaplumbağa ve Tavşan | Kurgu tamam (IG + YT) | Kallaway stili referans videosu |
-| — | Nike Hikâyesi | Senaryo v4 (viral) hazır, çekim bekleniyor | `senaryolar/Nike_Hikayesi_Konusma_Metni.txt` · gerçek fotoğraflar |
+| — | Nike Hikâyesi | Senaryo v5 (viral) hazır, çekim bekleniyor | `senaryolar/Nike_Hikayesi_Konusma_Metni.txt` · gerçek fotoğraflar |
 | — | Reklam: Haftada 168 saat | Senaryo hazır (v3), çekim bekleniyor | Sadece bu videoya reklam · `OFİS: reklam` |
 
 ## Sıradaki adımlar
