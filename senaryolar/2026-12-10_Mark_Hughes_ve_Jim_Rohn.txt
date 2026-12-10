@@ -4,7 +4,7 @@ Seri: İşini Bırakmadan Başla
 
 KANCA: 3 SEÇENEK
 ---------------------------------------------------------------
-[A - ÖNERİLEN] Merak: "Okulun en sorunlu çocuğu, 24 yaşında bir şirket kurdu. Ama bunu tek başına yapmadı."
+[A - ÖNERİLEN] Merak: "Zor bir çocukluk geçiren bir genç, 24 yaşında bir şirket kurdu. Ama bunu tek başına yapmadı."
 [B] Ters köşe: "Ondan piyango bileti satmasını istediler. Okulun en iyi satıcısı oldu."
 [C] Doğrudan sen: "Hayatını değiştirecek şey bir fikir değil, bir insan olabilir."
 
@@ -14,7 +14,7 @@ KAMERAYA OKUNACAK METİN  (v2, uzun sürüm)
 ---------------------------------------------------------------
 (5 saniye sus)
 
-Okulun en sorunlu çocuğu, 24 yaşında bir şirket kurdu. Ama bunu tek başına yapmadı.
+Zor bir çocukluk geçiren bir genç, 24 yaşında bir şirket kurdu. Ama bunu tek başına yapmadı.
 Bu hikâyede bir zincir var. Son halkasını en sona sakladım.
 
 Önce Jim Rohn.
@@ -26,10 +26,9 @@ Rohn yıllar sonra şöyle diyecekti: "Hayatımı değiştiren felsefeyi bana o 
 Zincirin ilk halkası buydu.
 
 Şimdi Mark Hughes.
-14 yaşındayken ailesi dağıldı. Okuldan koptu, kötü yollara girdi.
-Kendi deyimiyle o yıllarda "küçük bir serseri"ydi.
-16 yaşında, sorunlu gençler için yatılı bir okula gönderildi.
-Orada öğrencilerden piyango bileti satmaları istendi.
+14 yaşındayken anne ve babası ayrıldı. Annesiyle birlikte zor günler geçirdi.
+16 yaşında yatılı bir okula gönderildi.
+Orada okul için öğrencilerden piyango bileti satmaları istendi.
 Mark, okulun en iyi satıcısı oldu.
 
 19 yaşında annesini kaybetti.
@@ -44,10 +43,11 @@ Yıllar sonra Mark, Rohn'u kendi şirketinin sahnesine davet etti ve onu kendisi
 
 Rohn'un en bilinen sözlerinden biri şudur:
 "İşinde çalıştığından daha çok, kendin üzerinde çalış."
+Yani işini bırakma, ama kendini geliştirmeyi de hiç bırakma.
 Bir sözü daha var: "En çok vakit geçirdiğin beş kişinin ortalamasısın."
 
 Shoaff, Rohn'a yol gösterdi. Rohn da Mark'a.
-Okulun en sorunlu çocuğunu bir şirketin kurucusu yapan şey, yanındaki doğru insandı.
+Zor bir çocukluk geçiren o genci bir şirketin kurucusu yapan şeylerden biri, yanındaki doğru insandı.
 Zincirin son halkası ise sensin.
 Bugün kimden öğreniyorsun? Yarın kime yol göstereceksin?
 
@@ -61,7 +61,7 @@ v1 (kısa sürüm, ~70 sn) git geçmişinde duruyor.
 
 VİRAL PUAN
 ---------------------------------------------------------------
-Kanca gücü             5  ("en sorunlu çocuk" ve "şirket kurdu" çelişkisi)
+Kanca gücü             5  ("zor çocukluk" ve "24 yaşında şirket" çelişkisi)
 Merak / açık döngü     5  ("zincirin son halkasını sona sakladım"; cevap: izleyicinin kendisi)
 Özdeşleşme             5  (zor başlangıç, borç, önünü görememek; yol gösteren birine ihtiyaç)
 Kaydetme / paylaşma    5  (iki Rohn sözü kaydedilir; "yol gösteren kişiyi yaz/etiketle" paylaşım getirir)
@@ -72,7 +72,7 @@ Not: 2 dakika uzun bir süre. İzlenme süresini korumak için her 6-8 saniyede 
 
 GÖRSEL PLAN (gerçek fotoğraflar, logo yok)
 ---------------------------------------------------------------
-- Kanca: "EN SORUNLU ÇOCUK" yazısı, üstüne "24 YAŞINDA KURUCU" etiketi çakılır.
+- Kanca: "ZOR BİR ÇOCUKLUK" yazısı, üstüne "24 YAŞINDA KURUCU" etiketi çakılır.
 - "Zincir" cümlesinde ekranın üstünde 4 boş halka belirir. Hikâye ilerledikçe halkalar dolar:
   1. Shoaff, 2. Rohn, 3. Mark, 4. "?" (en sonda "SEN" olur).
 - Bölüm 1, "Önce Jim Rohn": tam ekran başlık kartı. Rohn fotoğraf kartı, "1930 · Idaho · çiftlik" etiketi.
@@ -85,7 +85,7 @@ GÖRSEL PLAN (gerçek fotoğraflar, logo yok)
   (Nike'taki bagaj kartına göz kırpar).
 - Bölüm 3, "Zincir birleşiyor": iki fotoğraf kartı yan yana, arasında ok. "Shoaff → Rohn → Mark".
 - İki söz büyük not kartlarında yazılır (kaydetme anı).
-- Son: 4. halka parlar ve "SEN" yazar. Kancadaki "EN SORUNLU ÇOCUK" yazısı geri gelir (döngü).
+- Son: 4. halka parlar ve "SEN" yazar. Kancadaki "ZOR BİR ÇOCUKLUK" yazısı geri gelir (döngü).
 - Herbalife logosu kullanılmaz; isim sadece altyazıda geçer.
 - Fotoğraflar:
   - Jim Rohn: Wikimedia Commons'ta "File:Jim rohn.jpg" (CC BY-SA 4.0) var. Kurguda lisans ve kaynak kontrol edilip yazılır.
@@ -105,9 +105,8 @@ KESİN (birden fazla bağımsız kaynak):
   the most time with" sözleri Rohn'a ait olarak bilinir. (jimrohn.com)
 
 GÜÇLÜ (Wikipedia, kaynağı Los Angeles Times 2001 ve People dergisi 1985):
-- Ailesi 1970'te, o 14 yaşındayken ayrıldı. 9. sınıfta okuldan koptu, uyuşturucuya başladı.
-  Kendisini "a little delinquent" (küçük bir serseri) olarak tanımladı.
-- 16 yaşında sorunlu gençler için yatılı okul CEDU'ya gitti. Programın parçası olarak piyango bileti sattı,
+- Ailesi 1970'te, o 14 yaşındayken ayrıldı; annesiyle kaldı, aile o yıllarda sosyal yardımla geçindi.
+- 16 yaşında yatılı okul CEDU'ya gitti. Programın parçası olarak piyango bileti sattı,
   okulun en iyi satıcısı oldu. People dergisine (1985): "Orada takdir görmek, ne kadar para topladığına bağlıydı."
 - Annesi 27 Nisan 1975'te öldü, Mark 19 yaşındaydı.
 - 1976'da Seyforth Laboratories'te satışa başladı. Şirket 1979'da kapandı. Sonra Golden Youth'a geçti, o da kapandı.
@@ -122,6 +121,9 @@ ORTA (kaynaklar arasında küçük farklar var; metinde bu yüzden "anlatılanla
   resmî ama tanıtım amaçlı sitesi.
 
 KULLANMADIKLARIMIZ (doğrulanamadı veya riskli):
+- Gençlik yıllarına dair olumsuz etiketler ("serseri", "sorunlu", "kötü yollar", okulu bırakma, uyuşturucu):
+  kaynaklarda geçse de yanlış anlaşılabilir ve kişiyi küçük düşürür. Ferhat'ın isteğiyle metinden çıkarıldı.
+  Zorluk saygılı bir dille anlatılır: "zor bir çocukluk", "anne ve babası ayrıldı".
 - İnternette dolaşan "Rohn'un kapıya gelen izci kıza kurabiye parası olmadığı için saklanması" hikâyesi:
   güvenilir kaynakta bulunamadı.
 - Rohn'un Sears'ta çalıştığı: tek ve zayıf kaynak.

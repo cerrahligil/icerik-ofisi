@@ -75,6 +75,7 @@ Her senaryonun altına 1-5 arası puan yaz. Ortalama 4'ün altındaysa senaryoyu
 - Metin, kameraya **doğrudan okunacak tam ve doğal cümlelerle** yazılır. Not gibi kısa parçalar ("1964. 500'er dolar.") kullanılmaz.
 - Her dosyada önce "KAMERAYA OKUNACAK METİN" bloğu temiz durur; notlar, görsel plan ve kaynaklar en altta olur.
 - Ferhat'ın konuşma hızı yaklaşık 2,2 kelime/sn. 45 sn için metin en fazla ~100 kelime olur.
+- Gerçek kişilerin geçmişi saygılı anlatılır. "Serseri", "sorunlu çocuk", "kötü yollara girdi", okulu bırakma, bağımlılık gibi yanlış anlaşılabilecek veya kişiyi küçük düşüren ifadeler kullanılmaz; zorluk "zor bir çocukluk", "zor günler geçirdi" gibi sade bir dille verilir. Özellikle Herbalife kurucuları ve yöneticileri hakkında.
 - Hikâyeler herkese hitap eder: ülke ve milliyet öne çıkarılmaz ("İngiliz", "İngiltere takımı", "Amerikalı" gibi). Kanca ve son cümle ülkeye değil, olaya ve derse dayanır. Ülke sadece hikâye için şartsa bir kez ve kısaca geçer ("Oregon" gibi yer adı yeterli).
 
 ## Çıktı dosyası
