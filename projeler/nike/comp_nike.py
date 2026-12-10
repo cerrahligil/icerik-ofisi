@@ -4,7 +4,7 @@ K=os.environ.get('PROJE','.')  # proje klasörü: scenes.json, words.json, g/, s
 SRC=os.environ['KAYNAK']  # ham video yolu
 OUT=sys.argv[1] if len(sys.argv)>1 else 'cikti.mp4'
 ONLY=[float(x) for x in sys.argv[2:]]
-FPS=30;W,H=1080,1920;TOT=float(os.environ.get('TOT','82.2'));N=round(TOT*FPS)
+FPS=30;W,H=1080,1920;TOT=float(os.environ.get('TOT','79.0'));N=round(TOT*FPS)
 G="null"  # kaynak zaten renklendirildi (cut.py)
 def cl(x,a=0.,b=1.): return max(a,min(b,x))
 def pr(t,a,b): return cl((t-a)/(b-a))
@@ -49,7 +49,7 @@ CX,CY,CW,CH=80,960,920,935
 cm=Image.new('L',(CW,CH),0); ImageDraw.Draw(cm).rounded_rectangle((0,0,CW-1,CH-1),40,fill=255)
 shadow=Image.new('RGBA',(CW+120,CH+120)); ImageDraw.Draw(shadow).rounded_rectangle((60,70,60+CW,70+CH),40,fill=(0,0,0,110)); shadow=shadow.filter(ImageFilter.GaussianBlur(22))
 # ---- punch-ins (face mode) ----
-PUNCH=[6.88,12.41,20.16,34.52,41.10,49.04,56.28,63.79,69.28]
+PUNCH=[6.547,11.81,19.493,33.52,39.8,47.207,54.247,61.257,66.547]
 def facezoom(t,a):
     z=1.30
     for p in PUNCH:
@@ -62,12 +62,15 @@ def crop(fr,cx,cy,z,ow,oh,fy=.40):
 def frame(i,src):
     T=i/FPS; a,b,m,n=scene(T); intro=pr(T,a,a+.12)   # cut-in push
     if m=='split':
-        can=Image.open(f'{K}/g/{i:05d}.jpg').convert('RGBA')
+        can=Image.open(f'{K}/g2/{i:05d}.jpg').convert('RGBA')
         zc=1.0+.06*(1-intro)
         card=crop(src,540,460,zc*1.12,CW,CH,fy=.36).convert('RGBA')
         card.putalpha(cm)
         can.alpha_composite(shadow,(CX-60,CY-60)); can.alpha_composite(card,(CX,CY))
         style='face'; cy=1525
+    elif m=='full':
+        can=Image.open(f'{K}/g2/{i:05d}.jpg').convert('RGBA'); can=can.resize((W,H)) if can.size!=(W,H) else can
+        style='face' if n=='satis' else 'light'; cy=1420
     else:
         z=facezoom(T,a)*(1+.07*(1-intro))
         can=crop(src,540,460,z,W,H,fy=.36).convert('RGBA'); style='face'; cy=1330

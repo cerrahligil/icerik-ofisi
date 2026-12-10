@@ -3,7 +3,7 @@
 | Tarih | Video | Durum | Not |
 |---|---|---|---|
 | 2026-12 | Kaplumbağa ve Tavşan | Kurgu tamam (IG + YT) | Kallaway stili referans videosu |
-| 2026-12-10 | Nike Hikâyesi (Gün 1) | Kurgu tamam (IG 82 sn + YT 79 sn), kapak ve metinler hazır, paylaşım bekleniyor | `senaryolar/2026-12-10_Nike_Hikayesi_Metinler.txt` · proje: `projeler/nike/` |
+| 2026-12-10 | Nike Hikâyesi (Gün 1) | Kurgu v2 tamam (IG 79 sn + YT 76 sn; metne bakışlar gizlendi, duraksamalar kısaldı), kapak ve metinler hazır, paylaşım bekleniyor | `senaryolar/2026-12-10_Nike_Hikayesi_Metinler.txt` · proje: `projeler/nike/` |
 | — | Gün 2 · Her gün %1 | Senaryo hazır (viral 4.6), çekim bekleniyor | `senaryolar/2026-12-10_Gun2_*` |
 | — | Gün 3 · Planın yoksa niyetin de yok | **Sıradaki çekim.** Senaryo + TV sahnesi hazır (viral 4.6) | Yorum sorusu, PLAN yok |
 | — | Gün 4 · Herkesin onayını bekleme | Senaryo hazır (viral 4.8), çekim bekleniyor | Sara Blakely |

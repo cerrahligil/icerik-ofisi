@@ -1,6 +1,7 @@
+exec(open('remap.py').read())
 import numpy as np, wave, json, sys
 sys.path.insert(0,'.')
-SR=48000; TOT=82.2; rng=np.random.default_rng(11)
+SR=48000; TOT=79.0; rng=np.random.default_rng(11)
 out=np.zeros(int((TOT+1)*SR))
 def put(x,T,g):
     i=max(0,int(T*SR)); out[i:i+len(x)]+=x[:len(out)-i]*g
@@ -21,15 +22,23 @@ def ding(f0=1320,L=1.1):
     n=int(L*SR);t=np.arange(n)/SR;return (np.sin(2*np.pi*f0*t)+.4*np.sin(2*np.pi*f0*2.76*t)*np.exp(-t*6))*np.exp(-t*4)/1.4
 def draw(L):  # soft pencil/line draw texture
     n=int(L*SR);x=rng.standard_normal(n);x=np.convolve(x,np.ones(3)/3,'same');x*=np.sin(np.linspace(0,np.pi,n))**.5;return x/np.abs(x).max()
+def putm(x,T,g): put(x,M(T),g)
+def boom():
+    n=int(.6*SR);t=np.arange(n)/SR;f=110*np.exp(-t*10)+48
+    ph=2*np.pi*np.cumsum(f)/SR; env=np.exp(-t*6.5)
+    x=np.tanh(3.2*np.sin(ph))*env            # doygun alt ton: telefonda da duyulur
+    x+=0.45*np.sin(2*ph)*np.exp(-t*12)
+    hit=rng.standard_normal(n)*np.exp(-t*70); hit=np.convolve(hit,np.ones(10)/10,'same')
+    x=x+0.5*hit/np.abs(hit).max(); x[:48]*=np.linspace(0,1,48); return x/np.abs(x).max()
 SC=json.load(open('scenes.json'))
-for a,b,m,nm in SC[1:]:
-    if not (nm=='' and SC[[x[0] for x in SC].index(a)-1][3]==''): put(whoosh(),a-.22,.18)   # every cut
-for a in [2.0,10.68,16.26,16.55,17.75,28.02,35.9,37.5,47.32,61.99,76.69]: put(pop(),a,.13)  # labels
-for a in [7.45,7.75,8.06,29.84,31.44,42.94,50.55,54.45]: put(click(),a,.20); put(pop(500,1100),a+.02,.10)  # boxes/cards
-put(thump(),8.96,.25); put(thump(),2.6,.15); put(thump(),3.66,.18)
-for i in range(14): put(click(),24.0+i*0.085*(1+i*0.04),.07)          # counter ticks
-put(ding(1568,.9),25.2,.10); put(ding(1320,1.0),38.04,.10); put(ding(1568,1.0),57.10,.12)
-for a in [6.88,12.41,20.16,34.52,41.10,49.04,56.28,63.79,69.28]: put(thump(),a,.20)  # punch-ins
-put(ding(),78.8,.14)
+for k in range(1,len(SC)):
+    if not (SC[k][2]=='face' and SC[k-1][2]=='face'): put(whoosh(),SC[k][0]-.22,.18)   # every cut
+for a in [2.0,10.68,16.26,16.55,17.75,28.02,35.9,37.5,47.32,61.99,76.69]: putm(pop(),a,.16)  # labels
+for a in [7.45,7.75,8.06,29.84,31.44,42.94,50.55,54.45]: putm(click(),a,.20); putm(pop(500,1100),a+.02,.10)  # boxes/cards
+putm(boom(),8.96,.45); putm(thump(),2.6,.22); putm(boom(),3.66,.40); putm(boom(),57.10,.40)
+for i in range(14): putm(click(),24.0+i*0.085*(1+i*0.04),.07)          # counter ticks
+putm(ding(1568,.9),25.2,.10); putm(ding(1320,1.0),38.04,.10); putm(ding(1568,1.0),57.10,.12)
+for a in [6.547,11.81,19.493,33.52,39.8,47.207,54.247,61.257,66.547]: put(boom(),a,.42)  # punch-ins (daha baskın)
+putm(ding(),78.8,.14)
 o=(np.clip(out,-1,1)*32767).astype(np.int16)
 w=wave.open('sfx.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes(o.tobytes())

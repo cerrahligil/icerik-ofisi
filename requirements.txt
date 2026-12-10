@@ -2,3 +2,5 @@ numpy
 pillow
 noisereduce
 faster-whisper
+mediapipe
+opencv-python-headless

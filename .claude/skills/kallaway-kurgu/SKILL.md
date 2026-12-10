@@ -12,6 +12,12 @@ Referans: `ornek_proje/` (Kaplumbağa ve Tavşan), `belgeler/Kurgu_Stili_ve_Ceki
 3. **Transkript:** `python3 araclar/transkript.py ses_temiz.wav words.json`.
    - Kelimeleri senaryo metniyle karşılaştır, yanlış yazılanları düzelt.
    - Vurgulanacak anahtar kelimeleri seç. Bunlar kırmızı kutuda gösterilir.
+3b. **Kesim ve duraksama (Ferhat'ın tercihi):**
+   - Tekrar çekilen cümlelerde en iyi çekimi seç. 0,26 sn üstü sessizlikleri 0,18 sn'ye indir (örnek: `projeler/nike/edl2.py`).
+   - Bilerek bırakılan tek bekleme: "üçüncüsü…" gibi merak anlarında ~0,45 sn, CTA öncesi ~0,6 sn.
+3c. **Metne bakma kontrolü (zorunlu):** Ferhat bazen metni okumak için yana bakıyor, bu görünmemeli.
+   - `projeler/nike/gaze.py` (MediaPipe yüz yönü + göz bakışı) ile her 0,1 sn'yi puanla, `away2.py` ile kurguda kalanları listele.
+   - Sessizlikteyse kes. Konuşma sırasındaysa o anı tam ekran slaytla (`full` modu) ört.
 4. **Sahne planı** `scenes.json`:
    - Her satır `[başla, bitir, "split"|"face", "slayt_adi"]` biçiminde olur.
    - Konu değişince split'e geç, vurgulu cümlede face'e dön.
@@ -22,7 +28,8 @@ Referans: `ornek_proje/` (Kaplumbağa ve Tavşan), `belgeler/Kurgu_Stili_ve_Ceki
    - Hikâye videolarında gerçek fotoğraf kartları kullan (`gorsel-bul`). Fotoğraflar kareli kâğıt zemin üzerinde durur, yıl etiketleri ve not kartları eklenir.
    - Test: `node gshot.js sahne@saniye`.
    - Tüm kareler: `node gshot.js all [sahne...]`. HTML her değiştiğinde yeniden çalıştır.
-6. **SFX:** `sfx.py` dosyasını projeye kopyala ve zamanları güncelle: kesme→whoosh, etiket→pop, kart→klik, hedef/CTA→ding, punch-in→thump. Sonra `ses_temiz.wav` ve `sfx.wav` dosyalarını `amix normalize=0` ve `alimiter` ile `mix.wav` olarak birleştir.
+6. **SFX:** `sfx.py` dosyasını projeye kopyala ve zamanları güncelle: kesme→whoosh, etiket→pop, kart→klik, hedef/CTA→ding, punch-in→boom.
+   - Vurgu "boom"ları baskın olsun ama sesi bastırmasın: doygun alt ton (telefon hoparlöründe duyulur), 150 Hz üstünde sesin ~4-5 dB altında (`projeler/nike/sfx_nike2.py`). Sonra `ses_temiz.wav` ve `sfx.wav` dosyalarını `amix normalize=0` ve `alimiter` ile `mix.wav` olarak birleştir.
 7. **Birleştir:** `PROJE=. KAYNAK=<ham_video> SES=mix.wav python3 araclar/comp.py cikti.mp4`.
    - Önizleme: `... comp.py x 5.0 12.3` komutu `pv_*.jpg` üretir.
    - `python3 araclar/safe.py pv_*.jpg` ile güvenli alanları kontrol et.
