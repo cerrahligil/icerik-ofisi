@@ -19,7 +19,7 @@ Seri: İşini Bırakmadan Başla
 
 KANCA: 3 SEÇENEK
 ---------------------------------------------------------------
-[A - ÖNERİLEN] Rakam: "Yüz yılı aşkın süre boyunca hiçbir İngiliz bisikletçi Tour de France'ı kazanamamıştı."
+[A - ÖNERİLEN] Merak: "Bir bisiklet takımı o kadar kötüydü ki, bir şirket onlara bisiklet satmayı bile reddetti."
 [B] Merak: "Bir bisiklet takımını şampiyon yapan şeylerden biri, otel odasına götürdükleri yastıklardı."
 [C] Doğrudan sen: "Hayatında büyük bir değişiklik yapamıyorsan, bu video tam senin için."
 
@@ -29,7 +29,8 @@ KAMERAYA OKUNACAK METİN
 ---------------------------------------------------------------
 (5 saniye sus)
 
-Yüz yılı aşkın süre boyunca hiçbir İngiliz bisikletçi Tour de France'ı kazanamamıştı.
+Bir bisiklet takımı o kadar kötüydü ki, büyük bir bisiklet üreticisi onlara bisiklet satmayı bile reddetti.
+Satışları düşer diye.
 Sonra takımın başına gelen Dave Brailsford garip bir şey yaptı.
 Her şeyi sadece yüzde 1 iyileştirmeye karar verdi.
 Üçüncü örnek en ilginci, onu sona sakladım.
@@ -40,10 +41,10 @@ Ve üçüncüsü...
 Bir cerrah çağırıp sporculara ellerini doğru yıkamayı öğrettiler. Çünkü hastalanan sporcu antrenman kaçırıyordu.
 
 Tek tek bakınca hiçbiri önemli görünmüyor.
-Ama 2012'de Bradley Wiggins, Tour de France'ı kazanan ilk İngiliz oldu.
+Ama 2012'de Brailsford'un sporcusu Bradley Wiggins, dünyanın en zorlu bisiklet yarışını, Tour de France'ı kazandı.
 
 Büyük bir adım atamıyorsan, sorun değil. Dünden yüzde 1 daha iyi ol.
-Çünkü yüz yıllık bekleyiş, yüzde 1'lerle bitti.
+Çünkü kimsenin bisiklet satmadığı o takım, yüzde 1'lerle şampiyon oldu.
 
 (1 saniye sus)
 Ücretsiz başlangıç rehberi için yoruma PLAN yaz.   [sadece Instagram; YouTube sürümünde kesilir]
@@ -52,25 +53,28 @@ Büyük bir adım atamıyorsan, sorun değil. Dünden yüzde 1 daha iyi ol.
 
 VİRAL PUAN
 ---------------------------------------------------------------
-Kanca gücü             5  ("yüz yıl" ve "yüzde 1" çelişkisi)
+Kanca gücü             5  ("bisiklet bile satmadılar" şaşırtıcı ve herkese hitap ediyor)
 Merak / açık döngü     4  ("üçüncü örnek en ilginç")
 Özdeşleşme             4  (büyük adım atamayan herkes)
 Kaydetme / paylaşma    5  ("dünden %1 iyi ol" kaydedilir)
-Döngü sonu             5  (son cümle kancadaki "yüz yıl"a döner)
+Döngü sonu             5  (son cümle kancadaki "bisiklet satmayı reddetti"ye döner)
 ORTALAMA               4.6
 
 GÖRSEL PLAN (gerçek fotoğraflar, logo yok)
 ---------------------------------------------------------------
-- Kanca: dev "100+ YIL" yazısı, ardından "%1" yazısı ekrana çakılır.
+- Kanca: bisiklet fotoğrafının üstüne kırmızı "SATIŞ REDDEDİLDİ" damgası, ardından "%1" yazısı ekrana çakılır.
 - Brailsford fotoğrafı (CC BY-SA, Wikimedia Commons) + "Dave Brailsford" etiketi.
 - 3 örnek kartı: sele, yastık, el yıkama. 3 numaralı kart "?" ile kilitli başlar.
 - Küçük "%1" kutucukları üst üste dizilip büyük bir bloğa dönüşür.
-- 2012: Bradley Wiggins'in Tour de France fotoğrafı (CC BY 2.0) + "İLK İNGİLİZ" etiketi.
-- Son cümlede "100+ YIL" yazısı geri gelir (döngü).
+- 2012: Bradley Wiggins'in Tour de France fotoğrafı (CC BY 2.0) + "ŞAMPİYON" etiketi. Bayrak ve ülke adı yok.
+- Son cümlede "SATIŞ REDDEDİLDİ" damgası geri gelir ve üstü çizilip "ŞAMPİYON" olur (döngü).
 
 BİLGİ KONTROLÜ
 ---------------------------------------------------------------
-- Tour de France 1903'ten beri yapılıyor; ilk İngiliz kazanan Bradley Wiggins, 2012.
+- Brailsford takımın başına 2003'te geçti. James Clear'ın "Atomik Alışkanlıklar" kitabına göre
+  Avrupa'nın önde gelen bisiklet üreticilerinden biri, satışları zarar görür diye takıma bisiklet satmayı reddetmişti.
+- Bradley Wiggins 2012'de Tour de France'ı kazandı (Brailsford yönetimindeki takımla).
+- Takımın ülkesi bilerek söylenmiyor: hikâye herkese hitap etsin, odak ülkede değil yüzde 1 fikrinde kalsın.
 - Brailsford'un "marginal gains" (küçük kazanımlar) yaklaşımı: her alanda yaklaşık %1 iyileştirme.
 - Sele, kişisel yastık/yatak ve bir cerrahtan el yıkama eğitimi örnekleri
   Brailsford'un röportajlarında ve James Clear'ın "Atomik Alışkanlıklar" kitabında geçer.
@@ -103,7 +107,7 @@ KAMERAYA OKUNACAK METİN
 
 İnsanların yüzde 91'ini harekete geçiren şey motivasyon değil, tek bir cümleydi.
 
-İngiltere'de 248 kişiyle bir araştırma yapıldı. Hedef, düzenli spor yapmaktı.
+248 kişiyle bir araştırma yapıldı. Hedef, düzenli spor yapmaktı.
 Bir gruba sporun faydaları anlatıldı, yani motivasyon verildi.
 Başka bir gruptan ise buna ek olarak tek bir cümleyi tamamlamaları istendi.
 O cümleyi birazdan söyleyeceğim.
