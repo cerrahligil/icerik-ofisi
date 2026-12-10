@@ -10,9 +10,13 @@ gerçekçi ve çok hafif hareketli bir sahne oynar. Ferhat arka plandan ayrılma
    <hikâyeyi anlatan 3-4 obje>. <ana ışık kaynağı ve yönü> versus <ikinci ışık rengi>.
    Moody and calm, shallow depth of field, soft background bokeh, subtle film grain.
    Camera at seated eye level, horizon in the middle. No text, no logos, no brand marks, no people."
+   - KOMPOZİSYON (en önemli kural): Ferhat oturunca TV'nin ortasını ve solunu kapatıyor.
+     Sahnenin sol %55'i boş/karanlık olmalı; önemli objeler SAĞ %40'ta, yüksekliğin %25-75
+     bandında, büyük ve yakın plan. Prompta ekle: "composed for a presenter in front of the LEFT and
+     CENTER... ALL key objects clustered large and close-up in the RIGHT 40%".
+     Ferhat diğer tarafa oturursa: ffmpeg -vf hflip ile AYNA sürümü.
    - Gerçek kişi, marka logosu, okunabilir yazı YOK.
-   - Ana ışık kaynağı (lamba vb.) sahnenin SOLUNDA ya da ortasında olsun
-     (VL49 yüz ışığı soldan geliyor).
+   - VL49 yüz ışığı, sahnedeki ana ışık (lamba) hangi taraftaysa o taraftan gelir.
 2. Döngü videosu: python3 araclar/canlandir.py sahne.png <Ad>
    - 20 sn kusursuz döngü + 10 dk sürüm, 1920x1080, 25 fps, H.264 (TV USB uyumlu).
    - Hafif yakınlaşma, lamba titreşimi, toz zerreleri, hafif bulanıklık (moiré önler), %88 parlaklık.
@@ -32,5 +36,6 @@ IŞIK EŞLEŞTİRME KURALI
 - Pocket 3: 4K 25fps, anti-flicker 50 Hz, manuel beyaz dengesi (VL49 ile aynı K), Normal renk.
 
 SAHNE ARŞİVİ
-- Nike (Gün 1): 1960'lar akşam çalışma odası; defter, hesap makinesi, ayakkabı kutusu, pencerede alacakaranlık.
-  Işık: VL49 4000K soldan; çubuk mavi %25 sağ arkadan.
+- Nike (Gün 1) v2: 1960'lar akşam, masa köşesi sağda (lamba, defter, ayakkabılar, hesap makinesi), sol boş.
+  Işık: VL49 4000K kameradan bakınca SAĞDAN (lamba tarafı); çubuk mavi %15-20 sol arkadan, isteğe bağlı.
+  v1 (objeler ortada) Ferhat'ın arkasında kaldığı için kullanılmadı.
