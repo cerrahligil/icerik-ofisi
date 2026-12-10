@@ -27,6 +27,7 @@ Ses efektleri
 
 Müzik
 - Instagram kütüphanesinden sakin bir parça, ses %10-15.
+- Öneri yapmadan önce belgeler/Muzik_Gecmisi.txt okunur; aynı parça tekrar önerilmez.
 
 Ses temizliği
 - Önce sessiz anlardan oda gürültüsünün profili çıkarılır, uğultu o profile göre temizlenir.
