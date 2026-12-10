@@ -1,0 +1,31 @@
+TV SAHNESİ REHBERİ (Seviye 1: "TV penceresi")
+=============================================
+Ferhat'ın arkasında 65" LG NanoCell 4K TV var. Her videoda TV'de konuya uygun,
+gerçekçi ve çok hafif hareketli bir sahne oynar. Ferhat arka plandan ayrılmaz,
+ışık sahneye uydurulur.
+
+ÜRETİM
+1. Sahne görseli: ElevenLabs bytedance-seedream-5-pro (16:9, 2K). Prompt kalıbı:
+   "Wide 16:9 cinematic still, photorealistic. <mekân, dönem, saat>, no people.
+   <hikâyeyi anlatan 3-4 obje>. <ana ışık kaynağı ve yönü> versus <ikinci ışık rengi>.
+   Moody and calm, shallow depth of field, soft background bokeh, subtle film grain.
+   Camera at seated eye level, horizon in the middle. No text, no logos, no brand marks, no people."
+   - Gerçek kişi, marka logosu, okunabilir yazı YOK.
+   - Ana ışık kaynağı (lamba vb.) sahnenin SOLUNDA ya da ortasında olsun
+     (VL49 yüz ışığı soldan geliyor).
+2. Döngü videosu: python3 araclar/canlandir.py sahne.png <Ad>
+   - 20 sn kusursuz döngü + 10 dk sürüm, 1920x1080, 25 fps, H.264 (TV USB uyumlu).
+   - Hafif yakınlaşma, lamba titreşimi, toz zerreleri, hafif bulanıklık (moiré önler), %88 parlaklık.
+3. Marka döngüleri (konu bağımsız): araclar/tv_dongu_marka.py
+
+IŞIK EŞLEŞTİRME KURALI
+- VL49 (yüz): sahnedeki ana ışıkla aynı yönden (sol) ve benzer renkte.
+  Sıcak lamba sahnesi -> 3800-4300K. Gündüz/ofis sahnesi -> 5000-5600K.
+- Çubuk RGB: sahnedeki ikinci ışığın rengiyle, Ferhat'ın sağ arkasından kenar ışığı
+  (pencere/gece -> mavi %20-30; neon şehir -> mor/pembe). İsteğe bağlı: TV arkasında hale.
+- Tavan lambası kapalı, perde kapalı. Yüz her zaman TV'den daha parlak.
+- Pocket 3: 4K 25fps, anti-flicker 50 Hz, manuel beyaz dengesi (VL49 ile aynı K), Normal renk.
+
+SAHNE ARŞİVİ
+- Nike (Gün 1): 1960'lar akşam çalışma odası; defter, hesap makinesi, ayakkabı kutusu, pencerede alacakaranlık.
+  Işık: VL49 4000K soldan; çubuk mavi %25 sağ arkadan.

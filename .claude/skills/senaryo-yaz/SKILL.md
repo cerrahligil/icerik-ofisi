@@ -82,6 +82,7 @@ Her senaryonun altına 1-5 arası puan yaz. Ortalama 4'ün altındaysa senaryoyu
 - Konuşma metni
 - Viral puan tablosu
 - Görsel plan: her cümlede ekranda ne olacağı, slayt veya foto kartı
+- TV sahnesi önerisi: arkadaki TV'de oynayacak gerçekçi sahne (1 cümle + İngilizce görsel prompt) ve ışık ayarı. Bkz. `belgeler/TV_Sahne_Rehberi.txt`
 - Çekim notları:
   - 5 sn sessizlik, cihazlar kapalı, mikrofon 15-20 cm
   - Dikey, 1080p 30 fps, ışık önden

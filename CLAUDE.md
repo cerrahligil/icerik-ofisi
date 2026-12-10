@@ -58,6 +58,7 @@ Ayrıntılar için `kallaway-kurgu` skill'ine ve `belgeler/Kurgu_Stili_ve_Cekim_
   - Alt y≥1590 boş kalır.
   - Sağ x≥960 (y 1170–1590) boş kalır.
 - Hikâye videolarında çizgi grafik yerine **gerçek fotoğraf** kartları kullanılır.
+- **Çekim seti:** Ferhat'ın arkasında 65" TV var. Her videoda TV'de konuya uygun gerçekçi bir sahne oynar, ışık sahneye uydurulur. Rehber: `belgeler/TV_Sahne_Rehberi.txt`.
 - İki sürüm çıkar:
   - Instagram: CTA "Yoruma PLAN yaz" ile.
   - YouTube Shorts: CTA'sız, son cümlede biter.
