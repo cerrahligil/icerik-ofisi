@@ -59,17 +59,22 @@ def crop(fr,cx,cy,z,ow,oh,fy=.40):
     cw=1080/z; ch=cw*oh/ow
     l=cl(cx-cw/2,0,fr.width-cw); tp=cl(cy-ch*fy,0,fr.height-ch)
     return fr.resize((ow,oh),Image.BILINEAR,box=(l,tp,l+cw,tp+ch))
+def gimg(i):
+    for j in (i,i-1,i+1,i-2,i+2):
+        f=f'{K}/g2/{j:05d}.jpg'
+        if os.path.exists(f): return Image.open(f).convert('RGBA')
+    raise FileNotFoundError(i)
 def frame(i,src):
     T=i/FPS; a,b,m,n=scene(T); intro=pr(T,a,a+.12)   # cut-in push
     if m=='split':
-        can=Image.open(f'{K}/g2/{i:05d}.jpg').convert('RGBA')
+        can=gimg(i)
         zc=1.0+.06*(1-intro)
         card=crop(src,540,460,zc*1.12,CW,CH,fy=.36).convert('RGBA')
         card.putalpha(cm)
         can.alpha_composite(shadow,(CX-60,CY-60)); can.alpha_composite(card,(CX,CY))
         style='face'; cy=1525
     elif m=='full':
-        can=Image.open(f'{K}/g2/{i:05d}.jpg').convert('RGBA'); can=can.resize((W,H)) if can.size!=(W,H) else can
+        can=gimg(i)
         style='face' if n=='satis' else 'light'; cy=1420
     else:
         z=facezoom(T,a)*(1+.07*(1-intro))
