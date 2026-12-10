@@ -9,7 +9,7 @@
 | — | Gün 4 · Herkesin onayını bekleme | Senaryo hazır (viral 4.8), çekim bekleniyor | Sara Blakely |
 | — | Gün 5 · "Çok geç" diye bir şey yok | Senaryo hazır (viral 4.6), çekim bekleniyor | Yorum sorusu, PLAN yok |
 | — | Gün 6 · 5.126 kez olmadı | Senaryo hazır (viral 4.8), çekim bekleniyor | James Dyson |
-| — | Mark Hughes ve Jim Rohn · Yanındaki doğru insan | Senaryo hazır (viral 4.8, ~70 sn), çekim bekleniyor | Hikâye · `senaryolar/2026-12-10_Mark_Hughes_ve_Jim_Rohn.txt` |
+| — | Mark Hughes ve Jim Rohn · Yanındaki doğru insan | Senaryo v2 hazır (uzun sürüm, viral 5.0, ~1 dk 50 sn), çekim bekleniyor | Hikâye · `senaryolar/2026-12-10_Mark_Hughes_ve_Jim_Rohn.txt` |
 | — | Reklam: Haftada 168 saat | Senaryo hazır (v3), çekim bekleniyor | Sadece bu videoya reklam · `OFİS: reklam` |
 
 ## Sıradaki adımlar
