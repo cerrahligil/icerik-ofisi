@@ -1,0 +1,67 @@
+GÜN 4 · HERKESIN ONAYINI BEKLEME  (Hikâye, yaklaşık 47 sn)
+Seri: İşini Bırakmadan Başla
+===============================================================
+
+KANCA: 3 SEÇENEK
+---------------------------------------------------------------
+[A - ÖNERİLEN] Merak: "Dünyaca bilinen bir markanın kurucusu, fikrini bir yıl boyunca en yakınlarından bile sakladı."
+[B] Çelişki: "Gündüzleri kapı kapı faks makinesi satıyordu. Akşamları ise kendi markasını kuruyordu."
+[C] Doğrudan sen: "Fikrini anlattığın herkes "boş iş" diyorsa, bu hikâyeyi dinle."
+
+(Metin A ile başlıyor. B veya C'yi seçersen, metindeki ilk cümlenin yerine onu söyle.)
+
+KAMERAYA OKUNACAK METİN
+---------------------------------------------------------------
+(5 saniye sus)
+
+Dünyaca bilinen bir markanın kurucusu, fikrini bir yıl boyunca en yakınlarından bile sakladı.
+Nedenini sona bırakıyorum, çünkü bence hepimiz bunu bir kez yaşadık.
+
+Sara Blakely, yedi yıl boyunca kapı kapı faks makinesi sattı.
+Bir gün külotlu çorabının ayak kısmını makasla kesti ve aklına bir fikir geldi.
+Kenara koyduğu 5 bin doları bu fikre yatırdı.
+Gündüzleri faks satmaya devam etti, akşamları fikri üzerinde çalıştı.
+
+Peki neden kimseye söylemedi?
+Çünkü bir fikir en kırılgan halindeyken, iyi niyetli bir "boş ver, olmaz" bile onu durdurabilir.
+O fikir bugün Spanx adında, dünyaca bilinen bir marka.
+
+Herkese anlatmak zorunda değilsin.
+Bazen en güçlü fikirler, bir yıl boyunca saklananlardır.
+
+(1 saniye sus)
+Ücretsiz başlangıç rehberi için yoruma PLAN yaz.   [sadece Instagram; YouTube sürümünde kesilir]
+
+(3 saniye sus)
+
+VİRAL PUAN
+---------------------------------------------------------------
+Kanca gücü             5  ("sakladı" merak uyandırıyor)
+Merak / açık döngü     5  ("neden sakladığını sona bırakıyorum")
+Özdeşleşme             5  ("boş ver, olmaz" sözünü duyan herkes)
+Kaydetme / paylaşma    4  (son cümle alıntılanır)
+Döngü sonu             5  (son cümle "bir yıl boyunca sakladı"ya döner)
+ORTALAMA               4.8
+
+GÖRSEL PLAN (gerçek fotoğraflar, logo yok)
+---------------------------------------------------------------
+- Kanca: kilitli bir defter / "GİZLİ" damgalı not kartı + "1 YIL".
+- Sara Blakely fotoğrafı (CC BY 3.0, David Shankbone, Wikimedia Commons).
+- "7 YIL · faks makinesi" etiketi; makas ve kesilen çorap ikonu (çizim, logo yok).
+- "5.000 $" fiyat etiketi, "Gündüz / Akşam" bölünmüş ekran.
+- "boş ver, olmaz" yazısı konuşma balonunda belirip kırmızıyla üstü çizilir.
+- Marka logosu GÖSTERİLMEZ; sadece "Spanx" kelimesi düz yazı olarak.
+
+BİLGİ KONTROLÜ
+---------------------------------------------------------------
+- Sara Blakely, Spanx'ı kurmadan önce yaklaşık 7 yıl Danka şirketinde kapı kapı faks makinesi sattı.
+- Çorabın ayak kısmını keserek fikri buldu; 5.000 $ birikimini yatırdı.
+- Fikrini yaklaşık bir yıl boyunca yakın çevresine anlatmadığını kendi röportajlarında söyler.
+- Not: Kazancından/servetinden söz edilmez (CLAUDE.md uyum kuralı).
+
+ÇEKİM NOTLARI
+- Kayda başlayınca 5 saniye hiç konuşmadan dur. Bitince 2-3 saniye sessiz kal.
+- Klima, vantilatör ve kombi kapalı olsun. Mikrofon ağzına 15-20 cm uzakta olsun.
+- Telefon dikey dursun. 1080p, 30 fps. Işık önünden gelsin, arkandan değil.
+- Kancayı 2-3 kez çek. En enerjik olanı ben seçerim.
+- Takılırsan o cümleyi baştan söyle, ben keserim.

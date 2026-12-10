@@ -26,10 +26,10 @@ Ferhat'ın isteği: her senaryo viral olma potansiyeli taşımalı. Amaç, izley
 **1. Kanca (ilk 1-2 sn) her şeyi belirler**
 - Her senaryo için **3 farklı kanca** yaz, en güçlüsünü öner. Ferhat çekimde istediğini seçer.
 - Kanca türleri:
-  - **Çelişki:** "Nike'ın kurucusu 5 yıl boyunca işini bırakmadı."
+  - **Çelişki:** "Nike'ın kurucusu, Nike'ı kurduktan sonra 5 yıl daha muhasebeci olarak çalıştı."
   - **Şaşırtıcı rakam:** "Haftada 168 saat var. 32'si kayboluyor."
   - **Doğrudan "sen":** "Vardiyadan çıkıp telefona bakıyorsan, bu video senin için."
-  - **Yanlış inanç:** "'Önce istifa et, sonra başla' en kötü tavsiye."
+  - **Yanlış inanç:** "Motivasyonun gelmesini beklemek, başlamamanın en kibar yolu."
   - **Merak açığı:** "Fabrikada öğrendiğim tek kural hayatımı değiştirdi."
 - Kanca **görsel olarak da** vurur: ilk karede büyük yazı, rakam ya da fotoğraf. Sessiz izleyen de anlamalı.
 - Selam, giriş ve "bugün size..." cümleleri yok. Direkt konuya gir.
@@ -70,6 +70,11 @@ Her senaryonun altına 1-5 arası puan yaz. Ortalama 4'ün altındaysa senaryoyu
 - İstifa etmeyi, işi bırakmayı ya da riskli bir davranışı hiçbir şekilde gündeme getirme; "biz böyle yapıyoruz", "en sık duyulan tavsiye" gibi karşılaştırmalarla bile. Ferhat, onu yetiştirenler ve ekibi kimseye işini bırakmayı önermez. Mesaj her zaman: işini bırakmadan, saatlerini yöneterek başlamak.
 - Ferhat'ın kişisel cümlelerini ("Ben de 3 yıldır...") ve klişe sözleri ("İstifa etmek cesaret ister...") kendisi istemedikçe ekleme.
 - Reklam senaryosunda şunlar yok: İskenderun, fabrika, vardiya, Herbalife, PLAN. Bkz. `senaryolar/Reklam_Videosu_Senaryo.txt`.
+
+## Ferhat'ın tercihleri (geri bildirimlerinden)
+- Metin, kameraya **doğrudan okunacak tam ve doğal cümlelerle** yazılır. Not gibi kısa parçalar ("1964. 500'er dolar.") kullanılmaz.
+- Her dosyada önce "KAMERAYA OKUNACAK METİN" bloğu temiz durur; notlar, görsel plan ve kaynaklar en altta olur.
+- Ferhat'ın konuşma hızı yaklaşık 2,2 kelime/sn. 45 sn için metin en fazla ~100 kelime olur.
 
 ## Çıktı dosyası
 `senaryolar/YYYY-AA-GG_konu.txt` adıyla kaydet. İçerik:

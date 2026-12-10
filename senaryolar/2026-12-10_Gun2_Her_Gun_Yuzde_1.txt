@@ -1,0 +1,68 @@
+GÜN 2 · HER GÜN %1  (Ders, yaklaşık 47 sn)
+Seri: İşini Bırakmadan Başla
+===============================================================
+
+KANCA: 3 SEÇENEK
+---------------------------------------------------------------
+[A - ÖNERİLEN] Rakam: "Yüz yılı aşkın süre boyunca hiçbir İngiliz bisikletçi Tour de France'ı kazanamamıştı."
+[B] Merak: "Bir bisiklet takımını şampiyon yapan şeylerden biri, otel odasına götürdükleri yastıklardı."
+[C] Doğrudan sen: "Hayatında büyük bir değişiklik yapamıyorsan, bu video tam senin için."
+
+(Metin A ile başlıyor. B veya C'yi seçersen, metindeki ilk cümlenin yerine onu söyle.)
+
+KAMERAYA OKUNACAK METİN
+---------------------------------------------------------------
+(5 saniye sus)
+
+Yüz yılı aşkın süre boyunca hiçbir İngiliz bisikletçi Tour de France'ı kazanamamıştı.
+Sonra takımın başına gelen Dave Brailsford garip bir şey yaptı.
+Her şeyi sadece yüzde 1 iyileştirmeye karar verdi.
+Üçüncü örnek en ilginci, onu sona sakladım.
+
+Önce seleleri daha rahat hale getirdiler.
+Sonra sporcular iyi uyusun diye, otellere kendi yastıklarını götürdüler.
+Ve üçüncüsü...
+Bir cerrah çağırıp sporculara ellerini doğru yıkamayı öğrettiler. Çünkü hastalanan sporcu antrenman kaçırıyordu.
+
+Tek tek bakınca hiçbiri önemli görünmüyor.
+Ama 2012'de Bradley Wiggins, Tour de France'ı kazanan ilk İngiliz oldu.
+
+Büyük bir adım atamıyorsan, sorun değil. Dünden yüzde 1 daha iyi ol.
+Çünkü yüz yıllık bekleyiş, yüzde 1'lerle bitti.
+
+(1 saniye sus)
+Ücretsiz başlangıç rehberi için yoruma PLAN yaz.   [sadece Instagram; YouTube sürümünde kesilir]
+
+(3 saniye sus)
+
+VİRAL PUAN
+---------------------------------------------------------------
+Kanca gücü             5  ("yüz yıl" ve "yüzde 1" çelişkisi)
+Merak / açık döngü     4  ("üçüncü örnek en ilginç")
+Özdeşleşme             4  (büyük adım atamayan herkes)
+Kaydetme / paylaşma    5  ("dünden %1 iyi ol" kaydedilir)
+Döngü sonu             5  (son cümle kancadaki "yüz yıl"a döner)
+ORTALAMA               4.6
+
+GÖRSEL PLAN (gerçek fotoğraflar, logo yok)
+---------------------------------------------------------------
+- Kanca: dev "100+ YIL" yazısı, ardından "%1" yazısı ekrana çakılır.
+- Brailsford fotoğrafı (CC BY-SA, Wikimedia Commons) + "Dave Brailsford" etiketi.
+- 3 örnek kartı: sele, yastık, el yıkama. 3 numaralı kart "?" ile kilitli başlar.
+- Küçük "%1" kutucukları üst üste dizilip büyük bir bloğa dönüşür.
+- 2012: Bradley Wiggins'in Tour de France fotoğrafı (CC BY 2.0) + "İLK İNGİLİZ" etiketi.
+- Son cümlede "100+ YIL" yazısı geri gelir (döngü).
+
+BİLGİ KONTROLÜ
+---------------------------------------------------------------
+- Tour de France 1903'ten beri yapılıyor; ilk İngiliz kazanan Bradley Wiggins, 2012.
+- Brailsford'un "marginal gains" (küçük kazanımlar) yaklaşımı: her alanda yaklaşık %1 iyileştirme.
+- Sele, kişisel yastık/yatak ve bir cerrahtan el yıkama eğitimi örnekleri
+  Brailsford'un röportajlarında ve James Clear'ın "Atomik Alışkanlıklar" kitabında geçer.
+
+ÇEKİM NOTLARI
+- Kayda başlayınca 5 saniye hiç konuşmadan dur. Bitince 2-3 saniye sessiz kal.
+- Klima, vantilatör ve kombi kapalı olsun. Mikrofon ağzına 15-20 cm uzakta olsun.
+- Telefon dikey dursun. 1080p, 30 fps. Işık önünden gelsin, arkandan değil.
+- Kancayı 2-3 kez çek. En enerjik olanı ben seçerim.
+- Takılırsan o cümleyi baştan söyle, ben keserim.
