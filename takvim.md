@@ -13,6 +13,7 @@
 | — | Reklam: Haftada 168 saat | Senaryo hazır (v3), çekim bekleniyor | Sadece bu videoya reklam · `OFİS: reklam` |
 
 ## Sıradaki adımlar
+- **İş geliştirme konuşmasına devam:** Ferhat sunumlarını gönderecek. Notlar: `belgeler/Is_Gelistirme_Notlari.md`.
 - Nike videosunu paylaş: IG (kapak + açıklama + sabit yorum) ve YT Shorts. Bilgisayar bağlanınca Meta Business Suite'te planlanabilir.
 - Sonraki çekimlerde TV'de oynatıcı çubuğunu gizle (Nike'ta görüntüden temizlendi).
 - Bilgisayar kurulumu: Claude masaüstü + Claude in Chrome + Remote Control klasörü "Icerik_Ofisi".
