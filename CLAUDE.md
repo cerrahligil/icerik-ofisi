@@ -71,6 +71,7 @@ Ayrıntılar için `kallaway-kurgu` skill'ine ve `belgeler/Kurgu_Stili_ve_Cekim_
 - `belgeler/`: ofis talimatı, kurgu stili, reklam kampanyası, PLAN DM metinleri, PDF rehber.
 - `senaryolar/`: yazılan senaryolar. Her yeni senaryo buraya `YYYY-AA-GG_konu.txt` olarak eklenir.
 - `ornek_proje/`: Kaplumbağa ve Tavşan videosunun `scenes.json` ve `words.json` dosyaları (referans).
+- `projeler/<video>/`: her kurgu işinin ayar dosyaları (kesim listesi, slaytlar, efekt zamanları). Örnek: `projeler/nike/`.
 - `takvim.md`: çekilen, paylaşılan ve sıradaki videolar. Her işten sonra güncelle.
 
 ## Çalışma düzeni

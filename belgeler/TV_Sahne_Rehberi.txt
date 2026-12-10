@@ -33,6 +33,8 @@ IŞIK EŞLEŞTİRME KURALI
 - Çubuk RGB: sahnedeki ikinci ışığın rengiyle, Ferhat'ın sağ arkasından kenar ışığı
   (pencere/gece -> mavi %20-30; neon şehir -> mor/pembe). İsteğe bağlı: TV arkasında hale.
 - Tavan lambası kapalı, perde kapalı. Yüz her zaman TV'den daha parlak.
+- TV'de oynatıcı çubuğu, saat veya menü görünmesin: videoyu başlattıktan sonra kumandadan arayüzü gizle
+  (Nike çekiminde TV'nin altında ilerleme çubuğu kaldı, kurguda yamayla temizlendi).
 - Pocket 3: 4K 25fps, anti-flicker 50 Hz, manuel beyaz dengesi (VL49 ile aynı K), Normal renk.
 
 SAHNE ARŞİVİ

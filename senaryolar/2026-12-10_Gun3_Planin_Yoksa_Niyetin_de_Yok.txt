@@ -66,3 +66,22 @@ BİLGİ KONTROLÜ
 - Telefon dikey dursun. 1080p, 30 fps. Işık önünden gelsin, arkandan değil.
 - Kancayı 2-3 kez çek. En enerjik olanı ben seçerim.
 - Takılırsan o cümleyi baştan söyle, ben keserim.
+
+TV SAHNESİ ÖNERİSİ
+---------------------------------------------------------------
+Sahne: Gece, sade bir mutfak masasının köşesi. Açık bir haftalık ajanda ve üzerinde kalem,
+küçük bir çalar saat, dumanı tüten bir çay ve sıcak bir masa lambası. Hepsi sağda, sol boş.
+("Saatini ve yerini yaz" mesajını görsel olarak anlatır. Yazı yok, logo yok.)
+
+İngilizce görsel prompt (ElevenLabs seedream, 16:9):
+Wide 16:9 cinematic still, photorealistic. A quiet kitchen table corner at night in a modest
+modern apartment, no people. Composed for a presenter in front of the LEFT and CENTER: the left
+55% is a dark, softly blurred empty wall. ALL key objects clustered large and close-up in the
+RIGHT 40%, between 25% and 75% of the frame height: an open paper weekly planner with a pen lying
+across it, a small analog alarm clock, a steaming glass of tea, a warm desk lamp. Warm tungsten
+lamp light from the right versus cool blue moonlight from a window at the far right edge. Moody
+and calm, shallow depth of field, soft background bokeh, subtle film grain. Camera at seated eye
+level, horizon in the middle. No text, no logos, no brand marks, no people.
+
+Işık: VL49 4000K, kameradan bakınca SAĞDAN (lamba tarafı). Çubuk ışık mavi %20, sol arkadan.
+TV'de oynatıcı çubuğu/saat göstergesi görünmesin: videoyu başlatınca kumandadan menüyü gizle.
