@@ -2,6 +2,11 @@ Müzik geçmişi
 Amaç: aynı parçaları tekrar tekrar önermemek. Her öneri ve kullanılan parça buraya yazılır.
 Yeni öneri yapmadan önce bu liste okunur; burada geçen parçalar tekrar önerilmez.
 
+Ferhat'ın müzik zevki (2026-12-11):
+- Sözsüz, orta tempolu parçalar seviyor; ne çok hareketli ne çok yavaş.
+- Piyano/hüzünlü sinematik parçalar zevkini yansıtmıyor. Varsayılan öneri piyano değil:
+  lo-fi / chillhop, downtempo, hafif elektronik, akustik gitarlı groove gibi orta tempolu enstrümantaller.
+
 Daha önce önerilen (tekrar önerme):
 - Ludovico Einaudi – Experience
 - Ludovico Einaudi – Nuvole Bianche
