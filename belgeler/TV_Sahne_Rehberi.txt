@@ -41,3 +41,6 @@ SAHNE ARŞİVİ
 - Nike (Gün 1) v2: 1960'lar akşam, masa köşesi sağda (lamba, defter, ayakkabılar, hesap makinesi), sol boş.
   Işık: VL49 4000K kameradan bakınca SAĞDAN (lamba tarafı); çubuk mavi %15-20 sol arkadan, isteğe bağlı.
   v1 (objeler ortada) Ferhat'ın arkasında kaldığı için kullanılmadı.
+- İmam Gazali · İçindeki şehir: akşam, ahşap masa sağda; satranç tahtası (şah ve vezir önde), deri kitap, pirinç masa lambası;
+  pencerede soğuk ay ışığı en sağda. Sol %55 boş duvar. Dosyalar: Cekim_Seti/Gazali_TV_Sahne(.png/_20sn/_10dk) ve _AYNA sürümü.
+  Işık: VL49 4000K kameradan bakınca SAĞDAN (lamba tarafı); çubuk mavi %20 sol arkadan.
