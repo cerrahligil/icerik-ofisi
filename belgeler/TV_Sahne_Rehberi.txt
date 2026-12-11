@@ -22,6 +22,15 @@ gerçekçi ve çok hafif hareketli bir sahne oynar. Ferhat arka plandan ayrılma
    - Hafif yakınlaşma, lamba titreşimi, toz zerreleri, hafif bulanıklık (moiré önler), %88 parlaklık.
 3. Marka döngüleri (konu bağımsız): araclar/tv_dongu_marka.py
 
+DİKEY ÇEKİM KURALI (2026-12-11, Ferhat'ın geri bildirimi)
+- Dikey (9:16) kadrajda TV, kadrajın üst-orta kısmında kalıyor: TV'nin tam genişliği görünür ama
+  baş ortayı, omuzlar ve gövde TV'nin alt %40'ını kapatır. Görünen alanlar: TV'nin ÜST %60'ı, SOL ve SAĞ uçları.
+- Telefon kamerası TV'yi yumuşak ve düşük kontrastlı çeker; küçük nesneler (satranç taşı, ayakkabı) anlaşılmaz.
+- Bu yüzden sahne: BÜYÜK, SADE, YÜKSEK KONTRASTLI şekiller (silüet + aydınlık gökyüzü gibi);
+  ana öğeler üst %25-75 bandında, sol ve sağ üçte birde; orta ve alt kısım sakin/karanlık.
+- Üretimden sonra önizleme: araclar/tv_onizleme.py (sahneyi Nike çekim karesinde TV alanına koyup kişiyi önde bırakır).
+  Örnek: Cekim_Seti/Gazali_TV_Sehir_Sen_Onundeyken.jpg. (Çalışma yolları scratchpad'e göre; gerekirse düzenle.)
+
 MESAFELER
 - Sırt ile TV ekranı arası: 120-150 cm (başlangıç 130 cm). Gözler TV'nin alt üçte biri hizasında.
 - Kamera yüze 80-100 cm, göz hizasında. VL49 yüze 60-80 cm.
@@ -41,6 +50,8 @@ SAHNE ARŞİVİ
 - Nike (Gün 1) v2: 1960'lar akşam, masa köşesi sağda (lamba, defter, ayakkabılar, hesap makinesi), sol boş.
   Işık: VL49 4000K kameradan bakınca SAĞDAN (lamba tarafı); çubuk mavi %15-20 sol arkadan, isteğe bağlı.
   v1 (objeler ortada) Ferhat'ın arkasında kaldığı için kullanılmadı.
-- İmam Gazali · İçindeki şehir: akşam, ahşap masa sağda; satranç tahtası (şah ve vezir önde), deri kitap, pirinç masa lambası;
+- İmam Gazali · İçindeki şehir v1 (KULLANILMADI, dikeyde nesneler küçük kaldı): akşam, ahşap masa sağda; satranç tahtası (şah ve vezir önde), deri kitap, pirinç masa lambası;
   pencerede soğuk ay ışığı en sağda. Sol %55 boş duvar. Dosyalar: Cekim_Seti/Gazali_TV_Sahne(.png/_20sn/_10dk) ve _AYNA sürümü.
   Işık: VL49 4000K kameradan bakınca SAĞDAN (lamba tarafı); çubuk mavi %20 sol arkadan.
+- İmam Gazali · İçindeki şehir v2: pencereden alacakaranlıkta eski taş şehir silüeti, kuleler sol ve sağda, alt karanlık.
+  Dosyalar: Cekim_Seti/Gazali_TV_Sehir(.png/_20sn/_10dk), önizleme _Sen_Onundeyken.jpg.

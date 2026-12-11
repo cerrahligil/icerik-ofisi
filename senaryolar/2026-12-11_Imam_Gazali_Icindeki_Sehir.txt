@@ -68,16 +68,16 @@ GÖRSEL PLAN (gerçek görseller, logo yok, kişi tasviri yok)
 - Görsel dil Nike videosuyla aynı: kâğıt kartlar, etiketler. Hat ve Arapça yazı yok (dini sohbet havası vermemek için).
 - Kanca: eski bir şehir haritası (kamu malı gravür), üstüne "SENİN ŞEHRİN" etiketi ve "?" işareti.
 - "Kimya-yı Saadet": kitabın adı bir kart üzerinde, "İmam Gazali · yaklaşık 900 yıl önce" etiketi.
-- Şehir benzetmesi: satranç taşlarıyla anlatılır (Türkçede satrançta "Şah" ve "Vezir" var):
-  Şah taşı → "KALP = PADİŞAH", Vezir taşı → "AKIL = VEZİR", bir piyon → "İSTEKLER = MALİYE MÜDÜRÜ",
-  at taşı → "ÖFKE = EMNİYET AMİRİ". Her etiket konuşulurken tek tek gelir.
-- "Yalancıdır, başkalarının işine karışır": maliye müdürü piyonunun üstünde küçük bir konuşma balonu.
-- "Memleket harap olur": satranç tahtası devrilir (güçlü "bum" efekti).
+- Şehir benzetmesi: sade, çizim tarzı bir eski şehir haritası. Binalar konuşuldukça tek tek etiketlenir:
+  saray → "KALP = PADİŞAH", vezir konağı → "AKIL = VEZİR", hazine binası → "İSTEKLER = MALİYE MÜDÜRÜ",
+  karakol → "ÖFKE = EMNİYET AMİRİ". (Satranç fikri Ferhat'a açık gelmediği için bırakıldı.)
+- "Yalancıdır, başkalarının işine karışır": hazine binasının üstünde küçük bir konuşma balonu.
+- "Memleket harap olur": haritadaki şehrin ışıkları tek tek söner (güçlü "bum" efekti).
 - "Akşam işten yorgun döndün": iş çıkışı / akşam saati görseli. İki konuşma balonu:
   "Uzan, telefona bak, yarın başlarsın" (maliye müdürü, soluk) ve "Az da olsa, bugün yap" (vezir, parlak).
 - "Binek / süvari": kamu malı eski bir atlı gravürü veya minyatür (kaynak yazılır), "SEN = SÜVARİ" etiketi.
 - "Dizgini tutan sensin" not kartında büyük yazılır (kaydetme anı).
-- Son: satranç tahtası düzgün dizilmiş halde geri gelir, Vezir taşı öne çıkar (döngü).
+- Son: şehrin ışıkları yeniden yanar, vezir konağı parlar (döngü).
 - Herbalife adı ve ürün yok. "Bağımsız Herbalife Distribütörü" ibaresi sadece açıklama metninde.
 
 BİLGİ KONTROLÜ
@@ -122,24 +122,21 @@ Diğer:
   vezirin sözünü sakin ve kararlı bir sesle söyleyebilirsin.
 - Kancayı 2-3 kez çek. En iyisini ben seçerim. Takılırsan cümleyi baştan söyle.
 
-TV SAHNESİ ÖNERİSİ
+TV SAHNESİ (HAZIR)
 ---------------------------------------------------------------
-Sahne: Akşam, ahşap bir masa üzerinde kurulu bir satranç tahtası. Şah ve vezir öne çıkmış,
-yanında eski bir kitap ve sıcak bir masa lambası. Hepsi sağda, sol boş.
-("İçindeki şehir: padişah ve vezir" fikrini anlatır. Yazı yok, logo yok.)
+Sahne: Karanlık bir odadan, geniş bir pencereden görünen eski bir taş şehir. Alacakaranlık:
+ufukta turuncu, yukarıda koyu mavi gökyüzü; evlerde sıcak sarı ışıklar. En belirgin kuleler ve ışıklar
+SOL ve SAĞ üçte birde, orta sakin (başın orayı kapatıyor). Alt kısım karanlık (gövden orayı kapatıyor).
+("İçindeki şehir" fikri ilk bakışta anlaşılır. Yazı, logo, insan, dini sembol yok.)
 
-İngilizce görsel prompt (ElevenLabs seedream, 16:9):
-Wide 16:9 cinematic still, photorealistic. An old wooden table in a quiet room in the evening,
-no people. Composed for a presenter in front of the LEFT and CENTER: the left 55% is a dark,
-softly blurred wall. ALL key objects clustered large and close-up in the RIGHT 40%, between 25%
-and 75% of the frame height: a classic wooden chess set mid-game with the king and queen pieces
-standing forward in sharp focus, an old closed leather-bound book beside the board, and a warm
-brass desk lamp. Warm lamp light from the right versus faint cool blue window light at the far
-right edge. Calm, thoughtful mood, shallow depth of field, soft bokeh, subtle film grain. Camera at
-seated eye level. No text, no logos, no people, no faces.
+Dosyalar: Cekim_Seti/Gazali_TV_Sehir_10dk.mp4 (USB), _20sn.mp4, .png
+Önizleme: Cekim_Seti/Gazali_TV_Sehir_Sen_Onundeyken.jpg (dikey çekimde arkanda nasıl göründüğü)
+Sahne simetrik olduğu için ayna sürümüne gerek yok.
 
-Işık: VL49 4000K, kameradan bakınca SAĞDAN (lamba tarafı). Çubuk ışık mavi %20, sol arkadan.
+Işık: Sahnede tek güçlü ışık kaynağı yok, gökyüzü turuncu-mavi. VL49 3800-4000K, önden hafif sağdan.
+Çubuk ışık mavi %20, arkadan (TV kenarına hale). Yüz her zaman TV'den parlak olsun.
 TV'de oynatıcı çubuğu/saat göstergesi görünmesin: videoyu başlatınca kumandadan menüyü gizle.
+(İlk deneme satranç sahnesiydi: Cekim_Seti/Gazali_TV_Sahne*. Dikey çekimde nesneler küçük kaldığı için değiştirildi.)
 
 KAYNAKLAR
 ---------------------------------------------------------------
