@@ -77,6 +77,7 @@ Her senaryonun altına 1-5 arası puan yaz. Ortalama 4'ün altındaysa senaryoyu
 - Ferhat'ın konuşma hızı yaklaşık 2,2 kelime/sn. 45 sn için metin en fazla ~100 kelime olur.
 - Gerçek kişilerin geçmişi saygılı anlatılır. "Serseri", "sorunlu çocuk", "kötü yollara girdi", okulu bırakma, bağımlılık gibi yanlış anlaşılabilecek veya kişiyi küçük düşüren ifadeler kullanılmaz; zorluk "zor bir çocukluk", "zor günler geçirdi" gibi sade bir dille verilir. Özellikle Herbalife kurucuları ve yöneticileri hakkında.
 - Türkiye'de boykot gündeminde olan markaların (Nike, Starbucks, McDonald's, Coca-Cola gibi) hikâyeleri seçilmez; seçilirse marka değil kişi öne çıkar ve "reklam değil" çerçevesi açık olur. Nike videosuna "boykot markasının reklamı" yorumu geldi (2026-12-11). Siyasi tartışmaya girilmez.
+- İmam Gazali gibi dini şahsiyetler: her zaman tam ve saygılı adla ("İmam Gazali") anılır. Video dini sohbet gibi değil, sabır/disiplin/çalışma dersi gibi kurulur. Alıntılar yalnızca eserin kendisinden (ör. Kimya-yı Saadet) ve birebir yapılır; uyarlama kısımları "Şimdi düşün" gibi bir geçişle ayrılır. Hat ve Arapça yazı kullanılmaz, kişi tasviri yapılmaz.
 - Hikâyeler herkese hitap eder: ülke ve milliyet öne çıkarılmaz ("İngiliz", "İngiltere takımı", "Amerikalı" gibi). Kanca ve son cümle ülkeye değil, olaya ve derse dayanır. Ülke sadece hikâye için şartsa bir kez ve kısaca geçer ("Oregon" gibi yer adı yeterli).
 
 ## Çıktı dosyası
