@@ -1,6 +1,6 @@
-İMAM GAZALİ · ÜÇ YIL, HER GÜN BİRAZ  (Hikâye / disiplin, yaklaşık 80 sn)
+İMAM GAZALİ · ÜÇ YIL, HER GÜN BİRAZ  (Hikâye / disiplin, yaklaşık 90 sn)
 Seri: İşini Bırakmadan Başla
-Sürüm: v2 (Ferhat'ın isteğiyle: dini sohbet havası yok; odak sabır, disiplin ve çalışma)
+Sürüm: v3 (Ferhat'ın isteğiyle: dini sohbet havası yok; odak sabır, disiplin ve çalışma; Kimya-yı Saadet'ten "iki asker")
 ===============================================================
 
 KANCA: 3 SEÇENEK
@@ -33,13 +33,15 @@ Gazali bu sözü kendine ders edindi ve bir karar verdi: Bütün notlarını ezb
 Bir günde değil. Her gün biraz. Tam üç yıl boyunca.
 Üç yılın sonunda o notlar artık kâğıtta değil, kendi aklındaydı.
 
-Gazali yıllar sonra alışkanlık üzerine şöyle bir örnek verdi:
-Güzel yazı yazmak isteyen, güzel yazanlar gibi yazmaya her gün devam eder.
-Önce zorlanır. Ama tekrar ede ede, o iş onun huyu olur.
-Yani disiplin bir günde gelmez. Tekrarla gelir.
+Gazali yıllar sonra "Kimya-yı Saadet" kitabında sabrı şöyle anlattı:
+İnsanın içinde iki asker vardır. Biri "yap" der, öbürü "yapma".
+Aralarındaki kavga hiç bitmez.
+Sabır, doğru olanı isteyen askerin geri çekilmemesidir.
 
-Sen de belki işten yorgun dönüyorsun. Büyük bir şey yapmana gerek yok.
-Her gün biraz. Gazali'nin üç yılı da böyle geçti.
+Sen de akşam işten yorgun döndüğünde o kavgayı duyuyorsun.
+Biri "Bugün dinlen, yarın başlarsın" diyor.
+Öbürü "Kalk, az da olsa bugün yap" diyor.
+Gazali'nin üç yılı, o ikinci askerin her gün biraz kazanmasıyla geçti.
 
 Eşkıya onun çantasını aldı ama ona hayatının dersini verdi:
 Gerçekten senin olan, her gün tekrar ederek kazandığındır.
@@ -50,14 +52,14 @@ Her gün biraz da olsa düzenli yaptığın tek şey ne? Yoruma yaz.
 
 (3 saniye sus)
 
-Tahmini süre: ~180 kelime, yaklaşık 80-85 sn.
+Tahmini süre: ~200 kelime, yaklaşık 90 sn.
 
 VİRAL PUAN
 ---------------------------------------------------------------
 Kanca gücü             5  (eşkıya + "tek cümle" + "üç yıl her gün": güçlü merak)
 Merak / açık döngü     5  ("o cümleyi birazdan söyleyeceğim")
 Özdeşleşme             5  ("işten yorgun dönüyorsun", "her gün biraz": vardiyalı çalışan herkes)
-Kaydetme / paylaşma    5  ("disiplin bir günde gelmez, tekrarla gelir" kaydedilir)
+Kaydetme / paylaşma    5  ("içindeki iki asker" herkesin yaşadığı bir an; kaydedilir ve paylaşılır)
 Döngü sonu             5  (son cümle eşkıyaya ve çantaya döner)
 ORTALAMA               5.0
 
@@ -71,9 +73,11 @@ GÖRSEL PLAN (gerçek görseller, logo yok, kişi tasviri yok)
 - Notlar: Wikimedia Commons'tan eski bir el yazması sayfası (kamu malı, kaynak yazılır).
 - Reisin cümlesi: koyu ekranda büyük harflerle, tek başına (videonun en önemli anı; güçlü "bum" efekti).
 - "Her gün biraz. Tam üç yıl": günlerin üstü tek tek çizilen bir takvim, sayaç 1'den 1.095'e hızla akar.
-- Güzel yazı örneği: kalemle yazılan bir satır, her tekrarda daha düzgün hale gelen üç satır (1. gün / 100. gün / 1000. gün).
-- "Disiplin bir günde gelmez. Tekrarla gelir." not kartında büyük yazılır (kaydetme anı).
-- "İşten yorgun dönüyorsun": vardiya saati / iş çıkışı görseli, ardından "HER GÜN BİRAZ" etiketi.
+- "İki asker": ekran ikiye bölünür, iki satranç piyonu/oyuncak asker karşı karşıya. Üstlerinde "YAP" ve "YAPMA" etiketleri.
+- "Sabır, doğru olanı isteyen askerin geri çekilmemesidir." not kartında büyük yazılır (kaydetme anı).
+- "İşten yorgun dönüyorsun": iş çıkışı / akşam saati görseli. İki konuşma balonu:
+  "Bugün dinlen, yarın başlarsın" (soluk) ve "Kalk, az da olsa bugün yap" (parlak).
+- "İkinci asker her gün biraz kazandı": takvim sayacındaki çizgilerin yanında küçük zafer işaretleri.
 - Son: çanta görseli geri gelir (döngü).
 - Herbalife adı ve ürün yok. "Bağımsız Herbalife Distribütörü" ibaresi sadece açıklama metninde.
 
@@ -88,10 +92,13 @@ BİLGİ KONTROLÜ
    TDV İslâm Ansiklopedisi sayfası otomatik olarak açılamadı; çekimden önce elle bakılabilir.)
 - Reisin sözü birebir çeviri değil, anlamca aktarılmıştır. Kaynaklarda küçük ifade farkları var.
 - "Her gün biraz" ifadesi bir yorumdur: kaynak üç yıl boyunca ezberlediğini söyler; günlük program ayrıntısı vermez.
-- Güzel yazı örneği: Gazali, İhyâ'nın "Riyâzatü'n-nefs" (nefsi terbiye) bölümünde huyların tekrarla kazanıldığını
-  anlatırken iyi yazı yazmayı öğrenmek isteyen birinin, iyi yazanların yaptığını uzun süre tekrar ederek bunu
-  kendi huyu haline getirdiği örneğini verir. Metinde birebir alıntı değil, anlamca aktarım olarak verildi
-  ("şöyle bir örnek verdi").
+- "İki asker": Gazali, Farsça yazdığı "Kimyâ-yı Saâdet"in sabır bölümünde insanın içinde iki askerin (din isteği ve
+  hevâ/nefis isteği) sürekli çatıştığını anlatır: "O yap deyince beriki yapma der." Sabrı, din isteğinin hevâ isteğine
+  karşı direnmesi olarak tanımlar ve iki asker arasında çatışma olmayan yerde sabır olmayacağını söyler.
+  Metinde dinî terimler sadeleştirildi: "din isteği" yerine "doğru olanı isteyen asker" dendi. Anlam korunuyor,
+  ama birebir alıntı değil, anlamca aktarım.
+- "İşten yorgun döndüğünde" kısmı Gazali'nin sözü değil, Ferhat'ın izleyicisine uyarlamadır.
+- Yazı çevirileri arasında küçük ifade farkları var; videoda tırnak içinde birebir alıntı verilmiyor.
 - Gazali'nin Bağdat'taki görevinden ayrılması (1095) bilerek anlatılmıyor: "işi bırakma" çağrışımı yapar, serinin kuralına aykırı.
 - Ülke vurgusu yok: sadece şehir adları (Tus, Cürcan).
 - Saygılı dil kullanılır, abartı ve uydurma yok, siyasi veya boykot göndermesi yok.
@@ -130,6 +137,8 @@ KAYNAKLAR
 - http://www.islamilimleri.com/Ktphn/Kitablar/19/Html/06Cild/2/19.htm ("Gazâlî" maddesi, Sübkî'ye atıfla)
 - TDV İslâm Ansiklopedisi, "Gazzâlî" maddesi (elle kontrol için): https://islamansiklopedisi.org.tr/gazzali
 - Tâceddin es-Sübkî, Tabakâtü'ş-Şâfiiyyeti'l-Kübrâ, Gazali biyografisi (eşkıya olayı)
-- Gazali, İhyâu Ulûmi'd-Dîn, "Riyâzatü'n-nefs" bölümü (huyların tekrarla kazanılması, güzel yazı örneği)
+- Gazali, Kimyâ-yı Saâdet, sabır bölümü ("iki asker")
+- https://www.haydinamaza.net/templates/default/ekitap/kimya-i-saadet/index.html (Türkçe metin)
+- https://www.academia.edu/6819054/Kimy%C3%A2_i_Sa%C3%A2det_%C4%B0mam_Gaz%C3%A2li
 - https://www.ghazali.org/articles/crisis-old.htm
 - https://www.livingislam.org/ghaz_e.html
