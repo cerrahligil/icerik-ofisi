@@ -6,9 +6,9 @@
 | 2026-12-10 | Nike Hikâyesi (Gün 1) | **Silindi** (2026-12-11): boykot hassasiyeti. Bundan sonra marka değil konu üzerine video. Kurgu ayarları arşivde | `senaryolar/2026-12-10_Nike_Hikayesi_Metinler.txt` · proje: `projeler/nike/` |
 | — | Gün 2 · Her gün %1 | Senaryo hazır (viral 4.6), çekim bekleniyor | `senaryolar/2026-12-10_Gun2_*` |
 | — | Gün 3 · Planın yoksa niyetin de yok | **Sıradaki çekim.** Senaryo + TV sahnesi hazır (viral 4.6) | Yorum sorusu, PLAN yok |
-| — | Gün 4 · Herkesin onayını bekleme | Senaryo hazır (viral 4.8), çekim bekleniyor | Sara Blakely |
+| — | Gün 4 · Herkesin onayını bekleme | Senaryo v2 hazır (konu odaklı, isim/marka yok, viral 5.0), çekim bekleniyor | Fikrini korumak |
 | — | Gün 5 · "Çok geç" diye bir şey yok | Senaryo hazır (viral 4.6), çekim bekleniyor | Yorum sorusu, PLAN yok |
-| — | Gün 6 · 5.126 kez olmadı | Senaryo hazır (viral 4.8), çekim bekleniyor | James Dyson |
+| — | Gün 6 · 5.126 kez olmadı | Senaryo v2 hazır (konu odaklı, isim/marka yok, viral 4.8), çekim bekleniyor | Vazgeçmemek |
 | — | Mark Hughes ve Jim Rohn · Bir amaç ve doğru insan | Beklemede: v3 Ferhat'ın içine sinmedi, paylaşılmayabilir | Hikâye · `senaryolar/2026-12-10_Mark_Hughes_ve_Jim_Rohn.txt` |
 | — | İmam Gazali · İçindeki şehir | Senaryo v4 hazır (kıssadan hisse, sadece Kimya-yı Saadet alıntıları, viral 5.0, ~85 sn), çekim bekleniyor | Hikâye · Nike'a gelen boykot yorumundan sonra öneri |
 | — | Reklam: Haftada 168 saat | Senaryo hazır (v3), çekim bekleniyor | Sadece bu videoya reklam · `OFİS: reklam` |

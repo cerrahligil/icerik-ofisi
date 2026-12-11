@@ -1,12 +1,13 @@
-GÜN 4 · HERKESIN ONAYINI BEKLEME  (Hikâye, yaklaşık 47 sn)
+GÜN 4 · HERKESIN ONAYINI BEKLEME  (Konu: fikrini korumak, yaklaşık 45 sn)
 Seri: İşini Bırakmadan Başla
+Sürüm: v2 (konu odaklı; kişi ve marka adı yok)
 ===============================================================
 
 KANCA: 3 SEÇENEK
 ---------------------------------------------------------------
-[A - ÖNERİLEN] Merak: "Dünyaca bilinen bir markanın kurucusu, fikrini bir yıl boyunca en yakınlarından bile sakladı."
-[B] Çelişki: "Gündüzleri kapı kapı faks makinesi satıyordu. Akşamları ise kendi markasını kuruyordu."
-[C] Doğrudan sen: "Fikrini anlattığın herkes "boş iş" diyorsa, bu hikâyeyi dinle."
+[A - ÖNERİLEN] Yanlış inanç: "Bir fikri öldürmenin en kolay yolu, onu çok erken herkese anlatmaktır."
+[B] Çelişki: "Gündüzleri kapı kapı satış yapıyordu. Akşamları kimseye söylemeden kendi fikri üzerinde çalışıyordu."
+[C] Doğrudan sen: "Fikrini anlattığın herkes "boş iş" diyorsa, bu videoyu sonuna kadar izle."
 
 (Metin A ile başlıyor. B veya C'yi seçersen, metindeki ilk cümlenin yerine onu söyle.)
 
@@ -14,50 +15,56 @@ KAMERAYA OKUNACAK METİN
 ---------------------------------------------------------------
 (5 saniye sus)
 
-Dünyaca bilinen bir markanın kurucusu, fikrini bir yıl boyunca en yakınlarından bile sakladı.
+Bir fikri öldürmenin en kolay yolu, onu çok erken herkese anlatmaktır.
 Nedenini sona bırakıyorum, çünkü bence hepimiz bunu bir kez yaşadık.
 
-Sara Blakely, yedi yıl boyunca kapı kapı faks makinesi sattı.
-Bir gün külotlu çorabının ayak kısmını makasla kesti ve aklına bir fikir geldi.
-Kenara koyduğu 5 bin doları bu fikre yatırdı.
-Gündüzleri faks satmaya devam etti, akşamları fikri üzerinde çalıştı.
+Bir kadın düşün. Yedi yıl boyunca kapı kapı satış yaptı.
+Bir gün aklına basit bir fikir geldi. Kenara koyduğu birikimi bu fikre ayırdı.
+Gündüzleri işine devam etti, akşamları fikri üzerinde çalıştı.
+Ve yaklaşık bir yıl boyunca bunu en yakınlarına bile söylemedi.
 
-Peki neden kimseye söylemedi?
+Peki neden?
 Çünkü bir fikir en kırılgan halindeyken, iyi niyetli bir "boş ver, olmaz" bile onu durdurabilir.
-O fikir bugün Spanx adında, dünyaca bilinen bir marka.
+O fikir yıllar sonra dünyaca bilinen bir işe dönüştü.
 
-Herkese anlatmak zorunda değilsin.
-Bazen en güçlü fikirler, bir yıl boyunca saklananlardır.
+Sen de bir şeye başlıyorsan, herkese anlatmak zorunda değilsin.
+Önce sessizce çalış. Onay değil, ilerleme ara.
+Çünkü bazen en güçlü fikirler, bir süre saklananlardır.
 
 (1 saniye sus)
 Ücretsiz başlangıç rehberi için yoruma PLAN yaz.   [sadece Instagram; YouTube sürümünde kesilir]
 
 (3 saniye sus)
 
+Tahmini süre: ~105 kelime, yaklaşık 45-50 sn.
+
 VİRAL PUAN
 ---------------------------------------------------------------
-Kanca gücü             5  ("sakladı" merak uyandırıyor)
-Merak / açık döngü     5  ("neden sakladığını sona bırakıyorum")
+Kanca gücü             5  ("fikri öldürmenin en kolay yolu" yanlış inancı yıkıyor)
+Merak / açık döngü     5  ("nedenini sona bırakıyorum")
 Özdeşleşme             5  ("boş ver, olmaz" sözünü duyan herkes)
-Kaydetme / paylaşma    4  (son cümle alıntılanır)
-Döngü sonu             5  (son cümle "bir yıl boyunca sakladı"ya döner)
-ORTALAMA               4.8
+Kaydetme / paylaşma    5  ("Onay değil, ilerleme ara" alıntılanır)
+Döngü sonu             5  (son cümle kancadaki "herkese anlatmak"a döner)
+ORTALAMA               5.0
 
-GÖRSEL PLAN (gerçek fotoğraflar, logo yok)
+GÖRSEL PLAN (logo yok, kişi fotoğrafı yok)
 ---------------------------------------------------------------
-- Kanca: kilitli bir defter / "GİZLİ" damgalı not kartı + "1 YIL".
-- Sara Blakely fotoğrafı (CC BY 3.0, David Shankbone, Wikimedia Commons).
-- "7 YIL · faks makinesi" etiketi; makas ve kesilen çorap ikonu (çizim, logo yok).
-- "5.000 $" fiyat etiketi, "Gündüz / Akşam" bölünmüş ekran.
-- "boş ver, olmaz" yazısı konuşma balonunda belirip kırmızıyla üstü çizilir.
-- Marka logosu GÖSTERİLMEZ; sadece "Spanx" kelimesi düz yazı olarak.
+- Kanca: söndürülen bir ampul ikonu + "ÇOK ERKEN" etiketi.
+- "Bir kadın düşün": isimsiz siluet kartı, "7 YIL · kapı kapı satış" etiketi.
+- "Gündüz / Akşam" bölünmüş ekran: gündüz satış çantası, akşam masa lambası ve defter.
+- "1 yıl söylemedi": kilitli bir defter / "GİZLİ" damgalı not kartı + "1 YIL".
+- "boş ver, olmaz" yazısı konuşma balonunda belirir, kırmızıyla üstü çizilir.
+- "Onay değil, ilerleme ara" not kartında büyük (kaydetme anı).
+- Son: ampul yeniden yanar (döngü).
+- Marka adı, ürün adı ve logo YOK.
 
 BİLGİ KONTROLÜ
 ---------------------------------------------------------------
-- Sara Blakely, Spanx'ı kurmadan önce yaklaşık 7 yıl Danka şirketinde kapı kapı faks makinesi sattı.
-- Çorabın ayak kısmını keserek fikri buldu; 5.000 $ birikimini yatırdı.
-- Fikrini yaklaşık bir yıl boyunca yakın çevresine anlatmadığını kendi röportajlarında söyler.
-- Not: Kazancından/servetinden söz edilmez (CLAUDE.md uyum kuralı).
+- Hikâyenin kaynağı (videoda isim geçmez): Sara Blakely. Kendi işini kurmadan önce yaklaşık 7 yıl
+  kapı kapı faks makinesi sattı; birikimini fikrine yatırdı; gündüz işine devam ederken akşamları fikri
+  üzerinde çalıştı; fikrini yaklaşık bir yıl yakın çevresine anlatmadığını kendi röportajlarında söyler.
+- Kişi ve marka adı bilerek kullanılmıyor (kural: video marka değil konu üzerine; 2026-12-11).
+- Para tutarı (birikim miktarı) ve kazanç bilgisi yok.
 
 ÇEKİM NOTLARI
 - Kayda başlayınca 5 saniye hiç konuşmadan dur. Bitince 2-3 saniye sessiz kal.

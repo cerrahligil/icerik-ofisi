@@ -1,11 +1,12 @@
-GÜN 6 · 5.126 KEZ OLMADI  (Hikâye / sabır, yaklaşık 42 sn)
+GÜN 6 · 5.126 KEZ OLMADI  (Konu: vazgeçmemek, yaklaşık 45 sn)
 Seri: İşini Bırakmadan Başla
+Sürüm: v2 (konu odaklı; kişi ve marka adı yok)
 ===============================================================
 
 KANCA: 3 SEÇENEK
 ---------------------------------------------------------------
 [A - ÖNERİLEN] Rakam: "Bir adam aynı makineyi 5.126 kez yaptı. Ve 5.126 kez çalışmadı."
-[B] Çelişki: "Dünyanın en bilinen süpürgelerinden biri, 5 bin kereden fazla başarısız oldu."
+[B] Çelişki: "5 yıl, 5.126 deneme ve hepsi başarısız. Peki sen kaç kez denedin?"
 [C] Doğrudan sen: "İlk denemende olmadıysa, bunu duyman lazım."
 
 (Metin A ile başlıyor. B veya C'yi seçersen, metindeki ilk cümlenin yerine onu söyle.)
@@ -17,16 +18,17 @@ KAMERAYA OKUNACAK METİN
 Bir adam aynı makineyi 5.126 kez yaptı. Ve 5.126 kez çalışmadı.
 Peki nasıl vazgeçmedi? Asıl ders orada, sona saklıyorum.
 
-James Dyson, tıkanan süpürgesinden bıkıp torbasız bir süpürge yapmaya karar verdi.
-Beş yıl boyunca, evinin arkasındaki küçük bir atölyede prototip üstüne prototip yaptı.
+Tıkanıp duran süpürgesinden bıkan bir mucit, daha iyisini yapmaya karar verdi.
+Beş yıl boyunca, evinin arkasındaki küçük bir atölyede deneme üstüne deneme yaptı.
 Bu sürede eşi resim dersleri vererek evin geçimine destek oldu.
-Ve 5.127'nci prototip çalıştı.
+Ve 5.127'nci deneme çalıştı.
 
 Peki nasıl vazgeçmedi?
 Her denemeden sonra tek bir şeyi değiştirip tekrar denedi.
 Yani elinde 5.126 başarısızlık değil, 5.126 ders vardı.
 
-İlk denemende olmadıysa, bu bir son değil.
+Sen de vardiyadan sonra bir şeye başladın ve ilk seferde olmadıysa, bu bir son değil.
+Bir şeyi değiştir, tekrar dene.
 Çünkü çalışan her makinenin arkasında, çalışmayan 5.126 tane vardı.
 
 (1 saniye sus)
@@ -34,30 +36,34 @@ Yani elinde 5.126 başarısızlık değil, 5.126 ders vardı.
 
 (3 saniye sus)
 
+Tahmini süre: ~110 kelime, yaklaşık 45-50 sn.
+
 VİRAL PUAN
 ---------------------------------------------------------------
 Kanca gücü             5  (dev rakam + başarısızlık)
 Merak / açık döngü     4  ("nasıl vazgeçmedi" sona saklandı)
-Özdeşleşme             5  (ilk denemesi tutmayan herkes)
+Özdeşleşme             5  ("vardiyadan sonra başladın, ilk seferde olmadı")
 Kaydetme / paylaşma    5  ("5.126 başarısızlık değil, 5.126 ders" alıntılanır)
 Döngü sonu             5  (son cümle kancadaki 5.126'ya döner)
 ORTALAMA               4.8
 
-GÖRSEL PLAN (gerçek fotoğraflar, logo yok)
+GÖRSEL PLAN (logo yok, kişi fotoğrafı yok)
 ---------------------------------------------------------------
 - Kanca: sayaç hızla dönüyor 1 → 5.126, her adımda küçük kırmızı "X".
-- James Dyson fotoğrafı (Wikimedia Commons, lisansı kontrol edilecek).
-- "5 YIL · küçük atölye" etiketi, prototip çizimleri (logo yok).
+- "Bir mucit": isimsiz siluet kartı; "5 YIL · küçük atölye" etiketi, prototip çizimleri (marka yok).
 - "Eşi: resim dersleri" not kartı.
 - 5.127: yeşil tik + "ÇALIŞTI".
 - "5.126 başarısızlık" yazısının üstü çizilir, yerine "5.126 ders" yazılır.
+- "Bir şeyi değiştir, tekrar dene" not kartında büyük (kaydetme anı).
 - Sonda sayaç yine 5.126'da durur (döngü).
+- Kişi adı, marka adı ve logo YOK.
 
 BİLGİ KONTROLÜ
 ---------------------------------------------------------------
-- James Dyson, ilk torbasız (siklonik) süpürgesi için yaklaşık 5 yılda 5.127 prototip yaptığını anlatır (1979-1984).
-- Bu dönemde eşi Deirdre resim dersleri vererek aileyi geçindirmeye yardım etti.
-- Her prototipte tek bir değişiklik yaptığını kendi röportajlarında söyler.
+- Hikâyenin kaynağı (videoda isim geçmez): James Dyson. İlk torbasız (siklonik) süpürgesi için yaklaşık
+  5 yılda 5.127 prototip yaptığını anlatır (1979-1984). Bu dönemde eşi Deirdre resim dersleri vererek
+  aileyi geçindirmeye yardım etti. Her prototipte tek bir değişiklik yaptığını kendi röportajlarında söyler.
+- Kişi ve marka adı bilerek kullanılmıyor (kural: video marka değil konu üzerine; 2026-12-11).
 
 ÇEKİM NOTLARI
 - Kayda başlayınca 5 saniye hiç konuşmadan dur. Bitince 2-3 saniye sessiz kal.
