@@ -8,7 +8,8 @@ description: Ferhat için 30-60 sn'lik dikey video senaryosu yazar (kanca, hikâ
 - `takvim.md` ve `senaryolar/` klasörüne bak. Konu tekrar etmesin, seri devam etsin.
 
 ## Konu havuzu
-- Ünlülerin "işini bırakmadan başladı" hikâyeleri: Nike / Phil Knight örnek. Gerçek ve doğrulanabilir bilgi kullan, kaynağı not et.
+- **Videolar marka üzerine değil, KONU üzerine kurulur** (Ferhat, 2026-12-11). Kanca, hikâye ve ders konuya dayanır: sabır, disiplin, zaman yönetimi, vardiya sonrası başlamak, küçük adımlar, vazgeçmemek.
+  Örnek/kanıt olarak gerçek bir kişi veya araştırma kullanılabilir, ama marka adı kanca ya da ana konu olmaz; gerekirse hiç geçmez. Gerçek ve doğrulanabilir bilgi kullan, kaynağı not et.
 - Zaman yönetimi: 168 saat, günde 2 saat.
 - Vardiya sonrası rutin, disiplin, sabır (Kaplumbağa ve Tavşan).
 - Ferhat'ın kendi yolculuğundan anlar.
@@ -76,7 +77,7 @@ Her senaryonun altına 1-5 arası puan yaz. Ortalama 4'ün altındaysa senaryoyu
 - Her dosyada önce "KAMERAYA OKUNACAK METİN" bloğu temiz durur; notlar, görsel plan ve kaynaklar en altta olur.
 - Ferhat'ın konuşma hızı yaklaşık 2,2 kelime/sn. 45 sn için metin en fazla ~100 kelime olur.
 - Gerçek kişilerin geçmişi saygılı anlatılır. "Serseri", "sorunlu çocuk", "kötü yollara girdi", okulu bırakma, bağımlılık gibi yanlış anlaşılabilecek veya kişiyi küçük düşüren ifadeler kullanılmaz; zorluk "zor bir çocukluk", "zor günler geçirdi" gibi sade bir dille verilir. Özellikle Herbalife kurucuları ve yöneticileri hakkında.
-- Türkiye'de boykot gündeminde olan markaların (Nike, Starbucks, McDonald's, Coca-Cola gibi) hikâyeleri seçilmez; seçilirse marka değil kişi öne çıkar ve "reklam değil" çerçevesi açık olur. Nike videosuna "boykot markasının reklamı" yorumu geldi (2026-12-11). Siyasi tartışmaya girilmez.
+- Marka hikâyesi yapılmaz. Boykot Ferhat için hassas bir konu: Nike videosuna "boykot markasının reklamı" yorumu geldi ve Ferhat videoyu sildi (2026-12-11). Boykot gündemindeki markalar (Nike, Starbucks, McDonald's, Coca-Cola vb.) hiçbir şekilde geçmez. Siyasi tartışmaya girilmez.
 - İmam Gazali gibi dini şahsiyetler: her zaman tam ve saygılı adla ("İmam Gazali") anılır. Video dini sohbet gibi değil, sabır/disiplin/çalışma dersi gibi kurulur. Alıntılar yalnızca eserin kendisinden (ör. Kimya-yı Saadet) ve birebir yapılır; uyarlama kısımları "Şimdi düşün" gibi bir geçişle ayrılır. Hat ve Arapça yazı kullanılmaz, kişi tasviri yapılmaz.
 - Hikâyeler herkese hitap eder: ülke ve milliyet öne çıkarılmaz ("İngiliz", "İngiltere takımı", "Amerikalı" gibi). Kanca ve son cümle ülkeye değil, olaya ve derse dayanır. Ülke sadece hikâye için şartsa bir kez ve kısaca geçer ("Oregon" gibi yer adı yeterli).
 

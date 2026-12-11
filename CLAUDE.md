@@ -38,7 +38,8 @@ Ferhat değiştirmedikçe geçerlidir.
 - **Kazanç vaadi yok.** Rakam, "zengin ol", "pasif gelir" gibi ifadeler kullanılmaz.
 - **Sağlık vaadi yok.** "Kilo verdirir", "tedavi eder" gibi ifadeler kullanılmaz.
 - Organik içerikte ve bioda **"Bağımsız Herbalife Distribütörü"** ibaresi bulunur.
-- Marka logosu kullanılmaz (Nike vb.). Uydurma manşet veya belge kullanılmaz.
+- **Marka üzerine video yapılmaz; videolar konu üzerine kurulur.** Boykot gündemindeki markalar hiç geçmez.
+- Marka logosu kullanılmaz. Uydurma manşet veya belge kullanılmaz.
 - Fotoğraflar PD veya CC lisanslı olur ve kaynak belirtilir.
 - Telifli müzik ve ses efekti kullanılmaz. Efektler `araclar/sfx.py` ile üretilir.
 - **Reklamda** (Meta MLM kuralı):
