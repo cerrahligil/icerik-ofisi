@@ -53,5 +53,9 @@ SAHNE ARŞİVİ
 - İmam Gazali · İçindeki şehir v1 (KULLANILMADI, dikeyde nesneler küçük kaldı): akşam, ahşap masa sağda; satranç tahtası (şah ve vezir önde), deri kitap, pirinç masa lambası;
   pencerede soğuk ay ışığı en sağda. Sol %55 boş duvar. Dosyalar: Cekim_Seti/Gazali_TV_Sahne(.png/_20sn/_10dk) ve _AYNA sürümü.
   Işık: VL49 4000K kameradan bakınca SAĞDAN (lamba tarafı); çubuk mavi %20 sol arkadan.
-- İmam Gazali · İçindeki şehir v2: pencereden alacakaranlıkta eski taş şehir silüeti, kuleler sol ve sağda, alt karanlık.
+- İmam Gazali · İçindeki şehir v2 (KULLANILMADI, kuleler kiliseyi andırdı): pencereden alacakaranlıkta eski taş şehir silüeti, kuleler sol ve sağda, alt karanlık.
   Dosyalar: Cekim_Seti/Gazali_TV_Sehir(.png/_20sn/_10dk), önizleme _Sen_Onundeyken.jpg.
+- İmam Gazali · İçindeki şehir v3 (KULLANILAN): alacakaranlıkta İstanbul; solda cami, sağda Galata Kulesi, ortada Haliç.
+  Dosyalar: Cekim_Seti/Gazali_TV_Istanbul(.png/_20sn/_10dk), önizleme _Sen_Onundeyken.jpg. Canva ile üretildi.
+- Şehir sahnelerinde genel "eski şehir" yerine tanıdık Türk şehirleri (İstanbul vb.) kullanılır; kilise/çan kulesi
+  çağrıştıran silüetlerden kaçınılır.

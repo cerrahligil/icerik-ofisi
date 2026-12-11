@@ -122,21 +122,21 @@ Diğer:
   vezirin sözünü sakin ve kararlı bir sesle söyleyebilirsin.
 - Kancayı 2-3 kez çek. En iyisini ben seçerim. Takılırsan cümleyi baştan söyle.
 
-TV SAHNESİ (HAZIR)
+TV SAHNESİ (HAZIR): İSTANBUL
 ---------------------------------------------------------------
-Sahne: Karanlık bir odadan, geniş bir pencereden görünen eski bir taş şehir. Alacakaranlık:
-ufukta turuncu, yukarıda koyu mavi gökyüzü; evlerde sıcak sarı ışıklar. En belirgin kuleler ve ışıklar
-SOL ve SAĞ üçte birde, orta sakin (başın orayı kapatıyor). Alt kısım karanlık (gövden orayı kapatıyor).
-("İçindeki şehir" fikri ilk bakışta anlaşılır. Yazı, logo, insan, dini sembol yok.)
+Sahne: Karanlık bir odadan, geniş bir pencereden alacakaranlıkta İstanbul. Solda tepede büyük bir Osmanlı camii
+(kubbe ve minareler), sağda Galata Kulesi, ortada ışıkları suya yansıyan Haliç. Önde karanlık masa, sağ köşede
+küçük bir lamba ve eski bir kitap. Cami solda, kule sağda: başının iki yanında da görünür.
 
-Dosyalar: Cekim_Seti/Gazali_TV_Sehir_10dk.mp4 (USB), _20sn.mp4, .png
-Önizleme: Cekim_Seti/Gazali_TV_Sehir_Sen_Onundeyken.jpg (dikey çekimde arkanda nasıl göründüğü)
-Sahne simetrik olduğu için ayna sürümüne gerek yok.
+Dosyalar: Cekim_Seti/Gazali_TV_Istanbul_10dk.mp4 (USB), _20sn.mp4, .png
+Önizleme: Cekim_Seti/Gazali_TV_Istanbul_Sen_Onundeyken.jpg
+Üretim: Canva (ElevenLabs günlük görsel hakkı dolmuştu).
 
-Işık: Sahnede tek güçlü ışık kaynağı yok, gökyüzü turuncu-mavi. VL49 3800-4000K, önden hafif sağdan.
-Çubuk ışık mavi %20, arkadan (TV kenarına hale). Yüz her zaman TV'den parlak olsun.
+Işık: Gökyüzü turuncu-mavi, lamba sağ altta. VL49 3800-4000K, önden hafif sağdan.
+Çubuk ışık mavi %20, arkadan. Yüz her zaman TV'den parlak olsun.
 TV'de oynatıcı çubuğu/saat göstergesi görünmesin: videoyu başlatınca kumandadan menüyü gizle.
-(İlk deneme satranç sahnesiydi: Cekim_Seti/Gazali_TV_Sahne*. Dikey çekimde nesneler küçük kaldığı için değiştirildi.)
+(Önceki denemeler: satranç sahnesi, dikeyde nesneler küçük kaldı; genel eski şehir, kuleleri kiliseyi andırdığı
+için Ferhat'a uygun gelmedi.)
 
 KAYNAKLAR
 ---------------------------------------------------------------
