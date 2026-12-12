@@ -7,7 +7,7 @@ W, H, FPS = 1080, 1920, 30
 FONT = '/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf'
 # (klip, başla, bitir, hız, yazı)
 S = [
- ('4_kulah', 18.8, 21.2, 1.0, 'Bu dürüm\nböyle hazırlanıyor'),   # kanca: mayonez dokunuşu
+ ('4_kulah', 18.8, 21.2, 1.0, ''),   # kanca: mayonez dokunuşu
  ('1_sac', 0.0, 3.6, 1.0, None),      # sacta lavaşa sos
  ('1_sac', 4.0, 5.6, 1.0, None),      # yakın: sos
  ('1_sac', 6.0, 11.6, 1.6, None),     # katlama, çevirme
