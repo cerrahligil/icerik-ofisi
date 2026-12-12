@@ -1,0 +1,133 @@
+{
+ "ana": "ham/Aci_Durum_ham.mp4",
+ "araklip": [
+  {
+   "basla": 3.7,
+   "bitir": 5.9,
+   "klip": "sandow",
+   "kaynak_bas": 12.6,
+   "yazi": "Özgüven seviyesi:",
+   "punto": 86,
+   "mod": "sigdir",
+   "fz": 1.9
+  },
+  {
+   "basla": 17.5,
+   "bitir": 20.3,
+   "klip": "lav",
+   "kaynak_bas": 6.0,
+   "yazi": "İlk lokmadan sonra\nağzının içi:",
+   "ses": 0.6,
+   "punto": 86
+  },
+  {
+   "basla": 54.2,
+   "bitir": 56.8,
+   "klip": "su",
+   "kaynak_bas": 24.0,
+   "yazi": "Ayran içeri girince:",
+   "punto": 86
+  },
+  {
+   "basla": 98.0,
+   "bitir": 100.4,
+   "klip": "sandow",
+   "kaynak_bas": 21.5,
+   "yazi": "Ama pes etmek yok!",
+   "punto": 86,
+   "mod": "sigdir",
+   "fz": 1.9
+  },
+  {
+   "basla": 119.4,
+   "bitir": 122.6,
+   "klip": "itfaiye",
+   "kaynak_bas": 95.0,
+   "yazi": "\"Abi yandım\"\nİtfaiye yolda:",
+   "mod": "sigdir",
+   "fz": 1.6,
+   "punto": 86
+  },
+  {
+   "basla": 131.0,
+   "bitir": 133.8,
+   "klip": "alev",
+   "kaynak_bas": 60.0,
+   "yazi": "\"Boğazım yanmıyor\"\nBoğazı:",
+   "ses": 0.7,
+   "punto": 86
+  }
+ ],
+ "sfx": [
+  {
+   "ad": "whoosh",
+   "t": 3.55,
+   "g": 0.35
+  },
+  {
+   "ad": "boing",
+   "t": 3.75,
+   "g": 0.55
+  },
+  {
+   "ad": "whoosh",
+   "t": 17.35,
+   "g": 0.35
+  },
+  {
+   "ad": "boom",
+   "t": 17.5,
+   "g": 0.8
+  },
+  {
+   "ad": "gurleme",
+   "t": 17.6,
+   "g": 0.35
+  },
+  {
+   "ad": "whoosh",
+   "t": 54.05,
+   "g": 0.35
+  },
+  {
+   "ad": "su",
+   "t": 54.2,
+   "g": 0.7
+  },
+  {
+   "ad": "whoosh",
+   "t": 97.85,
+   "g": 0.35
+  },
+  {
+   "ad": "boing",
+   "t": 98.05,
+   "g": 0.55
+  },
+  {
+   "ad": "whoosh",
+   "t": 119.25,
+   "g": 0.35
+  },
+  {
+   "ad": "siren",
+   "t": 119.4,
+   "g": 0.45
+  },
+  {
+   "ad": "whoosh",
+   "t": 130.85,
+   "g": 0.35
+  },
+  {
+   "ad": "boom",
+   "t": 131.0,
+   "g": 0.8
+  },
+  {
+   "ad": "gurleme",
+   "t": 131.1,
+   "g": 0.3
+  }
+ ]
+}

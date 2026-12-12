@@ -1,0 +1,19 @@
+Acı Dürüm videosu: ara-klip kaynakları (hepsi kamu malı / Public Domain)
+
+dl/sandow.mp4   Sandow (Thomas A. Edison, 1894), Library of Congress
+                https://archive.org/details/loc-film-00694298-sandow (Public Domain Mark 1.0)
+                Kullanım: 12.6 sn ("Özgüven seviyesi") ve 21.5 sn ("Ama pes etmek yok")
+dl/lav.mp4      USGS Volcano Science, Kīlauea episode 48 lav fıskiyesi (1 Haziran 2026)
+                https://archive.org/details/usgs-volcano-kilauea-dsc-7557-converted-mp4 (ABD kamu, PD)
+                Kullanım: 6.0 sn, klip sesi ile
+dl/su.mp4       NASA, Artemis II Water Deluge Test (KSC-20231024-RV-JBP01-0001), images.nasa.gov (ABD kamu, PD)
+                Kullanım: 24.0 sn ("Ayran içeri girince")
+dl/itfaiye.mp4  Life of an American Fireman (Edwin S. Porter, 1903)
+                https://archive.org/details/life-of-an-american-fireman-1903-directed-by-edwin-s.-porter (PD Mark 1.0)
+                Kullanım: 95.0 sn ("İtfaiye yolda")
+dl/alev.mp4     NASA Stennis, RS-25 Hot Fire (SSC_2023-04-05_RS-25_Engine_Test), images.nasa.gov (ABD kamu, PD)
+                Kullanım: 60.0 sn ("Boğazı:"), klip sesi ile
+
+Not: NASA görüntüleri NASA'nın onayı izlenimi vermeden kullanılır; NASA logosu kadrajda yok.
+Not: Wikimedia Commons bu ortamdan otomatik indirmeyi engelledi (robot politikası, 429), bu yüzden archive.org ve images.nasa.gov kullanıldı.
+SFX: sfx_uret.py ile sentezlendi (whoosh, boing, boom, gürleme, su, siren). Telifli ses yok.
