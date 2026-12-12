@@ -78,3 +78,20 @@ GÜVENLİ ALANLAR (Instagram + YouTube Shorts, 1080x1920)
 - YouTube Shorts: CTA'sız. Video güçlü son cümlede biter, böylece döngüye girer.
 - Çekimde CTA cümlesini EN SONA, ayrı bir cümle olarak ve öncesinde 1 saniye durarak söyle.
   Böylece YouTube sürümünde temiz kesebilirim.
+
+EKİPMAN (Ferhat'ta olanlar)
+===========================
+- Kamera: DJI Osmo Pocket 3 Creative Combo (kablosuz mikrofonuyla birlikte).
+  Telefon değil, çekim bu kamerayla yapılır.
+- Işık 1: Ulanzi VL49 RGB (küçük panel). Beyaz ışık olarak yüze verilir.
+- Işık 2: Dikey çubuk RGB ışık. Arka duvara renk yansıtmak için kullanılır.
+- TV: LG NanoCell 65" 4K. Arka planda sahne videosu için (USB veya bilgisayardan).
+
+TV OLMADAN GÜNDÜZ ÇEKİM (perdeli oda, pencere yanda, arkada düz duvar)
+====================================================================
+- Ana ışık pencere; perde yarım açık, pencere çapraz yanda.
+- VL49 beyaz (~5600K, pencereyle aynı renk) gölge tarafına, düşük güçte dolgu ışığı.
+- Çubuk RGB ışık arkada yere/köşeye, duvara doğru renk yıkar; düz duvar canlanır.
+  Başın arkasına çok yakın olmasın (saç renk almasın).
+- Gündüz duvardaki renk zayıf kalırsa perdeyi biraz daha kapat.
+- Duvardan 1,5-2 m önde dur. Osmo dikey modda, 1080p 30 fps, pozlama kilitli.
