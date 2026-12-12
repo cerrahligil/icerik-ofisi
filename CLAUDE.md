@@ -74,6 +74,7 @@ Ayrıntılar için `kallaway-kurgu` skill'ine ve `belgeler/Kurgu_Stili_ve_Cekim_
 - `ornek_proje/`: Kaplumbağa ve Tavşan videosunun `scenes.json` ve `words.json` dosyaları (referans).
 - `projeler/<video>/`: her kurgu işinin ayar dosyaları (kesim listesi, slaytlar, efekt zamanları). Örnek: `projeler/nike/`.
 - `takvim.md`: çekilen, paylaşılan ve sıradaki videolar. Her işten sonra güncelle.
+- `diger_isler/<iş>/`: Herbalife ve kişisel marka dışındaki kurgu işleri (örnek: `diger_isler/aci_durum/`, dönerci videosu). Bunlar Ferhat'ın Herbalife içerikleriyle karıştırılmaz: `takvim.md`'ye girmez, Herbalife ibaresi, PLAN çağrısı, ManyChat ve reklam kuralları uygulanmaz, `OFİS` akışına bağlanmaz.
 
 ## Çalışma düzeni
 - Ham videolar ve büyük çıktılar repoya girmez. Yalnızca senaryo, metin, ayar ve araçlar commit'lenir.

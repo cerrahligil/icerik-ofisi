@@ -1,5 +1,5 @@
 # Ara-klip kurgusu: ana videoya PD/CC komik kesitleri bindirir (cutaway), ana sesi kısar, SFX ve klip sesi ekler, -15 LUFS.
-# Kullanım: CALISMA=calisma/ python3 araclar/araklip.py projeler/<video>/ayar.json cikti.mp4
+# Kullanım: CALISMA=calisma/ python3 araclar/araklip.py <proje>/ayar.json cikti.mp4
 # ayar.json: araklip[] = basla/bitir (ana video sn), klip (dl/<klip>.mp4), kaynak_bas, yazi, punto, mod='sigdir' (bulanık zemin), fz, ses (klip sesi kazancı)
 import json,subprocess,sys,os
 A=json.load(open(sys.argv[1])); OUT=sys.argv[2]; W,H,FPS=1080,1920,30
