@@ -1,0 +1,6 @@
+Dönerci hazırlık videosu (2026-12-12): Herbalife işiyle ilgisi yok.
+Ham klipler (repoya girmez): 1_sac (26 sn, sacta lavaş + sos), 2_harc (62 sn, ezme, patates, yeşillik, mayonez, döner, sos),
+3_sos_usta (12 sn, kepçeyle sos + ustanın kapanışı), 4_kulah (26 sn, külaha sarma, baharat, mayonez).
+Kurgu: kurgu.py. Komik öğe yok, aslına uygun: kanca (mayonez + "Bu dürüm böyle hazırlanıyor"), sonra yapım sırası,
+sıkıcı kısımlar 1.3-1.6x hızlandı, orijinal mutfak sesi korundu (müzik/SFX yok), hafif renk + netlik, -15 LUFS, ~58 sn.
+Ustanın son cümlesi Whisper'da net çıkmadı ("Herkesi ... bekliyoruz"), altyazı konmadı. Ferhat cümleyi söylerse eklenir.
