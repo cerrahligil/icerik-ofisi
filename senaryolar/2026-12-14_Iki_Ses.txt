@@ -1,4 +1,4 @@
-İKİ SES  (Kişisel hikâye / disiplin, yaklaşık 70 sn)
+İKİ SES  (Kişisel hikâye / disiplin, yaklaşık 70 sn · v4 olgun ton)
 Seri: İşini Bırakmadan Başla
 Not: İmam Gazali videosunun yerine. Ferhat'ın isteğiyle; padişah/yönetici gibi siyasete çekilebilecek
 benzetmeler yok, dini isim yok. Anlatan Ferhat, kendi akşamı.
@@ -9,47 +9,53 @@ KANCA: 3 SEÇENEK
 [B] "Akşam işten yorgun döndüğünde sana 'yarın başlarsın' diyen sesi tanıyor musun?"
 [C] "Kendi işini kurmanın en zor kısmı iş değil. İşten sonraki ilk on dakika."
 
-KAMERAYA OKUNACAK METİN  (v3 · ~70 sn)
+KAMERAYA OKUNACAK METİN  (v4 · ~70 sn · daha olgun ton, somut yöntemler)
 ---------------------------------------------------------------
 [KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
 Hepsini tek kayıtta, Osmo açıkken sırayla söyle. Her blok arasında 1 nefes ver.
 
 (5 saniye sus)
 
-1 [KAMERA] Vardiyadan eve geldiğimde içimde iki ses konuşur.
-           Ve uzun süre hep yanlış olan kazandı.
+1 [KAMERA] Dokuz yıldır vardiyalı çalışıyorum.
+           Eve her geldiğimde içimde iki ses konuşur.
 
-2 [SES]    Birincisi der ki: "Bugün çok yoruldun. Uzan, telefona bak, yarın başlarsın."
-           İkincisi sessizce söyler: "Az da olsa, bugün yap."
+2 [SES]    Biri der ki: "Bugün yeterince yoruldun. Yarın başlarsın."
+           Diğeri daha sessizdir: "Az da olsa, bugün."
 
-3 [KAMERA] Birincisi hep daha yüksek sesle konuşur. Çünkü yorgunluk onun yanında.
-           Yorgunken en kolay kelime hep "yarın"dır.
+3 [KAMERA] Yıllar içinde şunu fark ettim:
+           Hangi sesin kazanacağı kapıdan girdiğim an belli olmuyor.
+           Ondan çok önce belli oluyor.
 
-4 [SES]    Sonra kendime küçük bir kural koydum:
-           Ne kadar yorgun olursam olayım, günde bir küçük adım.
-           Bir mesaj. Bir telefon. Ya da bir video.
-           Sadece bir tane.
+4 [SES]    Birinci yöntem: Kararı eve girmeden veriyorum.
+           Serviste, yolda, bu akşam neyi yapacağımı netleştiriyorum.
+           Çünkü kapıdan girdikten sonra karar veren ben olmuyorum. Yorgunluk oluyor.
 
-5 [SES]    Bazı akşamlar o adım, sadece bir kişiye "Nasılsın?" diye yazmak oluyor.
-           Beş saniye sürüyor. Ama o akşam "yarın" demiyorum.
+5 [SES]    İkinci yöntem: Psikologların "eğer-o zaman planı" dediği şey.
+           "Eğer üstümü değiştirirsem, hemen ardından yirmi dakika işime oturacağım."
+           Belirsiz bir niyet değil; bir an ve bir yer.
 
-6 [KAMERA] Çünkü büyük hedefler yorgun insanı korkutur.
-           Küçük bir adım korkutmaz.
+6 [SES]    Üçüncüsü: Telefonu şarja başka odada bırakıyorum.
+           Uzanmak hâlâ kolay. Ama saatlerin kaybolması zorlaşıyor.
 
-7 [SES]    İlginç olan şu: Çoğu akşam o bir adım, ikincisini de getiriyor.
-           Ve her akşam, ikinci ses biraz daha güçleniyor.
+7 [KAMERA] Yorgunluk geçmiyor. Dokuz yıldır geçmediğini biliyorum.
+           Ama yorgunken karar vermeyi bıraktım.
+           Kararı önceden veriyorum.
 
-8 [KAMERA] Yorgunluk hâlâ geçmiyor.
-           Ama artık hangi sesi dinleyeceğime ben karar veriyorum.
-           Bu akşam senin içinde hangi ses konuşuyor?
-
-(1 saniye sus)
-9 [KAMERA] Akşamları kendi işini kurmayı merak ediyorsan, yoruma PLAN yaz.
+8 [KAMERA] Sen akşam kararını ne zaman veriyorsun:
+           kapıdan girmeden mi, girdikten sonra mı?
 
 (3 saniye sus)
 
-~155 kelime, yaklaşık 70 sn. Yüz ~%45, okuma ~%55.
-Sana uymayan cümle varsa (ör. 5. bloktaki "Nasılsın?" örneği) kendi yaşadığına göre değiştir.
+[İSTEĞE BAĞLI · sadece Instagram] (1 sn sus) "Akşamları kendi işini kurmayı merak ediyorsan, yoruma PLAN yaz."
+Bu videoda varsayılan kapanış yorum sorusu; PLAN her videoda şart değil.
+
+~150 kelime, yaklaşık 70 sn. Yüz ~%42, okuma ~%58.
+Sana uymayan detay varsa (servis, üstünü değiştirmek, telefon) kendi akşamına göre değiştir.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- "Eğer-o zaman planı" (implementation intentions): Peter Gollwitzer, 1999; Gollwitzer & Sheeran 2006
+  meta-analizi (94 çalışma) bu planların hedefe ulaşmayı belirgin artırdığını buldu. Videoda rakam verilmiyor.
+- "Dokuz yıldır vardiyalı": Ferhat'ın kendi bilgisi.
 
 VİRAL PUAN
 Kanca 5 · Açık döngü 4 ("yanlış olan kazandı" → neden?) · Özdeşleşme 5 (vardiya sonrası herkesin anı)
