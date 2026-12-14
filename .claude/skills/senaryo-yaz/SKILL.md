@@ -96,3 +96,4 @@ Her senaryonun altına 1-5 arası puan yaz. Ortalama 4'ün altındaysa senaryoyu
 `OFİS: hafta` komutunda 5 senaryo yaz. Türler dengeli olsun: hikâye, ders, kişisel, zaman, soru-cevap.
 
 - **Siyasete çekilebilecek benzetme yok:** padişah, yönetici, vezir, devlet, memleket gibi yönetim benzetmeleri kullanılmaz; bugünün yöneticilerine laf atıyormuş gibi anlaşılabilir (Ferhat, 2026-12-14). İmam Gazali videosu bu yüzden rafa kalktı; yerine kişisel "İki ses".
+- **Süre (2026-12-14):** Dikey videolar varsayılan ~60 sn (70 sn'ye kadar olur), ~125-150 kelime. Senaryoda satırlar [KAMERA]/[SES] diye işaretlenir (kanca ve CTA her zaman [KAMERA], yüz en az %40). Yakında YouTube ve Instagram için ayrı yatay videolar da gelecek.

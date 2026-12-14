@@ -1,4 +1,4 @@
-İKİ SES  (Kişisel hikâye / disiplin, yaklaşık 45-50 sn)
+İKİ SES  (Kişisel hikâye / disiplin, yaklaşık 60 sn)
 Seri: İşini Bırakmadan Başla
 Not: İmam Gazali videosunun yerine. Ferhat'ın isteğiyle; padişah/yönetici gibi siyasete çekilebilecek
 benzetmeler yok, dini isim yok. Anlatan Ferhat, kendi akşamı.
@@ -9,37 +9,41 @@ KANCA: 3 SEÇENEK
 [B] "Akşam işten yorgun döndüğünde sana 'yarın başlarsın' diyen sesi tanıyor musun?"
 [C] "Kendi işini kurmanın en zor kısmı iş değil. İşten sonraki ilk on dakika."
 
-KAMERAYA OKUNACAK METİN
+KAMERAYA OKUNACAK METİN  (v2 · ~60 sn)
 ---------------------------------------------------------------
-[KAMERA] = kameraya bakarak söyle (ezber, kısa).  [SES] = kâğıttan/telefondan okuyabilirsin, ekranda tam grafik olacak.
-Hepsini tek kayıtta, Osmo açıkken sırayla söyle. Ses aynı mikrofondan gelsin.
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
+Hepsini tek kayıtta, Osmo açıkken sırayla söyle.
+
 (5 saniye sus)
 
 [KAMERA] Vardiyadan eve geldiğimde içimde iki ses konuşur.
-Ve uzun süre hep yanlış olan kazandı.
+         Ve uzun süre hep yanlış olan kazandı.
 
-[SES] Birincisi der ki: "Bugün çok yoruldun. Uzan, telefona bak, yarın başlarsın."
-İkincisi sessizce söyler: "Az da olsa, bugün yap."
+[SES]    Birincisi der ki: "Bugün çok yoruldun. Uzan, telefona bak, yarın başlarsın."
+         İkincisi sessizce söyler: "Az da olsa, bugün yap."
 
-[KAMERA] Yorgunken en kolay kelime hep "yarın"dır.
+[KAMERA] Birincisi hep daha yüksek sesle konuşur. Çünkü yorgunluk onun yanında.
+         Yorgunken en kolay kelime hep "yarın"dır.
 
-[SES] Sonra kendime küçük bir kural koydum:
-Ne kadar yorgun olursam olayım, günde bir küçük adım.
-Bir mesaj. Bir telefon. Ya da bir video.
-Sadece bir tane.
+[SES]    Sonra kendime küçük bir kural koydum:
+         Ne kadar yorgun olursam olayım, günde bir küçük adım.
+         Bir mesaj. Bir telefon. Ya da bir video.
+         Sadece bir tane.
+
+[KAMERA] İlginç olan şu: Çoğu akşam o bir adım, ikincisini de getiriyor.
+         Ve her akşam ikinci ses biraz daha güçleniyor.
 
 [KAMERA] Yorgunluk hâlâ geçmiyor.
-Ama artık hangi sesi dinleyeceğime ben karar veriyorum.
-
-[KAMERA] Bu akşam senin içinde hangi ses konuşuyor?
+         Ama artık hangi sesi dinleyeceğime ben karar veriyorum.
+         Bu akşam senin içinde hangi ses konuşuyor?
 
 (1 saniye sus)
 [KAMERA] Akşamları kendi işini kurmayı merak ediyorsan, yoruma PLAN yaz.
 
 (3 saniye sus)
 
-~100 kelime, yaklaşık 45-50 sn.
-Doğru olmayan bir cümle varsa (ör. "uzun süre hep yanlış olan kazandı") kendi yaşadığına göre değiştir.
+~125 kelime, yaklaşık 60 sn. Yüz oranı ~%50.
+Sana uymayan cümle varsa kendi yaşadığına göre değiştir.
 
 VİRAL PUAN
 Kanca 5 · Açık döngü 4 ("yanlış olan kazandı" → neden?) · Özdeşleşme 5 (vardiya sonrası herkesin anı)
