@@ -45,7 +45,7 @@ def curword(t):
         if s<=t<min(nxt,e+.45): return i,s
     return None
 # ---- card ----
-CX,CY,CW,CH=80,960,920,935
+CX,CY,CW,CH=80,1010,920,885
 cm=Image.new('L',(CW,CH),0); ImageDraw.Draw(cm).rounded_rectangle((0,0,CW-1,CH-1),40,fill=255)
 shadow=Image.new('RGBA',(CW+120,CH+120)); ImageDraw.Draw(shadow).rounded_rectangle((60,70,60+CW,70+CH),40,fill=(0,0,0,110)); shadow=shadow.filter(ImageFilter.GaussianBlur(22))
 # ---- punch-ins (face mode) ----
@@ -72,13 +72,13 @@ def frame(i,src):
         card=crop(src,540,470,zc*1.05,CW,CH,fy=.40).convert('RGBA')
         card.putalpha(cm)
         can.alpha_composite(shadow,(CX-60,CY-60)); can.alpha_composite(card,(CX,CY))
-        style='face'; cy=1525
+        style='light'; cy=938
     elif m=='full':
         can=gimg(i)
         style='face' if n in ('sesler',) else 'light'; cy=1450
     else:
         z=facezoom(T,a)*(1+.07*(1-intro))
-        can=crop(src,540,500,z,W,H,fy=.38).convert('RGBA'); style='face'; cy=1330
+        can=crop(src,540,500,z,W,H,fy=.38).convert('RGBA'); style='face'; cy=1505
     c=curword(T)
     if c and T<TOT-.05:
         wi,s=c; im=wordimg(wi,style); k=pr(T,s,s+.1); sc=.82+.18*back(k)

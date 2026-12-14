@@ -17,3 +17,14 @@ Ham video (plan.mp4, 88,7 sn) ve büyük çıktılar repoda yok.
 ## Sıra
 `edl.py` → `cut.py` → transkript (cut.wav) → words.json düzeltmeleri → `gshot2.js tasks.json` →
 `sfx_iki.py` + mix (-15 LUFS) → `comp_iki.py` (IG: TOT=67.0 · YT: TOT=61.62 FADE=1).
+
+## Düzeltme turu (v2, Ferhat'ın geri bildirimi)
+1. **Sonda ses yoktu**: loudnorm + amix zinciri sesi 64,17 sn'de kesmişti ("yoruma PLAN yaz" duyulmuyordu).
+   Artık önce `vo_norm.wav` (loudnorm, 48k) ayrı üretiliyor, sonra
+   `amix=duration=longest,atrim=0:67.07` → mix.wav 67,07 sn. **Teslimden önce mix süresi kontrol edilir.**
+2. **Kameraya bakmama anları**: `gaze.py` (MediaPipe, 10 fps) + `away.py` + göz kareleri tek tek incelendi.
+   Örtülenler (tam ekran slayt): 6,45 "konuşur" · 17,55 "oluyor" · 49,85–53,05 "biliyorum ama yorgunken
+   karar vermeyi bıraktım, kararı" (özet slaytı tam ekran) · 60,9–61,65 "girmeden mi?" (soru slaytı tam ekran).
+3. **Altyazı yüzün üstündeydi**: yüz modunda cy 1330 → 1505 (göğüs hizası, 1590 güvenli alanın üstünde);
+   split modunda altyazı kartın üstüne, slayt ile kart arasına (cy 938, koyu yazı); kart CY 1010, CH 885.
+   Soru slaytındaki "Bağımsız Herbalife Distribütörü" başlığın altına alındı.

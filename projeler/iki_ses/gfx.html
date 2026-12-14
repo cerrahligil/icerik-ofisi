@@ -42,7 +42,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;font-family:"Inter",sans-se
 #room .c{position:absolute;left:0;right:0;bottom:-60px;text-align:center;font-weight:800;font-size:36px;color:#333}
 #me{position:absolute;left:250px;top:600px;font-family:"Noto Color Emoji";font-size:170px;transform:translate(-50%,-50%);opacity:0}
 #guide{position:absolute;left:50%;top:400px;width:350px;border-radius:18px;box-shadow:0 30px 60px rgba(0,0,0,.28)}
-#gsub{position:absolute;left:0;right:0;top:1050px;text-align:center;font-weight:700;font-size:40px;color:#444}
+#gsub{position:absolute;left:0;right:0;top:1020px;text-align:center;font-weight:700;font-size:40px;color:#444}
 .disc{position:absolute;left:0;right:0;top:300px;text-align:center;font-weight:600;font-size:38px;color:#888}
 .inner{position:absolute;inset:0;transform:translateY(100px) scale(.72);transform-origin:540px 0}
 body.full .inner{transform:translateY(110px) scale(.9)}
@@ -93,7 +93,7 @@ body.full .inner{transform:translateY(110px) scale(.9)}
 <div class="sl light" id="soru"><div class="ttl">Sen kararını<br><i>ne zaman</i> veriyorsun?</div>
  <div class="card k" id="q1" style="left:60px;top:520px;width:450px;height:470px;padding-top:50px"><div class="e">🛋️</div><div class="h" style="font-size:48px;line-height:1.1;color:#fff">Kapıdan<br>girdikten<br>sonra mı?</div></div>
  <div class="card" id="q2" style="left:570px;top:520px;width:450px;height:470px;padding-top:50px;background:#FFD21F"><div class="e">🚌</div><div class="h" style="font-size:48px;line-height:1.1">Girmeden<br>mi?</div></div>
- <div class="disc" style="top:1040px;font-size:34px">@ferhat.cerrahligil · Bağımsız Herbalife Distribütörü</div></div>
+ <div class="disc" style="top:378px;font-size:34px">@ferhat.cerrahligil · Bağımsız Herbalife Distribütörü</div></div>
 
 <div class="sl light" id="cta"><div class="ttl">Yoruma <span class="red">“PLAN”</span> <i>yaz</i></div>
  <img id="guide" src="guide.png"><div id="gsub">Ücretsiz başlangıç rehberi</div><div class="disc">@ferhat.cerrahligil · Bağımsız Herbalife Distribütörü</div></div>
@@ -117,7 +117,7 @@ function render(sc,t){ show(sc);
  if(sc==='y2'){ pop('n2',t,28.8,''); rise('e1',t,32.84); fade('ar',t,34.5); rise('e2',t,34.76); pop('e3',t,39.32); pop('e4',t,40.12); fade('e5',t,30.76); }
  if(sc==='y3'){ pop('n3',t,40.88,''); pop('me',t,41.3); const k=pr(t,41.58,41.95); $('room').style.opacity=k; $('room').style.transform=`scale(${lerp(.8,1,back(k))})`;
    rise('r1',t,43.92); rise('r2',t,45.64); }
- if(sc==='ozet'){ rise('z1',t,50.9,-2); rise('z2',t,51.4,0); rise('z3',t,51.9,2); pop('z4',t,52.78); }
+ if(sc==='ozet'){ rise("z1",t,50.15,-2); rise("z2",t,50.65,0); rise("z3",t,51.15,2); pop('z4',t,52.78); }
  if(sc==='soru'){ rise('q1',t,59.26,-2); rise('q2',t,61.02,2); }
  if(sc==='cta'){ const k=pr(t,61.75,62.15); $('guide').style.opacity=k; $('guide').style.transform=`translateX(-50%) rotate(${lerp(-8,-3,io(k))}deg) scale(${lerp(.7,1,back(k))})`; $('gsub').style.opacity=pr(t,62.3,62.7); }
 }
