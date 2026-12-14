@@ -1,4 +1,4 @@
-İKİ SES  (Kişisel hikâye / disiplin, yaklaşık 60 sn)
+İKİ SES  (Kişisel hikâye / disiplin, yaklaşık 70 sn)
 Seri: İşini Bırakmadan Başla
 Not: İmam Gazali videosunun yerine. Ferhat'ın isteğiyle; padişah/yönetici gibi siyasete çekilebilecek
 benzetmeler yok, dini isim yok. Anlatan Ferhat, kendi akşamı.
@@ -9,41 +9,47 @@ KANCA: 3 SEÇENEK
 [B] "Akşam işten yorgun döndüğünde sana 'yarın başlarsın' diyen sesi tanıyor musun?"
 [C] "Kendi işini kurmanın en zor kısmı iş değil. İşten sonraki ilk on dakika."
 
-KAMERAYA OKUNACAK METİN  (v2 · ~60 sn)
+KAMERAYA OKUNACAK METİN  (v3 · ~70 sn)
 ---------------------------------------------------------------
 [KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
-Hepsini tek kayıtta, Osmo açıkken sırayla söyle.
+Hepsini tek kayıtta, Osmo açıkken sırayla söyle. Her blok arasında 1 nefes ver.
 
 (5 saniye sus)
 
-[KAMERA] Vardiyadan eve geldiğimde içimde iki ses konuşur.
-         Ve uzun süre hep yanlış olan kazandı.
+1 [KAMERA] Vardiyadan eve geldiğimde içimde iki ses konuşur.
+           Ve uzun süre hep yanlış olan kazandı.
 
-[SES]    Birincisi der ki: "Bugün çok yoruldun. Uzan, telefona bak, yarın başlarsın."
-         İkincisi sessizce söyler: "Az da olsa, bugün yap."
+2 [SES]    Birincisi der ki: "Bugün çok yoruldun. Uzan, telefona bak, yarın başlarsın."
+           İkincisi sessizce söyler: "Az da olsa, bugün yap."
 
-[KAMERA] Birincisi hep daha yüksek sesle konuşur. Çünkü yorgunluk onun yanında.
-         Yorgunken en kolay kelime hep "yarın"dır.
+3 [KAMERA] Birincisi hep daha yüksek sesle konuşur. Çünkü yorgunluk onun yanında.
+           Yorgunken en kolay kelime hep "yarın"dır.
 
-[SES]    Sonra kendime küçük bir kural koydum:
-         Ne kadar yorgun olursam olayım, günde bir küçük adım.
-         Bir mesaj. Bir telefon. Ya da bir video.
-         Sadece bir tane.
+4 [SES]    Sonra kendime küçük bir kural koydum:
+           Ne kadar yorgun olursam olayım, günde bir küçük adım.
+           Bir mesaj. Bir telefon. Ya da bir video.
+           Sadece bir tane.
 
-[KAMERA] İlginç olan şu: Çoğu akşam o bir adım, ikincisini de getiriyor.
-         Ve her akşam ikinci ses biraz daha güçleniyor.
+5 [SES]    Bazı akşamlar o adım, sadece bir kişiye "Nasılsın?" diye yazmak oluyor.
+           Beş saniye sürüyor. Ama o akşam "yarın" demiyorum.
 
-[KAMERA] Yorgunluk hâlâ geçmiyor.
-         Ama artık hangi sesi dinleyeceğime ben karar veriyorum.
-         Bu akşam senin içinde hangi ses konuşuyor?
+6 [KAMERA] Çünkü büyük hedefler yorgun insanı korkutur.
+           Küçük bir adım korkutmaz.
+
+7 [SES]    İlginç olan şu: Çoğu akşam o bir adım, ikincisini de getiriyor.
+           Ve her akşam, ikinci ses biraz daha güçleniyor.
+
+8 [KAMERA] Yorgunluk hâlâ geçmiyor.
+           Ama artık hangi sesi dinleyeceğime ben karar veriyorum.
+           Bu akşam senin içinde hangi ses konuşuyor?
 
 (1 saniye sus)
-[KAMERA] Akşamları kendi işini kurmayı merak ediyorsan, yoruma PLAN yaz.
+9 [KAMERA] Akşamları kendi işini kurmayı merak ediyorsan, yoruma PLAN yaz.
 
 (3 saniye sus)
 
-~125 kelime, yaklaşık 60 sn. Yüz oranı ~%50.
-Sana uymayan cümle varsa kendi yaşadığına göre değiştir.
+~155 kelime, yaklaşık 70 sn. Yüz ~%45, okuma ~%55.
+Sana uymayan cümle varsa (ör. 5. bloktaki "Nasılsın?" örneği) kendi yaşadığına göre değiştir.
 
 VİRAL PUAN
 Kanca 5 · Açık döngü 4 ("yanlış olan kazandı" → neden?) · Özdeşleşme 5 (vardiya sonrası herkesin anı)
@@ -54,6 +60,8 @@ GÖRSEL PLAN (demodaki parçalar kullanılır)
 - Koyu akşam slaytı, ay. Gri balon "Uzan, telefona bak, yarın başlarsın" (soluk), sarı balon "Az da olsa, bugün yap" (parlak).
 - "Yarın" kelimesi büyük, üstü çiziliyor (kırmızı).
 - "Günde 1 küçük adım" kartı: 💬 mesaj · 📞 telefon · 🎬 video, tek tek "klik" ile.
+- Blok 5: telefon ekranında "Nasılsın?" mesajı, "5 sn" sayacı; "yarın" kelimesinin üstü çizilir.
+- Blok 7: 1 adım → 2 adım; ikinci sesin ses çubuğu her akşam biraz daha yükselir.
 - "Ben karar veriyorum": yüz, punch-in.
 - Son soru: iki balon yan yana, "Hangisi?" ; CTA slaytı PLAN.
 - Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü. Gelir/sağlık iddiası yok.
