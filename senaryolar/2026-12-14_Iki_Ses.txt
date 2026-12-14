@@ -9,7 +9,7 @@ KANCA: 3 SEÇENEK
 [B] "Akşam işten yorgun döndüğünde sana 'yarın başlarsın' diyen sesi tanıyor musun?"
 [C] "Kendi işini kurmanın en zor kısmı iş değil. İşten sonraki ilk on dakika."
 
-KAMERAYA OKUNACAK METİN  (v4 · ~70 sn · daha olgun ton, somut yöntemler)
+KAMERAYA OKUNACAK METİN  (v4.1 · ~72 sn · olgun ton, somut yöntemler, yan iş vurgusu)
 ---------------------------------------------------------------
 [KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
 Hepsini tek kayıtta, Osmo açıkken sırayla söyle. Her blok arasında 1 nefes ver.
@@ -17,7 +17,8 @@ Hepsini tek kayıtta, Osmo açıkken sırayla söyle. Her blok arasında 1 nefes
 (5 saniye sus)
 
 1 [KAMERA] Dokuz yıldır vardiyalı çalışıyorum.
-           Eve her geldiğimde içimde iki ses konuşur.
+           Üç yıldır da akşamları kendi işimi yürütüyorum.
+           Ve eve her geldiğimde içimde iki ses konuşur.
 
 2 [SES]    Biri der ki: "Bugün yeterince yoruldun. Yarın başlarsın."
            Diğeri daha sessizdir: "Az da olsa, bugün."
@@ -40,6 +41,7 @@ Hepsini tek kayıtta, Osmo açıkken sırayla söyle. Her blok arasında 1 nefes
 7 [KAMERA] Yorgunluk geçmiyor. Dokuz yıldır geçmediğini biliyorum.
            Ama yorgunken karar vermeyi bıraktım.
            Kararı önceden veriyorum.
+           Üç yıldır iki işi birlikte böyle taşıyorum.
 
 8 [KAMERA] Sen akşam kararını ne zaman veriyorsun:
            kapıdan girmeden mi, girdikten sonra mı?
@@ -55,7 +57,7 @@ Sana uymayan detay varsa (servis, üstünü değiştirmek, telefon) kendi akşam
 BİLGİ KONTROLÜ (videoda geçmez)
 - "Eğer-o zaman planı" (implementation intentions): Peter Gollwitzer, 1999; Gollwitzer & Sheeran 2006
   meta-analizi (94 çalışma) bu planların hedefe ulaşmayı belirgin artırdığını buldu. Videoda rakam verilmiyor.
-- "Dokuz yıldır vardiyalı": Ferhat'ın kendi bilgisi.
+- "Dokuz yıldır vardiyalı", "üç yıldır akşamları kendi işim": Ferhat'ın kendi bilgisi. İşin adı (Herbalife) videoda söylenmez; gelir iddiası yok.
 
 VİRAL PUAN
 Kanca 5 · Açık döngü 4 ("yanlış olan kazandı" → neden?) · Özdeşleşme 5 (vardiya sonrası herkesin anı)
