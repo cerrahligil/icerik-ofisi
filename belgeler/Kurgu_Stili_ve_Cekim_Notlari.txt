@@ -95,3 +95,12 @@ TV OLMADAN GÜNDÜZ ÇEKİM (perdeli oda, pencere yanda, arkada düz duvar)
   Başın arkasına çok yakın olmasın (saç renk almasın).
 - Gündüz duvardaki renk zayıf kalırsa perdeyi biraz daha kapat.
 - Duvardan 1,5-2 m önde dur. Osmo dikey modda, 1080p 30 fps, pozlama kilitli.
+
+KAMERA + SES KARMA ÇEKİM (2026-12-14'ten itibaren standart)
+==========================================================
+- Senaryoda [KAMERA] satırları kameraya bakılarak, [SES] satırları kâğıttan okunarak söylenir.
+- Hepsi tek kayıtta, Osmo + aynı mikrofonla çekilir (ses tonu ve oda sesi aynı kalsın).
+- [SES] kısımları kurguda tam ekran grafikle kaplanır (full modu); bölünmüş ekran sadece [KAMERA] kısımlarında.
+- Kural: ilk 3 sn (kanca) ve CTA her zaman [KAMERA]. Toplam sürenin en az %40'ı yüz.
+- Kişisel/duygusal cümleler [KAMERA]; alıntı, liste, rakam, açıklama [SES].
+- [SES] okurken bile sohbet tonu: cümleyi oku, kâğıttan başını kaldır, söyle.

@@ -11,28 +11,30 @@ KANCA: 3 SEÇENEK
 
 KAMERAYA OKUNACAK METİN
 ---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle (ezber, kısa).  [SES] = kâğıttan/telefondan okuyabilirsin, ekranda tam grafik olacak.
+Hepsini tek kayıtta, Osmo açıkken sırayla söyle. Ses aynı mikrofondan gelsin.
 (5 saniye sus)
 
-Vardiyadan eve geldiğimde içimde iki ses konuşur.
+[KAMERA] Vardiyadan eve geldiğimde içimde iki ses konuşur.
 Ve uzun süre hep yanlış olan kazandı.
 
-Birincisi der ki: "Bugün çok yoruldun. Uzan, telefona bak, yarın başlarsın."
+[SES] Birincisi der ki: "Bugün çok yoruldun. Uzan, telefona bak, yarın başlarsın."
 İkincisi sessizce söyler: "Az da olsa, bugün yap."
 
-Yorgunken en kolay kelime hep "yarın"dır.
+[KAMERA] Yorgunken en kolay kelime hep "yarın"dır.
 
-Sonra kendime küçük bir kural koydum:
+[SES] Sonra kendime küçük bir kural koydum:
 Ne kadar yorgun olursam olayım, günde bir küçük adım.
 Bir mesaj. Bir telefon. Ya da bir video.
 Sadece bir tane.
 
-Yorgunluk hâlâ geçmiyor.
+[KAMERA] Yorgunluk hâlâ geçmiyor.
 Ama artık hangi sesi dinleyeceğime ben karar veriyorum.
 
-Bu akşam senin içinde hangi ses konuşuyor?
+[KAMERA] Bu akşam senin içinde hangi ses konuşuyor?
 
 (1 saniye sus)
-Akşamları kendi işini kurmayı merak ediyorsan, yoruma PLAN yaz.
+[KAMERA] Akşamları kendi işini kurmayı merak ediyorsan, yoruma PLAN yaz.
 
 (3 saniye sus)
 
