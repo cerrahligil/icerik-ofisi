@@ -8,3 +8,4 @@ pv_*.jpg
 sz_*.jpg
 __pycache__/
 face_landmarker.task
+teslim/
