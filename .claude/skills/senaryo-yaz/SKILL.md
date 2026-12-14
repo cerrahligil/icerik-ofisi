@@ -94,3 +94,5 @@ Her senaryonun altına 1-5 arası puan yaz. Ortalama 4'ün altındaysa senaryoyu
 - Tahmini süre
 
 `OFİS: hafta` komutunda 5 senaryo yaz. Türler dengeli olsun: hikâye, ders, kişisel, zaman, soru-cevap.
+
+- **Siyasete çekilebilecek benzetme yok:** padişah, yönetici, vezir, devlet, memleket gibi yönetim benzetmeleri kullanılmaz; bugünün yöneticilerine laf atıyormuş gibi anlaşılabilir (Ferhat, 2026-12-14). İmam Gazali videosu bu yüzden rafa kalktı; yerine kişisel "İki ses".
