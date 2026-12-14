@@ -83,8 +83,9 @@ EKİPMAN (Ferhat'ta olanlar)
 ===========================
 - Kamera: DJI Osmo Pocket 3 Creative Combo (kablosuz mikrofonuyla birlikte).
   Telefon değil, çekim bu kamerayla yapılır.
-- Işık 1: Ulanzi VL49 RGB (küçük panel). Beyaz ışık olarak yüze verilir.
-- Işık 2: Dikey çubuk RGB ışık. Arka duvara renk yansıtmak için kullanılır.
+- Işık 1: Ulanzi VL49 RGB (küçük panel, ŞARJLI, kablosuz her yere konabilir). Beyaz ışık olarak yüze verilir.
+- Işık 2: Dikey çubuk RGB ışık. Arka duvara renk yansıtmak için kullanılır. Kablosu kısa; odada üçlü priz yok, köşeye uzanmıyor.
+- Masada lambalı kalemlik var: kadraj kenarında sıcak arka plan noktası olarak kullanılabilir.
 - TV: LG NanoCell 65" 4K. Arka planda sahne videosu için (USB veya bilgisayardan).
 
 TV OLMADAN GÜNDÜZ ÇEKİM (perdeli oda, pencere yanda, arkada düz duvar)
