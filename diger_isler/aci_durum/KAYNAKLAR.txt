@@ -17,3 +17,13 @@ dl/alev.mp4     NASA Stennis, RS-25 Hot Fire (SSC_2023-04-05_RS-25_Engine_Test),
 Not: NASA görüntüleri NASA'nın onayı izlenimi vermeden kullanılır; NASA logosu kadrajda yok.
 Not: Wikimedia Commons bu ortamdan otomatik indirmeyi engelledi (robot politikası, 429), bu yüzden archive.org ve images.nasa.gov kullanıldı.
 SFX: sfx_uret.py ile sentezlendi (whoosh, boing, boom, gürleme, su, siren). Telifli ses yok.
+
+--- VS sürümü (Aci_Durum_VS.mp4, vs_kurgu.py) ---
+- Görüntülerin hepsi dönercinin kendi çekimleri (6 video). Dışarıdan klip yok.
+- Tren düdüğü, buhar ve boks zili: tren_sfx.py ile numpy'de sentezlendi (telifsiz).
+- whoosh/boom: sfx_uret.py çıktıları.
+- Yüz takibi: MediaPipe Face Landmarker modeli (Apache 2.0), storage.googleapis.com/mediapipe-models'tan indirildi; depoya girmez.
+- Kızarma ve kulaktan duman efekti betik içinde çiziliyor (OpenCV + numpy).
+- Akış (94 sn, 1080x1920, 30 fps): giriş + VS kartı → kural ("kim önce bitirirse") → hazırlık (her adım bir kez)
+  → "Başlayın" + zil → yarışma → "Ağzım yandı / çok acı" (kızarma + duman + düdük) → ayran: "Ahmet kaybetti"
+  → su içerken ikinci kızarma + duman + düdük → kazanan (lacivert) → ödül külah dürüm.
