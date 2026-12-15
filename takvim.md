@@ -6,7 +6,7 @@
 | 2026-12-10 | Nike Hikâyesi (Gün 1) | **Silindi** (2026-12-11): boykot hassasiyeti. Bundan sonra marka değil konu üzerine video. Kurgu ayarları arşivde | `senaryolar/2026-12-10_Nike_Hikayesi_Metinler.txt` · proje: `projeler/nike/` |
 | 2026-12-14 | İki Ses (vardiya sonrası iki ses + 3 yöntem) | **PAYLAŞILDI** (IG, 2026-12-15) · v2: sondaki ses, kameraya bakmama anları ve altyazı konumu düzeltildi | `senaryolar/2026-12-14_Iki_Ses*` · proje: `projeler/iki_ses/` · Kamera/ses karma çekimin ilk videosu |
 | — | Gün 2 · Her gün %1 | Senaryo hazır (viral 4.6), çekim bekleniyor | `senaryolar/2026-12-10_Gun2_*` |
-| — | Gün 3 · Saatini ve yerini yaz | **Sıradaki çekim.** v2 yeni format (KAMERA/SES, ~70 sn, viral 4.8): `senaryolar/2026-12-15_Gun3_Saatini_ve_Yerini_Yaz.txt` | Yorum sorusu, PLAN yok · eski metin: 2026-12-10_Gun3 |
+| — | Gün 3 · Saatini ve yerini yaz | **Sıradaki çekim.** v2 yeni format (KAMERA/SES, ~70 sn, viral 4.8): `senaryolar/2026-12-15_Gun3_Saatini_ve_Yerini_Yaz.txt` | Paylaşma çağrısı (C), PLAN yok · eski metin: 2026-12-10_Gun3 |
 | — | Gün 4 · Herkesin onayını bekleme | Senaryo v2 hazır (konu odaklı, isim/marka yok, viral 5.0), çekim bekleniyor | Fikrini korumak |
 | — | Gün 5 · "Çok geç" diye bir şey yok | Senaryo hazır (viral 4.6), çekim bekleniyor | Yorum sorusu, PLAN yok |
 | — | Gün 6 · 5.126 kez olmadı | Senaryo v2 hazır (konu odaklı, isim/marka yok, viral 4.8), çekim bekleniyor | Vazgeçmemek |

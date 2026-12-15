@@ -2,7 +2,7 @@ GÜN 3 · SAATİNİ VE YERİNİ YAZ  (Zaman yönetimi / araştırma, yaklaşık 
 Seri: İşini Bırakmadan Başla
 Not: 2026-12-10 tarihli "Planın yoksa niyetin de yok" metninin yeni formata (KAMERA/SES, 60-70 sn,
 olgun ton) uyarlanmış hâli. İki Ses'teki "kararı önceden veriyorum" fikrinin arkasındaki araştırmayı anlatır;
-tek başına da anlaşılır. Kapanış yorum sorusu, PLAN yok (bir önceki videoda PLAN vardı).
+tek başına da anlaşılır. Kapanış paylaşma çağrısı ("bu videoyu ona gönder"), PLAN yok (bir önceki videoda PLAN vardı).
 ===============================================================
 
 KANCA: 3 SEÇENEK  (Kallaway 3 adım: bağlam → "ama" kırılması → ters köşe)
@@ -50,11 +50,8 @@ Hepsini tek kayıtta, Osmo açıkken sırayla söyle. Her blok arasında 1 nefes
 
 (1 saniye sus)
 
-8 [KAMERA] Bu hafta için tek bir saat seç ve yoruma yaz.
-           İlk yorumu ben yazıyorum.
-
-   (Diğer seçenekler: B "Sen hangisisin: 'yarın başlarım' diyen mi, saatini yazan mı? Yoruma yaz."
-    C "Her akşam 'yarın başlarım' diyen birini tanıyorsan, bu videoyu ona gönder.")
+8 [KAMERA] Her akşam "yarın başlarım" diyen birini tanıyorsan,
+           bu videoyu ona gönder.
 
 (3 saniye sus)
 
@@ -91,7 +88,7 @@ GÖRSEL PLAN
   Altında: "Fark istekte değil, SAATTE ve YERDE".
 - Blok 6 (yüz/split): haftalık takvim kartı, vardiya blokları gri, araya kırmızı "kendi işim 21.00" kutuları ekleniyor.
 - Blok 7 (yüz): punch-in, "%91" kısa süre geri gelir (döngü).
-- Blok 8 (yüz): altta örnek yorum kartı "Salı 21.00 · mutfak masası". Paylaşınca Ferhat kendi saatini ilk yorum olarak yazar ve sabitler.
+- Blok 8 (yüz): "gönder" kelimesinde ekranda paylaş/DM ikonu (kâğıt uçak) belirir. Kapanış paylaşma çağrısı (Ferhat seçti: C).
 - Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü. Gelir/sağlık iddiası yok.
 
 ÇEKİM NOTLARI
