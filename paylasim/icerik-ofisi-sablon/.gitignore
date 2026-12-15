@@ -1,0 +1,7 @@
+*.mp4
+*.mov
+*.wav
+*.task
+teslim/
+proje/
+__pycache__/

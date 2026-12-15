@@ -1,0 +1,36 @@
+KURGU STİLİ VE ÇEKİM NOTLARI
+============================
+
+ÇEKİM KONTROL LİSTESİ
+- Kayda başlayınca 5 sn HİÇ konuşma (ses temizliği için gürültü örneği), bitince 2-3 sn sus.
+- Klima, vantilatör, kombi kapalı. Mikrofon ağzına 15-20 cm.
+- Dikey 1080x1920, 30 fps. Işık önden ya da yandan; arkandan değil (pencereyi arkana alma).
+- Takılırsan cümleyi baştan söyle, kurguda kesilir.
+- Kıyafet: düz renk, logosuz, ince çizgisiz (kamerada titreşir). Arka plan ışığıyla aynı renk giyme.
+
+KAMERA + SES KARMA ÇEKİM
+Senaryoda her satır işaretlidir:
+- [KAMERA] = lense bakarak söyle (kanca ve kapanış her zaman KAMERA, yüz en az %40).
+- [SES]    = kâğıttan okuyabilirsin; kurguda üstüne tam ekran grafik gelir.
+KAMERA satırlarında: önce kâğıda bak, sonra başını kaldırıp LENSE bakarak söyle. Söylerken göz
+kâğıda kayarsa o cümleyi baştan tekrar et. Kâğıdı kameranın hemen altına koy.
+
+IŞIK (örnek kurulum)
+- Yüz: renksiz beyaz (4000-4500K) dolgu ışığı, önden-yandan.
+- Arka plan: renkli ışık (RGB çubuk vb.) arkadaki duvara/dolaba, %30-40. Kıyafetle zıt renk:
+  lacivert üst + turuncu arka plan, açık üst + mavi arka plan gibi.
+
+KURGU STİLİ
+- Sahne türleri: face (yakın çekim, punch-in), split (üstte grafik, altta yüz kartı), full (tam ekran grafik).
+- Altyazı: kelime kelime, Inter Bold 78; anahtar kelime kırmızı kutu. Face modunda göğüs hizası (y≈1505),
+  split modunda grafik ile yüz kartı arasında (y≈938). ASLA yüzün üstünde değil.
+- Grafikler HTML/CSS ile yazılır (araclar/gfx_sablon.html), Playwright ile kare kare çekilir (gshot.js).
+- Efektler: kesme → whoosh, etiket → pop, kart → klik, CTA → ding, punch-in → boom. Konuşmayı bastırmaz.
+- Ses: -15 LUFS. Müzik paylaşırken uygulamadan eklenir (%10-15).
+
+TESLİMDEN ÖNCE (yaşanmış hatalardan)
+- Mix ses dosyasının süresi videoyla AYNI mı? (amix + loudnorm zinciri sesi erken kesebiliyor; önce loudnorm
+  ayrı yapılır, sonra amix duration=longest + atrim.) Son 5 sn'nin ses seviyesi ölçülür.
+- Kameraya bakılan bölümlerde göz kayması var mı? araclar/gaze.py + away.py, sonra kareler gözle kontrol;
+  kayan anlar tam ekran grafikle örtülür.
+- Videonun TAMAMI baştan sona bir kez izlenir.
