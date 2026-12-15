@@ -5,10 +5,13 @@ olgun ton) uyarlanmış hâli. İki Ses'teki "kararı önceden veriyorum" fikrin
 tek başına da anlaşılır. Kapanış yorum sorusu, PLAN yok (bir önceki videoda PLAN vardı).
 ===============================================================
 
-KANCA: 3 SEÇENEK
-[A - ÖNERİLEN] "Aynı şeyi dinleyen iki gruptan biri yüzde 35'te kaldı, diğeri yüzde 91'e çıktı. Aradaki fark tek bir cümleydi."
-[B] "Motivasyonun işe yaradığını düşünüyorsan, bu araştırmanın sonucu seni şaşırtacak."
-[C] "'Yarın başlarım' dediğin şey bir plan değil. Bir planda iki şey olur."
+KANCA: 3 SEÇENEK  (Kallaway 3 adım: bağlam → "ama" kırılması → ters köşe)
+[A - ÖNERİLEN] "Bir işe başlamak için hepimiz motivasyonu bekleriz. | Ama iki yüz kırk sekiz kişiyle yapılan bir araştırma,
+   motivasyonun neredeyse hiçbir şey değiştirmediğini gösterdi. | Farkı yaratan, kâğıda yazılan tek bir cümleydi."
+[B] "'Yarın başlarım' dediğimizde bir plan yaptığımızı sanırız. | Ama bir araştırmaya göre o cümlede iki şey eksik. |
+   O ikisini ekleyenlerin yüzde doksan biri gerçekten başladı."
+[C] "Vardiyadan yorgun çıkınca motivasyon gelsin diye beklerim. | Ama motivasyon verilen insanlar, hiçbir şey yapılmayanlardan
+   daha iyi sonuç almadı. | Kazananlar başka bir şey yapmıştı."
 
 KAMERAYA OKUNACAK METİN  (~159 kelime · ~68-72 sn)
 ---------------------------------------------------------------
@@ -17,21 +20,22 @@ Hepsini tek kayıtta, Osmo açıkken sırayla söyle. Her blok arasında 1 nefes
 
 (5 saniye sus)
 
-1 [KAMERA] Aynı şeyi dinleyen iki gruptan biri yüzde otuz beşte kaldı,
-           diğeri yüzde doksan bire çıktı.
-           Aradaki fark tek bir cümleydi.
+1 [KAMERA] Bir işe başlamak için hepimiz motivasyonu bekleriz.
+           Ama iki yüz kırk sekiz kişiyle yapılan bir araştırma,
+           motivasyonun neredeyse hiçbir şey değiştirmediğini gösterdi.
+           Farkı yaratan, kâğıda yazılan tek bir cümleydi.
 
-2 [SES]    İki yüz kırk sekiz kişiyle bir araştırma yapıldı. Hedef, düzenli spor.
+2 [SES]    Hedef, düzenli spordu. Katılımcılar üç gruba ayrıldı.
            Birinci gruba hiçbir şey söylenmedi.
-           İkinci gruba sporun faydaları anlatıldı. Yani motivasyon verildi.
-           Üçüncü grup aynı şeyi dinledi, bir de kâğıda tek bir cümle yazdı.
+           İkinciye sporun faydaları anlatıldı. Yani motivasyon verildi.
+           Üçüncü grup aynısını dinledi, bir de kâğıda tek bir cümle yazdı.
 
 3 [KAMERA] O cümleyi birazdan söyleyeceğim.
            Önce sonuca bakalım.
 
 4 [SES]    Sonraki hafta düzenli spor yapanlar:
            İlk grupta yüzde otuz sekiz.
-           Motivasyon verilen grupta yüzde otuz beş. Yani motivasyon hiçbir şey değiştirmedi.
+           Motivasyon verilen grupta yüzde otuz beş.
            Cümleyi yazanlarda ise yüzde doksan bir.
 
 5 [SES]    Cümle şuydu: "Önümüzdeki hafta, şu gün, şu saatte, şu yerde spor yapacağım."
@@ -66,7 +70,7 @@ BİLGİ KONTROLÜ (videoda geçmez)
 - "Atomik Alışkanlıklar" kitabında da anlatılır. İki Ses'teki "eğer-o zaman planı" (Gollwitzer) ile aynı aile.
 
 VİRAL PUAN
-Kanca gücü            5  (35'e karşı 91, iki rakam ve "tek cümle" merakı)
+Kanca gücü            5  (Kallaway 3 adım: herkesin inandığı şey → "ama" → "motivasyon işe yaramadı" + tek cümle merakı)
 Merak / açık döngü    5  ("cümleyi birazdan söyleyeceğim")
 Özdeşleşme            4  (değişen vardiya, "yazmadığım saat yorgunluğa gidiyor")
 Kaydetme / paylaşma   5  (cümle kalıbı kaydedilir, yorumda herkes kendi saatini yazar)
@@ -74,7 +78,8 @@ Döngü sonu            5  ("sırrı motivasyon değildi" kancaya döner)
 ORTALAMA              4.8
 
 GÖRSEL PLAN
-- Blok 1 (yüz): "%35" ve "%91" büyük rakamlar yüzün altında beliriyor; "tek bir cümle"de punch-in.
+- Blok 1 (yüz): görsel, yazı ve söz aynı şeyi söyler. "motivasyon" kelimesinde ekranda büyük "MOTİVASYON?" yazısı,
+  "ama" kelimesinde kesme + punch-in, "hiçbir şey değiştirmedi"de MOTİVASYON üstü çizilir, "tek bir cümle"de katlanmış kâğıt kartı.
 - Blok 2 (tam ekran): 3 grup kartı yan yana: 1) boş kart, 2) 📣 "Motivasyon", 3) 📣 + 📝 "Motivasyon + 1 cümle".
   Üçüncü kartta kâğıt, üstü bulanık (cümle gizli = açık döngü).
 - Blok 3 (split): üstte bulanık kâğıt, "?" işareti.

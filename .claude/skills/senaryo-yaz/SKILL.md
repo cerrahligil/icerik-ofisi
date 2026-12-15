@@ -32,6 +32,12 @@ Ferhat'ın isteği: her senaryo viral olma potansiyeli taşımalı. Amaç, izley
   - **Doğrudan "sen":** "Vardiyadan çıkıp telefona bakıyorsan, bu video senin için."
   - **Yanlış inanç:** "Motivasyonun gelmesini beklemek, başlamamanın en kibar yolu."
   - **Merak açığı:** "Fabrikada öğrendiğim tek kural hayatımı değiştirdi."
+- **Kallaway 3 adım (2026-12-15, varsayılan kalıp):** Önerilen kanca bu yapıda yazılır, 3 seçenekte en az ikisi böyle olur.
+  1. **Bağlam:** konu ilk cümlede net olsun; izleyenin "evet, ben de" diyeceği ortak inanç/durum ("Bir işe başlamak için hepimiz motivasyonu bekleriz.").
+  2. **"Ama" kırılması:** "ama/oysa" ile tek cümlelik dönüş ("Ama 248 kişiyle yapılan bir araştırma...").
+  3. **Ters köşe:** konudan çıkmadan beklenmeyen sonuç + cevabı sona saklanan merak ("...motivasyonun neredeyse hiçbir şey değiştirmediğini gösterdi. Farkı yaratan tek bir cümleydi.").
+  Kanca, rakamla başlayıp ne olduğunu açıklamadan bırakmaz (izleyen "neyin %35'i?" diye düşünmemeli).
+  Görsel, ekrandaki yazı ve söz aynı şeyi söyler ("ama" kelimesinde kesme/punch-in).
 - Kanca **görsel olarak da** vurur: ilk karede büyük yazı, rakam ya da fotoğraf. Sessiz izleyen de anlamalı.
 - Selam, giriş ve "bugün size..." cümleleri yok. Direkt konuya gir.
 
