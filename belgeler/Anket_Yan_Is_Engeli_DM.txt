@@ -1,0 +1,56 @@
+ANKET STORY: "YAN İŞ İÇİN EN BÜYÜK ENGELİN NE?"  (2026-12-15)
+Görsel: teslim/Story_Anket_Yan_Is_Engeli.png · şablon: projeler/story_genel/
+==============================================================
+
+KURULUM
+- Görseli story'ye yükle → Çıkartmalar → ANKET.
+- Soru alanını boş bırak (soru görselde yazıyor) ya da "Seç 👇" yaz.
+- 4 seçenek:  ⏰ Zaman   ·   🔋 Enerji   ·   🤷 Ne yapacağımı bilmiyorum   ·   👥 Çevre
+- Anketi başlığın altındaki boşluğa, ortaya koy.
+
+KİMİN NE DEDİĞİNİ GÖRMEK
+- Story'yi aç → alttaki "Görüntüleyenler"e dokun → ankette her seçeneği kimin işaretlediği görünür.
+
+==============================================================
+DM MESAJLARI (cevaba göre · aynı gün, en geç 24 saat içinde)
+==============================================================
+
+⏰ ZAMAN
+Merhaba [isim] 🙂 Ankete cevap verdiğin için teşekkürler.
+Zaman benim de en büyük engelimdi, 9 yıldır vardiyalı çalışıyorum.
+Bende işe yarayan şey, haftanın başında kendime ayıracağım saatleri gün ve saatiyle yazmak oldu.
+Sen şu an nasıl bir düzende çalışıyorsun?
+
+🔋 ENERJİ
+Merhaba [isim] 🙂 Cevabın için teşekkürler, çok tanıdık geldi.
+Vardiyadan çıkınca bende de çoğu akşam enerji kalmıyor.
+Bende işe yarayan, yorgunken karar vermemek oldu: akşam ne yapacağıma eve girmeden karar veriyorum.
+Senin işin daha çok fiziksel mi yoksa zihinsel mi yoruyor?
+(NOT: Enerji cevabına ÜRÜN önerme. Sağlık/enerji iddiası riskli; konu alışkanlık ve düzen.)
+
+🤷 NE YAPACAĞIMI BİLMİYORUM
+Merhaba [isim] 🙂 Bence en dürüst cevap bu, teşekkür ederim.
+Ben de başlarken tam olarak aynı yerdeydim.
+İşini bırakmadan nasıl başlanabileceğini anlattığım ücretsiz, kısa bir rehberim var. İstersen göndereyim?
+Bu arada şu an ne iş yapıyorsun?
+("Evet" derse: PDF rehberi gönder, sonra PLAN_DM_Mesajlari.txt'deki akışla devam et.)
+
+👥 ÇEVRE
+Merhaba [isim] 🙂 Cevabın için teşekkürler.
+Bunu çok iyi anlıyorum; ben de "boş iş" sözünü çok duydum.
+Bende işe yarayan, kimseyi ikna etmeye uğraşmadan kendi düzenimi sessizce kurmak oldu.
+Senin çevrende en çok ne deniyor?
+
+==============================================================
+KÜÇÜK KURALLAR
+==============================================================
+- Her mesaj bir SORUYLA biter. Amaç satış değil, sohbet.
+- Mesajı kopyala-yapıştır gibi gönderme; ismini yaz, bir kelimesini kendi cümlenle değiştir.
+- Rehberi yalnızca "Ne yapacağımı bilmiyorum" diyene ya da sohbet ilerleyince "nasıl?" diye soran herkese teklif et.
+- Kazanç sorulursa rakam verme (PLAN_DM_Mesajlari.txt kuralı). Sağlık/ürün iddiası yok.
+- Cevap gelmezse tek bir nazik hatırlatma yeter (2-3 gün sonra), sonra bırak.
+- Yazmak yerine 20-30 sn'lik SESLİ mesaj da olur; en çok güveni o verir.
+
+SONRA
+- 1-2 gün sonra sonuçları story'de paylaş: "En çok 'Zaman' dendi. Bunun için bir video hazırlıyorum 🎬"
+- En çok seçilen engel → sıradaki senaryonun konusu olur (Ferhat sonuçları Claude'a iletir).
