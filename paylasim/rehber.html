@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><style>
+@page{size:A4;margin:16mm 15mm 16mm 15mm}
+body{font-family:"Inter",sans-serif;color:#1b1b1b;font-size:10.6pt;line-height:1.5}
+.cover{height:262mm;background:radial-gradient(120% 70% at 50% 30%,#137A45 0%,#08311D 65%,#04170D 100%);color:#fff;border-radius:10mm;padding:28mm 18mm;box-sizing:border-box;position:relative;page-break-after:always}
+.cover .badge{display:inline-block;border:2px solid #FFD21F;color:#FFD21F;font-weight:900;letter-spacing:.14em;font-size:10pt;padding:5px 14px;border-radius:999px}
+.cover h1{font-size:40pt;line-height:1.05;margin:18mm 0 6mm;font-weight:900}
+.cover h1 span{background:#FFD21F;color:#111;padding:0 10px;border-radius:8px;display:inline-block;transform:rotate(-1.5deg)}
+.cover p{font-size:13pt;color:#D9EBE0;max-width:150mm}
+.cover .steps{position:absolute;left:18mm;right:18mm;bottom:24mm;display:flex;gap:6mm}
+.cover .steps div{flex:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:5mm;padding:5mm;font-size:10pt}
+.cover .steps b{display:block;color:#FFD21F;font-size:18pt}
+h2{font-size:17pt;font-weight:900;margin:0 0 3mm;color:#0B4A2A;border-bottom:3px solid #FFD21F;padding-bottom:2mm}
+h3{font-size:12pt;margin:5mm 0 1.5mm;color:#111}
+section{page-break-inside:avoid;margin-bottom:8mm}
+.pb{page-break-before:always}
+table{width:100%;border-collapse:collapse;margin:2mm 0;font-size:10pt}
+td,th{border:1px solid #dcdcdc;padding:2mm 3mm;vertical-align:top;text-align:left}
+th{background:#F2F6F3}
+code{background:#F1F1F1;border-radius:3px;padding:0 4px;font-size:9.5pt}
+.box{background:#FFF8D6;border-left:4px solid #FFD21F;padding:3mm 4mm;border-radius:2mm;margin:3mm 0}
+.red{background:#FDECEC;border-left:4px solid #C8161F}
+ol,ul{margin:1mm 0 2mm 5mm;padding-left:4mm}
+li{margin:.8mm 0}
+.who{display:flex;gap:4mm}.who div{flex:1;border:1px solid #e1e1e1;border-radius:3mm;padding:3.5mm}
+.who b{color:#0B4A2A;font-size:11.5pt}
+.ex{font-style:italic;color:#333}
+</style></head><body>
+
+<div class="cover">
+ <div class="badge">CLAUDE CODE İLE VİDEO ÜRETİMİ</div>
+ <h1>İçerik Ofisi<br><span>Rehberi</span></h1>
+ <p>Sen videoyu çekiyorsun; Claude senaryoyu yazıyor, sesi temizliyor, kesiyor, altyazı, grafik ve efekt ekliyor, Instagram Reels ve YouTube Shorts sürümlerini, kapağı ve paylaşım metinlerini hazırlıyor.</p>
+ <div class="steps">
+  <div><b>1</b>Şablonu GitHub'a yükle</div>
+  <div><b>2</b>Claude Code'da aç, kendini tanıt</div>
+  <div><b>3</b>"OFİS: konu" yaz, senaryoyu al</div>
+  <div><b>4</b>Çek, yükle, "OFİS" yaz</div>
+ </div>
+</div>
+
+<section>
+<h2>1. Bu sistem nasıl çalışıyor?</h2>
+<p><b>Claude Code</b>, Claude'un bulutta kendine ait bir bilgisayarı olan sürümüdür. Orada video düzenleme programlarını kendisi çalıştırabilir. Sen ona bir kere bir <b>"içerik ofisi" klasörü</b> verirsin: kim olduğun, tarzın, kuralların ve iş adımları bu klasörde yazılıdır. Claude her seferinde bunları okuyup aynı tarzda çalışır.</p>
+<table>
+<tr><th>Adım</th><th>Claude ne yapıyor?</th></tr>
+<tr><td>Ses</td><td>Oda uğultusunu temizler, sesi Instagram seviyesine (-15 LUFS) getirir.</td></tr>
+<tr><td>Kesim</td><td>Konuşmayı kelime kelime yazıya döker; takıldığın, tekrar ettiğin yerleri ve uzun duraksamaları keser.</td></tr>
+<tr><td>Göz kontrolü</td><td>Kameraya bakman gereken yerlerde gözün kâğıda kaydıysa o anı tam ekran grafikle örter.</td></tr>
+<tr><td>Grafikler</td><td>Kartları, rakamları, animasyonları web sayfası gibi tasarlar, kare kare görüntüye çevirir.</td></tr>
+<tr><td>Kurgu</td><td>Yakın çekim, bölünmüş ekran ve tam ekran grafikleri sırayla kullanır; kelime kelime altyazı, efekt ve renk ekler.</td></tr>
+<tr><td>Teslim</td><td>Instagram (çağrılı) ve YouTube Shorts (çağrısız) sürümleri, kapak, açıklama, sabit yorum, müzik önerisi.</td></tr>
+</table>
+<p>Sen izleyip geri bildirim verirsin ("altyazı yüzümde kalmış" gibi), Claude düzeltir ve bunu kurallarına ekler.</p>
+</section>
+
+<section>
+<h2>2. Kurulum (bir kere)</h2>
+<ol>
+<li><b>GitHub</b> hesabı aç (ücretsiz) ve yeni bir <b>özel (private)</b> depo oluştur, örneğin <code>icerik-ofisi</code>.</li>
+<li>Sana gönderilen <b>Icerik_Ofisi_Sablonu.zip</b> dosyasını aç, içindeki her şeyi bu depoya yükle (GitHub'da "Add file → Upload files"). Gizli <code>.claude</code> klasörünün de yüklendiğinden emin ol.</li>
+<li><b>Claude</b> hesabında Claude Code'u kullanabildiğin bir plan olsun. Güncel planlar: <code>claude.com/pricing</code></li>
+<li><code>claude.ai/code</code> adresinden ya da Claude mobil uygulamasının Code bölümünden GitHub hesabını bağla, bu depoyu seçip oturum başlat.</li>
+<li>İlk mesajın: <span class="ex">"./kurulum.sh dosyasını çalıştır, sonra CLAUDE.md'yi benimle birlikte doldur."</span></li>
+</ol>
+<div class="box"><b>En önemli dosya: CLAUDE.md.</b> Adın, konun, tonun, izleyicin ve kendi kuralların burada yazar. Ne kadar net doldurursan Claude o kadar senin gibi çalışır.</div>
+</section>
+
+<section>
+<h2>3. Kullanım</h2>
+<table>
+<tr><th>Yazdığın</th><th>Olan</th></tr>
+<tr><td><code>OFİS: &lt;konu&gt;</code></td><td>O konuda 60-70 sn'lik senaryo: 3 kanca seçeneği, kameraya bakacağın [KAMERA] ve kâğıttan okuyacağın [SES] yerler işaretli.</td></tr>
+<tr><td><code>OFİS</code> + videoyu yükle</td><td>Videonun tamamı hazırlanır: IG + YT sürümleri, kapak, açıklama, sabit yorum, müzik önerisi.</td></tr>
+<tr><td><code>OFİS: hafta</code></td><td>Haftanın 5 senaryosu.</td></tr>
+</table>
+</section>
+
+<section>
+<h2>4. Örnek aldığımız içerik üreticileri</h2>
+<p>Amaç kopyalamak değil; her birinden <b>bir yöntemi</b> alıp kendi konumuza ve sesimize uyarlamak.</p>
+<div class="who">
+<div><b>Kallaway</b><br><i>Kanca ve kurgu</i>
+<ul><li><b>3 adımlı kanca:</b> bağlam → "ama" kırılması → ters köşe.</li>
+<li>Görsel, ekrandaki yazı ve söz aynı şeyi söyler.</li>
+<li>Her 3-5 sn'de görsel değişim; kelime kelime altyazı; yakınlaşma ve ses efektleri.</li></ul></div>
+<div><b>Alex Hormozi</b><br><i>Öğret, değer ver</i>
+<ul><li>Motive etme, adım adım <b>"nasıl"</b> anlat.</li>
+<li>Kaydedilecek, uygulanabilir içerik.</li>
+<li>"A kişisi mi, B kişisi mi?" karşılaştırması.</li>
+<li>Davetten önce ücretsiz bir şey ver.</li></ul></div>
+<div><b>Barış Özcan</b><br><i>Sahne ve sakinlik</i>
+<ul><li>Arka plan bir sahnedir: konuya uygun görüntü, ışık ona uyar.</li>
+<li>Acele etmeyen, düşünülmüş cümleler.</li>
+<li>Bilgi doğru ve kaynaklı.</li></ul></div>
+</div>
+<h3>Kanca örneği (3 adım)</h3>
+<div class="box"><b>Bağlam:</b> "Bir işe başlamak için hepimiz motivasyonu bekleriz."<br>
+<b>Ama:</b> "Ama 248 kişiyle yapılan bir araştırma, motivasyonun neredeyse hiçbir şey değiştirmediğini gösterdi."<br>
+<b>Ters köşe:</b> "Farkı yaratan, kâğıda yazılan tek bir cümleydi."</div>
+</section>
+
+<section>
+<h2>5. Senaryo yapısı</h2>
+<ol>
+<li><b>Kanca (0-3 sn):</b> 3 adımlı kalıp. Selam ve giriş yok.</li>
+<li><b>Gelişme:</b> somut sahneler, kaynaklı bilgi. Açık döngü: "O cümleyi birazdan söyleyeceğim."</li>
+<li><b>Yöntem:</b> 2-3 uygulanabilir madde.</li>
+<li><b>Kapanış:</b> kancaya geri dönen cümle; izleyen fark etmeden başa sarar.</li>
+<li><b>Tek çağrı:</b> yorum sorusu <i>ya da</i> "bunu birine gönder" <i>ya da</i> "yoruma X yaz, ücretsiz göndereyim".</li>
+</ol>
+<p>Süre 60-70 sn (~130-150 kelime). Her senaryoya 1-5 arası viral puanı verilir (kanca, merak, özdeşleşme, kaydetme, döngü); ortalama 4'ün altındaysa yeniden yazılır.</p>
+</section>
+
+<section>
+<h2>6. Çekim için altın kurallar</h2>
+<ol>
+<li>Kayda başlayınca <b>5 saniye sus</b>, bitince 2-3 sn sessiz kal (ses temizliği için).</li>
+<li>Klima, vantilatör kapalı. Mikrofon ağzına 15-20 cm.</li>
+<li>Dikey 1080p, 30 fps. Işık <b>önünden</b> gelsin, pencere arkanda olmasın.</li>
+<li><b>[KAMERA]</b> satırlarında önce kâğıda bak, sonra başını kaldır ve <b>lense bakarak</b> söyle. Göz kayarsa cümleyi baştan tekrar et.</li>
+<li><b>[SES]</b> satırlarını kâğıttan okuyabilirsin; üstüne tam ekran grafik gelir. Kâğıdı kameranın hemen altına koy.</li>
+<li>Takılırsan cümleyi <b>baştan</b> söyle; kesmeyi Claude yapar.</li>
+<li>Kıyafet düz renk, logosuz, ince çizgisiz. Arka plan ışığıyla aynı renk giyme (ör. lacivert üst + turuncu arka ışık).</li>
+</ol>
+<h3>Işık</h3>
+<ul><li><b>Yüz:</b> renksiz beyaz (4000-4500K) dolgu ışığı, önden-yandan.</li>
+<li><b>Arka plan:</b> renkli ışık arkadaki duvara, %30-40 parlaklık.</li></ul>
+</section>
+
+<section>
+<h2>7. Paylaşmadan önce kontrol listesi</h2>
+<div class="box red">Bunlar gerçekten yaşanmış hatalardan çıkarıldı:</div>
+<ul>
+<li>☐ <b>Videonun sonunda ses var mı?</b> (Bir kurguda son 3 saniye sessiz kalmıştı.)</li>
+<li>☐ Altyazı <b>yüzün üstünde değil</b>.</li>
+<li>☐ Kameraya bakılan yerlerde göz kayması yok ya da grafikle örtülmüş.</li>
+<li>☐ Üst ve alt kenarda yazı yok (Instagram'ın kendi yazıları oraya gelir).</li>
+<li>☐ Bilgiler doğru, kaynaklı; kazanç ya da sağlık vaadi yok; logo ve telifli müzik yok.</li>
+<li>☐ Video <b>baştan sona bir kez izlendi</b>.</li>
+</ul>
+<h3>Müzik</h3>
+<p>Müzik videoya gömülmez; paylaşırken Instagram/YouTube kütüphanesinden eklenir. Sözsüz parçalar seç (vokal, konuşmanla çakışır), ses seviyesi %10-15.</p>
+</section>
+
+<section>
+<h2>8. Bilmen gerekenler</h2>
+<ul>
+<li>İlk 2-3 video Claude'a tarzını öğretmekle geçer. Ne beğenip ne beğenmediğini açıkça söyle; kurallarına ekletir.</li>
+<li>Ham videolar depoya girmez; yalnızca senaryo, metin ve ayar dosyaları saklanır.</li>
+<li>Gerçek fotoğraflar yalnızca lisanslı kaynaklardan (Wikimedia Commons) kullanılır.</li>
+</ul>
+<div class="box">Kurulum için bu PDF'in yanında gelen <b>Icerik_Ofisi_Sablonu.zip</b> dosyası gerekir. İçinde kurgu araçları ve Claude'un iş adımları var.</div>
+<p style="text-align:center;margin-top:10mm;font-weight:800;color:#0B4A2A">Kolay gelsin! 🎥</p>
+</section>
+</body></html>
