@@ -50,8 +50,11 @@ Hepsini tek kayıtta, Osmo açıkken sırayla söyle. Her blok arasında 1 nefes
 
 (1 saniye sus)
 
-8 [KAMERA] Sen bu hafta kendine ne zaman ve nerede saat ayırıyorsun?
-           Gününü, saatini ve yerini yoruma yaz.
+8 [KAMERA] Bu hafta için tek bir saat seç ve yoruma yaz.
+           İlk yorumu ben yazıyorum.
+
+   (Diğer seçenekler: B "Sen hangisisin: 'yarın başlarım' diyen mi, saatini yazan mı? Yoruma yaz."
+    C "Her akşam 'yarın başlarım' diyen birini tanıyorsan, bu videoyu ona gönder.")
 
 (3 saniye sus)
 
@@ -88,7 +91,7 @@ GÖRSEL PLAN
   Altında: "Fark istekte değil, SAATTE ve YERDE".
 - Blok 6 (yüz/split): haftalık takvim kartı, vardiya blokları gri, araya kırmızı "kendi işim 21.00" kutuları ekleniyor.
 - Blok 7 (yüz): punch-in, "%91" kısa süre geri gelir (döngü).
-- Blok 8 (yüz): soru; altta örnek yorum kartı "Salı 21.00 · mutfak masası".
+- Blok 8 (yüz): altta örnek yorum kartı "Salı 21.00 · mutfak masası". Paylaşınca Ferhat kendi saatini ilk yorum olarak yazar ve sabitler.
 - Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü. Gelir/sağlık iddiası yok.
 
 ÇEKİM NOTLARI
