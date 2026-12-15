@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 2026-12 | Kaplumbağa ve Tavşan | Kurgu tamam (IG + YT) | Kallaway stili referans videosu |
 | 2026-12-10 | Nike Hikâyesi (Gün 1) | **Silindi** (2026-12-11): boykot hassasiyeti. Bundan sonra marka değil konu üzerine video. Kurgu ayarları arşivde | `senaryolar/2026-12-10_Nike_Hikayesi_Metinler.txt` · proje: `projeler/nike/` |
-| 2026-12-14 | İki Ses (vardiya sonrası iki ses + 3 yöntem) | **Kurgu tamam** (IG 67 sn + YT 61,6 sn, kapak, metinler). Paylaşım bekliyor | `senaryolar/2026-12-14_Iki_Ses*` · proje: `projeler/iki_ses/` · Kamera/ses karma çekimin ilk videosu |
+| 2026-12-14 | İki Ses (vardiya sonrası iki ses + 3 yöntem) | **PAYLAŞILDI** (IG, 2026-12-15) · v2: sondaki ses, kameraya bakmama anları ve altyazı konumu düzeltildi | `senaryolar/2026-12-14_Iki_Ses*` · proje: `projeler/iki_ses/` · Kamera/ses karma çekimin ilk videosu |
 | — | Gün 2 · Her gün %1 | Senaryo hazır (viral 4.6), çekim bekleniyor | `senaryolar/2026-12-10_Gun2_*` |
 | — | Gün 3 · Planın yoksa niyetin de yok | **Sıradaki çekim.** Senaryo + TV sahnesi hazır (viral 4.6) | Yorum sorusu, PLAN yok |
 | — | Gün 4 · Herkesin onayını bekleme | Senaryo v2 hazır (konu odaklı, isim/marka yok, viral 5.0), çekim bekleniyor | Fikrini korumak |
@@ -15,7 +15,7 @@
 | — | Reklam: Haftada 168 saat | Senaryo hazır (v3), çekim bekleniyor | Sadece bu videoya reklam · `OFİS: reklam` |
 
 ## Sıradaki adımlar
-- İki Ses'i paylaş: IG (kapak + açıklama + sabit yorum + müzik %10-15) ve YT Shorts. Metinler: `senaryolar/2026-12-14_Iki_Ses_Metinler.txt`.
+- İki Ses: IG'de paylaşıldı. 24-48 saat sonra istatistik (izlenme, ortalama izlenme süresi, kaydetme, PLAN yorumu) kontrol edilecek. YT Shorts paylaşıldıysa not et. Kullanılan müziği `belgeler/Muzik_Gecmisi.txt`'ye yaz.
 - Çekim yeri artık çalışma odası (masa kurulumu): `belgeler/Calisma_Odasi_Kurulum_Semasi.png`, `belgeler/Isik_3_Cozum_Semasi.png`.
 - **İş geliştirme konuşmasına devam:** Ferhat sunumlarını gönderecek. Notlar: `belgeler/Is_Gelistirme_Notlari.md`.
 - Nike videosunu paylaş: IG (kapak + açıklama + sabit yorum) ve YT Shorts. Bilgisayar bağlanınca Meta Business Suite'te planlanabilir.
