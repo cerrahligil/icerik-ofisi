@@ -22,7 +22,7 @@ html=f'''<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><style>
 @page{{size:A4;margin:0}}
 *{{box-sizing:border-box}}
 body{{margin:0;font-family:"Inter",sans-serif;color:#0B4A2A}}
-.pg{{width:210mm;height:297mm;position:relative;background:#FBF8EF;overflow:hidden}}
+.pg{{width:210mm;height:297mm;position:relative;background:#FFFFFF;overflow:hidden}}
 .hero{{background:radial-gradient(120% 140% at 15% 0%,#137A45 0%,#0B4A2A 55%,#04170D 100%);color:#fff;padding:9mm 13mm 7mm;position:relative;overflow:hidden}}
 .hero:before{{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 14px)}}
 .yr{{position:absolute;right:-3mm;top:3mm;font-size:62pt;font-weight:900;color:rgba(255,255,255,.08);letter-spacing:-.04em}}
