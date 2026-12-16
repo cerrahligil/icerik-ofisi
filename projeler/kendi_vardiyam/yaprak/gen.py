@@ -2,12 +2,22 @@ import calendar
 Y=2027
 AY=["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"]
 WD=["Pzt","Sal","Çar","Per","Cum","Cmt","Paz"]
-SOZ=["Damlaya damlaya göl olur.","Sabır acıdır, meyvesi tatlıdır.","Bugünün işini yarına bırakma.","İşleyen demir ışıldar.",
-"Az olsun, öz olsun.","Sakla samanı, gelir zamanı.","Emek olmadan yemek olmaz.","Bir elin nesi var, iki elin sesi var.",
-"Taşıma su ile değirmen dönmez.","Bin bilsen de bir bilene danış.","Gün doğmadan neler doğar.","Ne ekersen onu biçersin."]
+SOZ=[("Hiçbir şeyi hedeflemezsen, her seferinde onu vurursun.","Zig Ziglar"),
+("Başarı, her gün uygulanan birkaç basit disiplinden ibarettir.","Jim Rohn"),
+("\u201cVaktim yok\u201d demek, çoğu zaman \u201cbu benim önceliğim değil\u201d demektir.","Laura Vanderkam"),
+("Hedeflerinin seviyesine yükselmezsin; sistemlerinin seviyesine düşersin.","James Clear"),
+("Motivasyon kalıcı değil derler. Banyo da kalıcı değil; o yüzden her gün öneriyoruz.","Zig Ziglar"),
+("Küçük, akıllı seçimler + istikrar + zaman = büyük fark.","Darren Hardy"),
+("Her değişim başta zor, ortada dağınık, sonunda muhteşemdir.","Robin Sharma"),
+("Yeterince çok tekrar, şansı devreden çıkarır.","Alex Hormozi"),
+("İki kurbağa yemen gerekiyorsa, önce daha çirkin olanı ye.","Brian Tracy"),
+("Disiplin, hedeflerle başarı arasındaki köprüdür.","Jim Rohn"),
+("Asla iki kez üst üste kaçırma.","James Clear"),
+("Yolda olmak, varmış olmaktan iyidir.","Carol Dweck")]
 clock=lambda c1,c2:f'''<svg viewBox="0 0 40 40" class="lk"><circle cx="20" cy="20" r="16.5" fill="none" stroke="{c1}" stroke-width="4.5"/><path d="M20 20 L20 9.5" stroke="{c2}" stroke-width="3.6" stroke-linecap="round"/><path d="M20 20 L13 24" stroke="{c2}" stroke-width="3.6" stroke-linecap="round"/><circle cx="20" cy="20" r="2.6" fill="{c1}"/></svg>'''
 FOOT='<div class="foot">@ferhat.cerrahligil · Bağımsız Herbalife Distribütörü</div>'
 WM='<div class="wm">Ferhat Cerrahlıgil</div>'
+qs=lambda t:"13.5pt" if len(t)<45 else ("12pt" if len(t)<65 else "10.8pt")
 def month(m):
     weeks=calendar.Calendar(0).monthdayscalendar(Y,m)
     rows=""
@@ -19,7 +29,7 @@ def month(m):
     return f'''<div class="pg mp">
 <div class="hd"><div class="mn">{AY[m-1]}<i>{Y}</i></div><div class="br">Kendi <mark>Vardiyam</mark>{clock("#0B4A2A","#0B4A2A")}</div></div>
 <div class="body"><div class="left">
- <div class="q"><span class="qm">“</span><p>{SOZ[m-1]}</p><small>Atasözü</small></div>
+ <div class="q"><span class="qm">“</span><p style="font-size:{qs(SOZ[m-1][0])}">{SOZ[m-1][0]}</p><small lang="en">{SOZ[m-1][1]}</small></div>
  <div class="kv"><b>Bu ay toplam</b><span>______ saat</span></div>
  <div class="kv"><b>En uzun seri</b><span>______ gün</span></div>
  <div class="nt"><b>Not</b><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
