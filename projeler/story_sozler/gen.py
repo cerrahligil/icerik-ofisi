@@ -16,7 +16,7 @@ fs=lambda t: 96 if len(t)<36 else 84 if len(t)<52 else 74 if len(t)<66 else 64
 rings="".join(f'<i class="rg {c}"></i>' for c in ["f","f","f","f","h","f",""])
 pages=""
 for i,(q,a) in enumerate(SOZ):
-    pages+=f'''<div class="pg" id="s{i+1}"><div class="badge">KENDİ SAATİM · {AYU[i]}</div>
+    pages+=f'''<div class="pg" id="s{i+1}"><div class="badge">KENDİ SAATİM</div>
 <div class="mid"><div class="qm">“</div><p style="font-size:{fs(q)}px">{q}</p><div class="au"><span>{a}</span></div></div>
 <div class="ask">Bugünkü halkanı doldurdun mu?</div><div class="chain">{rings}</div>
 <div class="foot">@ferhat.cerrahligil · Bağımsız Herbalife Distribütörü</div></div>'''
