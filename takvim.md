@@ -8,6 +8,11 @@
 | — | Gün 2 · Her gün %1 | Senaryo hazır (viral 4.6), çekim bekleniyor | `senaryolar/2026-12-10_Gun2_*` |
 | — | Gün 3 · Saatini ve yerini yaz | **Sıradaki çekim.** v2 yeni format (KAMERA/SES, ~70 sn, viral 4.8): `senaryolar/2026-12-15_Gun3_Saatini_ve_Yerini_Yaz.txt` | Paylaşma çağrısı (C), PLAN yok · eski metin: 2026-12-10_Gun3 |
 | — | Patron Ferhat, çalışan Ferhat | Senaryo hazır (KAMERA/SES, ~65 sn, viral 4.6): `senaryolar/2026-12-16_Patron_Ferhat_Calisan_Ferhat.txt` | Ferhat'ın gönderdiği İngilizce eğitim videosundaki fikirden, kendi cümleleriyle · orijinal video paylaşılmaz · İki Ses'in devamı gibi, arka arkaya koyma |
+| — | İşini yarım bırak (ders · Hemingway 1935) | Senaryo hazır (KAMERA/SES, ~60 sn, viral 4.8), çekim bekleniyor | Hafta 2026-12-17 · çekim sırası 1 · `senaryolar/2026-12-17_Isini_Yarim_Birak.txt` |
+| — | Üç vardiya, üç plan (kişisel) | Senaryo hazır (~64 sn, viral 4.7), çekim bekleniyor | Hafta 2026-12-17 · 4-6. bloklar Ferhat'ın vardiya saatlerine göre düzeltilecek · isteğe bağlı PLAN · reklamda kullanılmaz |
+| — | Zaman konfetisi (zaman yönetimi · Brigid Schulte) | Senaryo hazır (~60 sn, viral 4.6), çekim bekleniyor | Hafta 2026-12-17 · telefon ekran kaydı B-roll |
+| — | Yan iş aileden çalmaz mı? (soru-cevap · kavanoz deneyi) | Senaryo hazır (~62 sn, viral 4.6), çekim bekleniyor | Hafta 2026-12-17 · kavanoz deneyi ayrıca çekilecek |
+| — | Sabah beş buçuktaki üç saat (hikâye · Anthony Trollope) | Senaryo hazır (~62 sn, viral 4.4), çekim bekleniyor | Hafta 2026-12-17 · portre fotoğrafı Wikimedia (PD) |
 | — | YouTube uzun video · Haftada 168 saat (yatay, ~10 dk) | Senaryo hazır: `senaryolar/2026-12-15_YT_Uzun_168_Saat.txt` | İlk yatay video · ücretsiz çizelge hazır: `teslim/168_Saat_Cizelgesi.pdf` (kaynak `projeler/yt_168_saat/`) · Drive linki açıklamadaki [LİNK] yerine |
 | — | Gün 4 · Herkesin onayını bekleme | Senaryo v2 hazır (konu odaklı, isim/marka yok, viral 5.0), çekim bekleniyor | Fikrini korumak |
 | — | Gün 5 · "Çok geç" diye bir şey yok | Senaryo hazır (viral 4.6), çekim bekleniyor | Yorum sorusu, PLAN yok |
@@ -24,5 +29,6 @@
 - Sonraki çekimlerde TV'de oynatıcı çubuğunu gizle (Nike'ta görüntüden temizlendi).
 - Bilgisayar kurulumu: Claude masaüstü + Claude in Chrome + Remote Control klasörü "Icerik_Ofisi".
 - ManyChat PLAN kurulumu: bilgisayar bağlanınca.
-- Haftalık senaryo görevi: her perşembe ~12:00 (İstanbul), 5 senaryo. İlk teslim 2026-12-10.
+- Haftalık senaryo görevi: her perşembe ~12:00 (İstanbul), 5 senaryo. İlk teslim 2026-12-10. İkinci teslim 2026-12-17: `senaryolar/Hafta_2026-12-17.txt`.
+- **Hatırlatma:** Reklam videosu (Haftada 168 saat, v3) hâlâ çekim bekliyor. Çekince `OFİS: reklam` + video.
 - Gün 7 "Benim hikâyem": Ferhat'ın kendi anlatımıyla yazılacak (kişisel cümleler ondan gelecek).

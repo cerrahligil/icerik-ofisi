@@ -1,0 +1,74 @@
+İŞİNİ YARIM BIRAK  (Ders, yaklaşık 60 sn)
+Seri: İşini Bırakmadan Başla
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · Kallaway 3 adım]
+  Bağlam:     "Hepimiz bir işi bitirmeden masadan kalkmamayı doğru sayarız."
+  Ama:        "Ama dünyanın en çok okunan yazarlarından biri tam tersini öneriyordu:"
+  Ters köşe:  "İşini her gün yarım bırak. Hem de en iyi yerinde."
+[B · Kallaway 3 adım] "Akşam kendi işine oturmanın en zor kısmı ilk beş dakikadır. Ama o beş dakikayı kolaylaştıran
+  şey o akşam olmuyor. Bir önceki akşam, kalkmadan önce oluyor."
+[C · doğrudan sen] "Bu akşam işini bitirme. Yarın neden daha kolay başlayacağını anlatayım."
+
+KAMERAYA OKUNACAK METİN  (~135 kelime · ~60 sn)
+---------------------------------------------------------------
+(5 saniye sus)
+
+1 [KAMERA] Hepimiz bir işi bitirmeden masadan kalkmamayı doğru sayarız.
+           Ama dünyanın en çok okunan yazarlarından biri tam tersini öneriyordu:
+           İşini her gün yarım bırak. Hem de en iyi yerinde.
+
+2 [SES]    Ernest Hemingway, genç bir yazara şöyle yazmıştı:
+           "En iyisi, işin iyi gittiği ve sonra ne olacağını bildiğin yerde durmaktır."
+
+3 [SES]    Mantığı basit. İşi bitirip kalkarsan, ertesi gün boş bir sayfayla başlarsın.
+           Boş sayfa ağırdır. Yorgun bir akşam, insanı daha ilk dakikada geri çevirir.
+
+4 [SES]    Yarım bıraktıysan, ertesi gün nereden devam edeceğini bilirsin.
+           İlk adım hazırdır. Başlamak kolaylaşır.
+
+5 [KAMERA] Ben bunu kendi işimde şöyle uyguluyorum:
+           Kalkmadan önce, ertesi akşam yapacağım ilk işi bir kâğıda yazıyorum.
+           Tek bir cümle. Mesela: "Dünkü konuşmanın devamını yaz."
+
+6 [SES]    Ertesi akşam masaya oturduğumda düşünmüyorum.
+           Kâğıdı okuyorum ve kaldığım yerden devam ediyorum.
+
+7 [KAMERA] Bir işi bitirmek iyi hissettirir.
+           Ama kendi işinde asıl önemli olan, ertesi gün yeniden başlayabilmek.
+
+8 [KAMERA] O yüzden bu akşam işini bitirme. En iyi yerinde yarım bırak.
+           Sen işini en çok hangi anda bırakıyorsun?
+
+(3 saniye sus)
+
+YouTube sürümü 8. bloğun ilk cümlesinde de bitebilir. PLAN yok; kapanış yorum sorusu.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Ernest Hemingway, "Monologue to the Maestro: A High Seas Letter", Esquire, Ekim 1935: "The best way is
+  always to stop when you are going good and when you know what will happen next." Genç yazar Arnold
+  Samuelson'a ("Maestro") yönelik. Türkçesi videoda anlamca çeviri.
+- "Dünyanın en çok okunan yazarlarından biri": genel kabul gören bir ifade, rakam verilmiyor.
+- 5. bloktaki not örnektir; Ferhat kendi notuyla değiştirebilir.
+- Psikolojideki "Zeigarnik etkisi"ne değinilmedi: replikasyon sonuçları karışık, iddia gibi durmasın diye.
+
+VİRAL PUAN
+Kanca 5 (yaygın inanca ters öneri) · Açık döngü 4 (neden yarım? cevabı 3-4. blokta)
+Özdeşleşme 5 (akşam başlamakta zorlanan herkes) · Kaydetme 5 (bu akşam uygulanacak tek cümlelik yöntem)
+Döngü sonu 5 (son cümle kancadaki "yarım bırak"a döner) → 4.8
+
+GÖRSEL PLAN
+- Kanca: yüz; "tam tersini" kelimesinde punch-in; "yarım bırak" ekranda büyük, sarı.
+- Blok 2: daktilo ve yarım yazılmış sayfa fotoğrafı (PD/CC); alıntı kartı, altında "Ernest Hemingway · 1935".
+- Blok 3: boş beyaz sayfa yakın plan; "boş sayfa ağırdır" yazısı.
+- Blok 4: aynı sayfa, yarısı dolu; imleç yanıp söner; "ilk adım hazır" yeşil tik.
+- Blok 5: yüz; masada küçük kâğıt, üstünde el yazısıyla "Dünkü konuşmanın devamını yaz." (gerçek kâğıt, B-roll).
+- Blok 6: kâğıda bakan el, kesme; "düşünmeden başla".
+- Blok 7-8: yüz; son soruda iki seçenek kartı: "bitirince" / "yarım bırakınca".
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+ÇEKİM
+- Çalışma odası, gündüz kurulumu. Masada küçük bir not kâğıdı ve kalem hazır olsun (5. blok için).
+- Osmo dikey 1080p 30 fps, mikrofon 15-20 cm, başta 5 sn sessizlik.
+- Ton: sakin, öğretici. Alıntıyı yavaş oku.

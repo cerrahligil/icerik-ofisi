@@ -1,0 +1,75 @@
+ÜÇ VARDİYA, ÜÇ PLAN  (Kişisel, yaklaşık 64 sn)
+Seri: İşini Bırakmadan Başla
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · Kallaway 3 adım]
+  Bağlam:     "Zaman yönetimi tavsiyelerinin çoğu, her günü aynı olan insanlar için yazılmış."
+  Ama:        "Ama benim haftam her hafta değişiyor: sabahçı, akşamcı, gece."
+  Ters köşe:  "Bu yüzden benim tek bir planım yok. Üç planım var."
+[B · Kallaway 3 adım] "Her sabah aynı saatte kalk, derler. Ama vardiyalı çalışan biri için bu tavsiye bir hafta dayanır.
+  Benim çözümüm daha basitti."
+[C · doğrudan sen] "Vardiyalı çalışıyorsan, kendi işini tek bir günlük planla yürütemezsin."
+
+KAMERAYA OKUNACAK METİN  (~145 kelime · ~64 sn)
+---------------------------------------------------------------
+(5 saniye sus)
+
+1 [KAMERA] Zaman yönetimi tavsiyelerinin çoğu, her günü aynı olan insanlar için yazılmış.
+           Ama benim haftam her hafta değişiyor: sabahçı, akşamcı, gece.
+           Bu yüzden benim tek bir planım yok. Üç planım var.
+
+2 [KAMERA] İlk yıllarda tek bir plan yaptım.
+           Her vardiya değişiminde o plan çöktü ve her pazartesi sıfırdan başladım.
+
+3 [SES]    Sonra planı vardiyaya göre üçe böldüm.
+
+4 [SES]    Sabahçı haftası: Akşamlarım dinç.
+           Ağır işler bu haftaya: yeni insanlarla tanışmak, uzun görüşmeler, video çekmek.
+
+5 [SES]    Akşamcı haftası: Kendi saatim öğlen, işe gitmeden önce.
+           Kısa ama net bir saat: mesajlara dönmek, haftayı planlamak.
+
+6 [SES]    Gece haftası: Kendimi zorlamıyorum.
+           Sadece en hafif işler. Amaç büyümek değil, zinciri koparmamak.
+
+7 [KAMERA] Disiplinimi bozan şey vardiya değildi.
+           Her hafta yeniden karar vermek zorunda kalmaktı.
+           Şimdi vardiya listesi elime geçtiği an, hangi planı açacağımı biliyorum.
+
+8 [KAMERA] Haftan değişiyorsa sorun sende değil, planında.
+           Tek planla değil, üç planla.
+
+(3 saniye sus)
+
+[İSTEĞE BAĞLI · sadece Instagram] (1 sn sus) "Vardiyalı çalışırken kendi işini kurmayı merak ediyorsan, yoruma PLAN yaz."
+Bu videoda tek çağrı PLAN (yorum sorusu yok). YouTube sürümü 8. blokta biter.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- "Dokuz yıl vardiya", "sabahçı/akşamcı/gece" düzeni Ferhat'ın kendi bilgisi (CLAUDE.md: 3 vardiya).
+- 4-6. bloktaki saatler ve işler ÖRNEK. Kendi vardiya saatlerine göre değiştir (ör. akşamcı haftasında kendi saatin
+  sabah 10 ise öyle söyle). Yanlış bir detay kalmasın.
+- Sağlık iddiası yok ("gece haftasında kendimi zorlamıyorum" kişisel tercih, öneri değil).
+- 168 Saat videosundaki "ağır/hafif iş" fikriyle uyumlu; bu videonun farkı vardiya haftasına göre plan.
+- Reklamda kullanılmaz (vardiya geçiyor).
+
+VİRAL PUAN
+Kanca 5 (tavsiyelerin çoğu sana göre değil → "üç planım var") · Açık döngü 4 (üç plan nedir?)
+Özdeşleşme 5 (vardiyalı çalışan herkes; nişe tam hitap) · Kaydetme 5 (üç hafta tipi = ekran görüntüsü alınır)
+Paylaşma 5 (vardiyalı arkadaşa gönderilir) · Döngü sonu 4 → 4.7
+
+GÖRSEL PLAN
+- Kanca: yüz; "sabahçı, akşamcı, gece" kelimelerinde üç renkli kart tek tek düşer (sarı güneş · turuncu akşam ·
+  lacivert ay ikonları); "üç planım var" cümlesinde üç kart yan yana.
+- Blok 2: tek bir plan kâğıdı; her vardiya değişiminde buruşur (animasyon), "pazartesi: sıfır" yazısı.
+- Blok 3: üç kart açılır.
+- Blok 4: SABAHÇI kartı büyür: "akşam dinç · ağır işler" + 3 madde.
+- Blok 5: AKŞAMCI kartı: "öğlen 1 saat · kısa ve net" + 2 madde.
+- Blok 6: GECE kartı: "en hafif işler · zinciri koparma" + Kendi Saatim takvimindeki halka zinciri görseli.
+- Blok 7: yüz; vardiya listesi kâğıdı fotoğrafı (Ferhat'ın kendi listesi, isimler görünmeyecek şekilde) → üç karttan biri yanar.
+- Blok 8: yüz; üç kart son kez yan yana. Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+ÇEKİM
+- Çalışma odası, gündüz kurulumu. Osmo dikey 1080p 30 fps, mikrofon 15-20 cm, başta 5 sn sessizlik.
+- Ton: kişisel, sakin; "üç planım var" cümlesinde hafif gülümse.
+- İstersen gerçek vardiya listeni masaya koy (B-roll için); kişisel bilgiler görünmesin.

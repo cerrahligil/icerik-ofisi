@@ -1,0 +1,74 @@
+ZAMAN KONFETİSİ  (Zaman yönetimi, yaklaşık 60 sn)
+Seri: İşini Bırakmadan Başla
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · Kallaway 3 adım]
+  Bağlam:     "Hepimiz 'boş vaktim yok' deriz."
+  Ama:        "Ama bir gazeteci, boş vaktimizin kaybolmadığını, parçalandığını söylüyor."
+  Ters köşe:  "Ve o parçaların neredeyse hepsini aynı yere harcıyoruz."
+[B · Kallaway 3 adım] "Kendi işine ayıracak bir saatin olmayabilir. Ama günün içinde on dakikaların var.
+  Sorun, o dakikaların bir adı olmaması."
+[C · merak] "Servis beklerken, molada, yemekten sonra. Bu dakikaların bir adı var. Ve çoğumuz onları fark etmeden harcıyoruz."
+
+KAMERAYA OKUNACAK METİN  (~135 kelime · ~60 sn)
+---------------------------------------------------------------
+(5 saniye sus)
+
+1 [KAMERA] Hepimiz "boş vaktim yok" deriz.
+           Ama bir gazeteci, boş vaktimizin kaybolmadığını, parçalandığını söylüyor.
+           Ve o parçaların neredeyse hepsini aynı yere harcıyoruz.
+
+2 [SES]    Brigid Schulte buna "zaman konfetisi" diyor.
+           Gün içine dağılmış beş, on dakikalık küçük parçalar.
+           Servis beklerken, molada, yemekten sonra.
+
+3 [SES]    Tek başına hiçbiri işe yarayacak kadar büyük görünmez.
+           Bu yüzden elimiz her seferinde aynı yere gider: telefona.
+
+4 [KAMERA] Ben bunun için telefonumda bir not tutuyorum: "On dakikalık işler."
+
+5 [SES]    Bir mesaja dönmek. Yarınki görüşmenin saatini netleştirmek.
+           Aklıma gelen bir video fikrini yazmak.
+
+6 [SES]    Konfeti geldiğinde ne yapacağımı düşünmüyorum.
+           Listeye bakıyorum ve bir tanesini yapıyorum.
+
+7 [KAMERA] Büyük işler büyük bir saat ister.
+           Ama küçük işleri konfetilere verirsen, akşamki o saat küçük işlerle dolmaz.
+
+8 [KAMERA] O yüzden artık "vaktim yok" demiyorum. "Vaktim parça parça" diyorum.
+           Senin günündeki en uzun konfeti hangisi: servis mi, mola mı?
+
+(3 saniye sus)
+
+YouTube sürümü 8. bloğun ilk iki cümlesinde biter. PLAN yok; kapanış yorum sorusu.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- "Time confetti": Brigid Schulte, "Overwhelmed: Work, Love, and Play When No One Has the Time" (2014).
+  Schulte gazeteci/yazar. Kavramı kitapta kullanıyor (Wikipedia: "coined the term time confetti").
+- "Neredeyse hepsini aynı yere": Ferhat'ın gözlemi gibi söylenir; istatistik verilmiyor. Rakam eklenmez.
+- 4-5. bloktaki işler örnek; Ferhat kendi listesiyle değiştirebilir.
+- Gelir/sağlık iddiası yok.
+
+VİRAL PUAN
+Kanca 5 ("vaktim yok" inancı → parçalanmış zaman) · Açık döngü 4 (parçalar nereye gidiyor? çözüm ne?)
+Özdeşleşme 5 (servis, mola, telefon) · Kaydetme 5 ("on dakikalık işler" listesi, hemen uygulanır)
+Döngü sonu 4 (son cümle kancadaki "vaktim yok"a döner) → 4.6
+
+GÖRSEL PLAN
+- Kanca: yüz; "parçalandığını" kelimesinde ekranda bir saat kadranı konfeti gibi dağılır (renkli kâğıt parçaları).
+- Blok 2: "ZAMAN KONFETİSİ" başlık kartı, altında "Brigid Schulte · Overwhelmed (2014)". Üç küçük etiket:
+  🚌 servis · ☕ mola · 🍽 yemek sonrası.
+- Blok 3: konfeti parçaları bir telefon ekranına doğru akar; telefonda sonsuz kaydırma.
+- Blok 4: yüz; telefon ekranında not uygulaması, başlık "On dakikalık işler".
+- Blok 5: listeye üç madde tık sesiyle eklenir.
+- Blok 6: konfeti parçası listeye düşer, bir madde işaretlenir.
+- Blok 7: büyük blok "AKŞAM 1 SAAT" boş kalır (yeşil) ↔ küçük işler konfetilere dağılmış.
+- Blok 8: yüz; son soruda iki seçenek kartı "servis" / "mola".
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+ÇEKİM
+- Çalışma odası, gündüz kurulumu. Osmo dikey 1080p 30 fps, mikrofon 15-20 cm, başta 5 sn sessizlik.
+- Telefonunda gerçekten "On dakikalık işler" notunu aç; ekran kaydı B-roll olur (bildirimler kapalı).
+- Ton: sakin, gözlem yapar gibi; "vaktim parça parça" cümlesinde hafif gülümse.
