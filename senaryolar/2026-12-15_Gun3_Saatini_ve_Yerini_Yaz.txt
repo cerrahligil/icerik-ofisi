@@ -17,7 +17,7 @@ KANCA: 3 SEÇENEK  (Kallaway 3 adım: bağlam → "ama" kırılması → ters k�
 [C] "Vardiyadan yorgun çıkınca motivasyon gelsin diye beklerim. | Ama motivasyon verilen insanlar, hiçbir şey yapılmayanlardan
    daha iyi sonuç almadı. | Kazananlar başka bir şey yapmıştı."
 
-KAMERAYA OKUNACAK METİN  (~159 kelime · ~68-72 sn)
+KAMERAYA OKUNACAK METİN  (~151 kelime · ~68-70 sn)
 ---------------------------------------------------------------
 [KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
 Hepsini tek kayıtta, Osmo açıkken sırayla söyle. Her blok arasında 1 nefes ver.
