@@ -22,7 +22,7 @@
 | — | Reklam: Haftada 168 saat | Senaryo hazır (v3), çekim bekleniyor | Sadece bu videoya reklam · `OFİS: reklam` |
 
 ## Sıradaki adımlar
-- İki Ses: IG'de paylaşıldı. 24-48 saat sonra istatistik (izlenme, ortalama izlenme süresi, kaydetme, PLAN yorumu) kontrol edilecek. YT Shorts paylaşıldıysa not et. Kullanılan müziği `belgeler/Muzik_Gecmisi.txt`'ye yaz.
+- İki Ses: istatistik alındı (aşağıda). YT Shorts paylaşıldıysa not et. Kullanılan müziği `belgeler/Muzik_Gecmisi.txt`'ye yaz.
 - Çekim yeri artık çalışma odası (masa kurulumu): `belgeler/Calisma_Odasi_Kurulum_Semasi.png`, `belgeler/Isik_3_Cozum_Semasi.png`.
 - **İş geliştirme konuşmasına devam:** Ferhat sunumlarını gönderecek. Notlar: `belgeler/Is_Gelistirme_Notlari.md`.
 - Nike videosunu paylaş: IG (kapak + açıklama + sabit yorum) ve YT Shorts. Bilgisayar bağlanınca Meta Business Suite'te planlanabilir.
@@ -32,3 +32,8 @@
 - Haftalık senaryo görevi: her perşembe ~12:00 (İstanbul), 5 senaryo. İlk teslim 2026-12-10. İkinci teslim 2026-12-17: `senaryolar/Hafta_2026-12-17.txt`.
 - **Hatırlatma:** Reklam videosu (Haftada 168 saat, v3) hâlâ çekim bekliyor. Çekince `OFİS: reklam` + video.
 - Gün 7 "Benim hikâyem": Ferhat'ın kendi anlatımıyla yazılacak (kişisel cümleler ondan gelecek).
+
+## İstatistikler (her videodan 48 saat sonra)
+| Video | Tarih | Görüntülenme (IG+FB) | Ort. izlenme | Geçme oranı | Beğeni | Kaydetme | Paylaşım | Yorum/PLAN | Takip | Not |
+|---|---|---|---|---|---|---|---|---|---|---|
+| İki Ses | 2026-12-19 (4. gün) | 1.980 (1.724+256) · tipik reel ~3,4 bin | 9 sn / 66 sn | %55,1 (tipikten yüksek) | 34 (%2,1, tipikten yüksek) | 11 (%0,7, tipikten yüksek) | 0 (+1 yeniden paylaşım) | 0 | 2 (18 profil ziyareti) | İzleyicinin yarısı ilk ~2 sn'de çıktı. İlk cümle sadece bağlamdı ("Dokuz yıldır…"), kanca ~6. sn'de geliyordu. Kalanlar kaydetti. Kitle: %79 takipçi olmayan, 25-44 yaş %76, erkek %79 (doğru kitle). Kaynak: Reels sekmesi %55 → ilk kare kapak yerine geçiyor. |
