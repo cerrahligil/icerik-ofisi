@@ -40,6 +40,10 @@ Ferhat'ın isteği: her senaryo viral olma potansiyeli taşımalı. Amaç, izley
   Görsel, ekrandaki yazı ve söz aynı şeyi söyler ("ama" kelimesinde kesme/punch-in).
 - Kanca **görsel olarak da** vurur: ilk karede büyük yazı, rakam ya da fotoğraf. Sessiz izleyen de anlamalı.
 - Selam, giriş ve "bugün size..." cümleleri yok. Direkt konuya gir.
+- **İlk cümle sadece kendini tanıtmaz (İki Ses verisi, 2026-12-19).** "Dokuz yıldır vardiyalı çalışıyorum" ile açılan İki Ses'te
+  izleyicinin yarısı ilk ~2 sn'de çıktı (ort. izlenme 9/66 sn, geçme oranı %55); kanca ancak ~6. sn'de geliyordu.
+  Kişisel bilgi (9 yıl, 3 yıl) kancanın içinde ya da sonrasında gelir, ilk cümle izleyenin kendi durumunu ya da çelişkiyi söyler.
+  Kontrol: ilk 2 sn'yi tek başına okuyunca "devamını merak ediyorum" deniyor mu? Denmiyorsa yeniden yaz.
 
 **2. İzlenme süresini tut**
 - Süre **25-45 sn** olur. Uzun konuyu ikiye böl ve seri yap ("Bölüm 1").
