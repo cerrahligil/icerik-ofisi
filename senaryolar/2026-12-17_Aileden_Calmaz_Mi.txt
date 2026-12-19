@@ -1,22 +1,23 @@
 YAN İŞ AİLEDEN ÇALMAZ MI?  (Soru-cevap, yaklaşık 62 sn)
-Seri: İşini Bırakmadan Başla
+Seri: İşini Bırakmadan Başla · v2 (2026-12-19): ilk 2 saniye kuralına göre açılış yeniden yazıldı
 ===============================================================
 
 KANCA: 3 SEÇENEK
-[A - ÖNERİLEN · Kallaway 3 adım]
-  Bağlam:     "Akşamları kendi işine oturan herkesin içinde bir suçluluk vardır: 'Bu saatleri ailemden çalıyorum.'"
-  Ama:        "Ama bir kavanoz deneyi bana sorunun başka yerde olduğunu gösterdi."
+[A - ÖNERİLEN · içindeki sesle açılış → "ama" → ters köşe]
+  İlk 2 sn:   "'Bu saatleri ailemden çalıyorum.'"
+  Ama:        "Akşamları kendi işine oturan herkes bunu en az bir kez düşünür. Ama bir kavanoz deneyi bana sorunun
+               başka yerde olduğunu gösterdi."
   Ters köşe:  "Sorun işime ayırdığım saat değildi. Sıraydı."
 [B · soru] "'Akşamları kendi işine oturuyorsun, ailenden çalmıyor musun?' Bu soruya dürüst bir cevabım var."
 [C · Kallaway 3 adım] "Aileni mi seçersin, işini mi, diye sorarlar. Ama bence bu soru yanlış sorulmuş.
   Doğru soru: hangisini önce koyuyorsun?"
 
-KAMERAYA OKUNACAK METİN  (~140 kelime · ~62 sn)
+KAMERAYA OKUNACAK METİN  (~136 kelime · ~62 sn)
 ---------------------------------------------------------------
 (5 saniye sus)
 
-1 [KAMERA] Akşamları kendi işine oturan herkesin içinde bir suçluluk vardır:
-           "Bu saatleri ailemden çalıyorum."
+1 [KAMERA] "Bu saatleri ailemden çalıyorum."
+           Akşamları kendi işine oturan herkes bunu en az bir kez düşünür.
            Ama bir kavanoz deneyi bana sorunun başka yerde olduğunu gösterdi.
            Sorun işime ayırdığım saat değildi. Sıraydı.
 
@@ -58,9 +59,11 @@ VİRAL PUAN
 Kanca 5 (herkesin içindeki suçluluk → "sorun sıraydı") · Açık döngü 4 (kavanoz deneyi ne?)
 Özdeşleşme 5 (evli/çocuklu, yan işi olan herkes) · Kaydetme/paylaşma 4 (eşe/arkadaşa gönderilir)
 Döngü sonu 5 (son iki cümle kancadaki "sıra"ya döner) → 4.6
+İlk 2 sn kontrolü: "Bu saatleri ailemden çalıyorum." → yan iş yapan herkesin içindeki cümle, doğrudan duygu. ✓
 
 GÖRSEL PLAN
-- Kanca: yüz; "ailemden çalıyorum" cümlesinde ekranda saat ikonu ile ev ikonu arasında ok; "Sıraydı" kelimesinde
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "AİLEMDEN Mİ ÇALIYORUM?" (sarı), ilk kelime 0. saniyede;
+  saat ikonu ile ev ikonu arasında ok; "Sıraydı" kelimesinde
   punch-in.
 - Blok 3-4: gerçek kavanoz deneyi (B-roll, Ferhat masada çeker): cam kavanoz, 3-4 büyük taş, çakıl, kum.
   Önce kum + çakıl → taşlar sığmaz; boşalt; önce taşlar → hepsi sığar. Hızlandırılmış, dökülme sesi SFX.
@@ -74,4 +77,4 @@ GÖRSEL PLAN
 ÇEKİM
 - Çalışma odası, gündüz kurulumu. Osmo dikey 1080p 30 fps, mikrofon 15-20 cm, başta 5 sn sessizlik.
 - Kavanoz deneyini ayrı çek (masa üstü, kamera yukarıdan veya yandan), konuşmayla aynı gün.
-- Ton: samimi ve dürüst; 2. bloktaki itirafı acele etmeden söyle.
+- Ton: samimi ve dürüst; ilk cümleyi kendi içinden geçiriyormuş gibi, hafif alçak sesle söyle; 2. bloktaki itirafı acele etmeden söyle.

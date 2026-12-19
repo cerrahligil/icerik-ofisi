@@ -1,22 +1,23 @@
-İŞİNİ YARIM BIRAK  (Ders, yaklaşık 60 sn)
-Seri: İşini Bırakmadan Başla
+İŞİNİ YARIM BIRAK  (Ders, yaklaşık 68 sn)
+Seri: İşini Bırakmadan Başla · v2 (2026-12-19): ilk 2 saniye kuralına göre açılış yeniden yazıldı
 ===============================================================
 
 KANCA: 3 SEÇENEK
-[A - ÖNERİLEN · Kallaway 3 adım]
-  Bağlam:     "Hepimiz bir işi bitirmeden masadan kalkmamayı doğru sayarız."
-  Ama:        "Ama dünyanın en çok okunan yazarlarından biri tam tersini öneriyordu:"
+[A - ÖNERİLEN · ters açılış → "ama" → merak]
+  İlk 2 sn:   "Bu akşam işini bitirme."
+  Ama:        "Kulağa yanlış geliyor. Ama dünyanın en çok okunan yazarlarından biri tam olarak bunu öneriyordu:"
   Ters köşe:  "İşini her gün yarım bırak. Hem de en iyi yerinde."
 [B · Kallaway 3 adım] "Akşam kendi işine oturmanın en zor kısmı ilk beş dakikadır. Ama o beş dakikayı kolaylaştıran
   şey o akşam olmuyor. Bir önceki akşam, kalkmadan önce oluyor."
-[C · doğrudan sen] "Bu akşam işini bitirme. Yarın neden daha kolay başlayacağını anlatayım."
+[C · eski A, daha zayıf] "Hepimiz bir işi bitirmeden masadan kalkmamayı doğru sayarız. Ama dünyanın en çok okunan
+  yazarlarından biri tam tersini öneriyordu." (İlk 2 sn'de merak yok; ancak 3. sn'de geliyor.)
 
-KAMERAYA OKUNACAK METİN  (~135 kelime · ~60 sn)
+KAMERAYA OKUNACAK METİN  (~152 kelime · ~68 sn)
 ---------------------------------------------------------------
 (5 saniye sus)
 
-1 [KAMERA] Hepimiz bir işi bitirmeden masadan kalkmamayı doğru sayarız.
-           Ama dünyanın en çok okunan yazarlarından biri tam tersini öneriyordu:
+1 [KAMERA] Bu akşam işini bitirme.
+           Kulağa yanlış geliyor. Ama dünyanın en çok okunan yazarlarından biri tam olarak bunu öneriyordu:
            İşini her gün yarım bırak. Hem de en iyi yerinde.
 
 2 [SES]    Ernest Hemingway, genç bir yazara şöyle yazmıştı:
@@ -56,10 +57,12 @@ BİLGİ KONTROLÜ (videoda geçmez)
 VİRAL PUAN
 Kanca 5 (yaygın inanca ters öneri) · Açık döngü 4 (neden yarım? cevabı 3-4. blokta)
 Özdeşleşme 5 (akşam başlamakta zorlanan herkes) · Kaydetme 5 (bu akşam uygulanacak tek cümlelik yöntem)
-Döngü sonu 5 (son cümle kancadaki "yarım bırak"a döner) → 4.8
+Döngü sonu 5 (son cümle ilk cümleyi birebir tekrarlar: "Bu akşam işini bitirme") → 4.8
+İlk 2 sn kontrolü: "Bu akşam işini bitirme." → ters bir öneri, izleyen "neden?" diye kalır. ✓
 
 GÖRSEL PLAN
-- Kanca: yüz; "tam tersini" kelimesinde punch-in; "yarım bırak" ekranda büyük, sarı.
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "BU AKŞAM İŞİNİ BİTİRME" (sarı), ilk kelime 0. saniyede.
+  "Ama" kelimesinde punch-in; "yarım bırak" ekranda büyük, sarı.
 - Blok 2: daktilo ve yarım yazılmış sayfa fotoğrafı (PD/CC); alıntı kartı, altında "Ernest Hemingway · 1935".
 - Blok 3: boş beyaz sayfa yakın plan; "boş sayfa ağırdır" yazısı.
 - Blok 4: aynı sayfa, yarısı dolu; imleç yanıp söner; "ilk adım hazır" yeşil tik.

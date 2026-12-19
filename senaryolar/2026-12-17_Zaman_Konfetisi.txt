@@ -1,22 +1,22 @@
-ZAMAN KONFETİSİ  (Zaman yönetimi, yaklaşık 60 sn)
-Seri: İşini Bırakmadan Başla
+ZAMAN KONFETİSİ  (Zaman yönetimi, yaklaşık 58 sn)
+Seri: İşini Bırakmadan Başla · v2 (2026-12-19): ilk 2 saniye kuralına göre açılış yeniden yazıldı
 ===============================================================
 
 KANCA: 3 SEÇENEK
-[A - ÖNERİLEN · Kallaway 3 adım]
-  Bağlam:     "Hepimiz 'boş vaktim yok' deriz."
-  Ama:        "Ama bir gazeteci, boş vaktimizin kaybolmadığını, parçalandığını söylüyor."
+[A - ÖNERİLEN · çelişki → kanıt → merak]
+  İlk 2 sn:   "'Vaktim yok' diyorsan, yanılıyor olabilirsin."
+  Kanıt:      "Bir gazeteciye göre boş vaktimiz kaybolmuyor, parçalanıyor."
   Ters köşe:  "Ve o parçaların neredeyse hepsini aynı yere harcıyoruz."
 [B · Kallaway 3 adım] "Kendi işine ayıracak bir saatin olmayabilir. Ama günün içinde on dakikaların var.
   Sorun, o dakikaların bir adı olmaması."
 [C · merak] "Servis beklerken, molada, yemekten sonra. Bu dakikaların bir adı var. Ve çoğumuz onları fark etmeden harcıyoruz."
 
-KAMERAYA OKUNACAK METİN  (~135 kelime · ~60 sn)
+KAMERAYA OKUNACAK METİN  (~127 kelime · ~58 sn)
 ---------------------------------------------------------------
 (5 saniye sus)
 
-1 [KAMERA] Hepimiz "boş vaktim yok" deriz.
-           Ama bir gazeteci, boş vaktimizin kaybolmadığını, parçalandığını söylüyor.
+1 [KAMERA] "Vaktim yok" diyorsan, yanılıyor olabilirsin.
+           Bir gazeteciye göre boş vaktimiz kaybolmuyor, parçalanıyor.
            Ve o parçaların neredeyse hepsini aynı yere harcıyoruz.
 
 2 [SES]    Brigid Schulte buna "zaman konfetisi" diyor.
@@ -55,9 +55,11 @@ VİRAL PUAN
 Kanca 5 ("vaktim yok" inancı → parçalanmış zaman) · Açık döngü 4 (parçalar nereye gidiyor? çözüm ne?)
 Özdeşleşme 5 (servis, mola, telefon) · Kaydetme 5 ("on dakikalık işler" listesi, hemen uygulanır)
 Döngü sonu 4 (son cümle kancadaki "vaktim yok"a döner) → 4.6
+İlk 2 sn kontrolü: "'Vaktim yok' diyorsan, yanılıyor olabilirsin." → herkesin söylediği cümleye itiraz. ✓
 
 GÖRSEL PLAN
-- Kanca: yüz; "parçalandığını" kelimesinde ekranda bir saat kadranı konfeti gibi dağılır (renkli kâğıt parçaları).
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "VAKTİN YOK DEĞİL" (sarı), ilk kelime 0. saniyede.
+  "parçalanıyor" kelimesinde ekranda bir saat kadranı konfeti gibi dağılır (renkli kâğıt parçaları).
 - Blok 2: "ZAMAN KONFETİSİ" başlık kartı, altında "Brigid Schulte · Overwhelmed (2014)". Üç küçük etiket:
   🚌 servis · ☕ mola · 🍽 yemek sonrası.
 - Blok 3: konfeti parçaları bir telefon ekranına doğru akar; telefonda sonsuz kaydırma.

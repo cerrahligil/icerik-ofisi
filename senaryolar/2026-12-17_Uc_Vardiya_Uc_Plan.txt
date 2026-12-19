@@ -1,22 +1,23 @@
-ÜÇ VARDİYA, ÜÇ PLAN  (Kişisel, yaklaşık 64 sn)
-Seri: İşini Bırakmadan Başla
+ÜÇ VARDİYA, ÜÇ PLAN  (Kişisel, yaklaşık 62 sn)
+Seri: İşini Bırakmadan Başla · v2 (2026-12-19): ilk 2 saniye kuralına göre açılış yeniden yazıldı
 ===============================================================
 
 KANCA: 3 SEÇENEK
-[A - ÖNERİLEN · Kallaway 3 adım]
-  Bağlam:     "Zaman yönetimi tavsiyelerinin çoğu, her günü aynı olan insanlar için yazılmış."
-  Ama:        "Ama benim haftam her hafta değişiyor: sabahçı, akşamcı, gece."
+[A - ÖNERİLEN · hedef kitleyi çağıran açılış → kırılma → ters köşe]
+  İlk 2 sn:   "Vardiyalı çalışıyorsan, zaman yönetimi tavsiyelerinin çoğu sana göre değil."
+  Kırılma:    "Hepsi her günü aynı olan insanlar için yazılmış. Benim haftamsa her hafta değişiyor: sabahçı, akşamcı, gece."
   Ters köşe:  "Bu yüzden benim tek bir planım yok. Üç planım var."
 [B · Kallaway 3 adım] "Her sabah aynı saatte kalk, derler. Ama vardiyalı çalışan biri için bu tavsiye bir hafta dayanır.
   Benim çözümüm daha basitti."
 [C · doğrudan sen] "Vardiyalı çalışıyorsan, kendi işini tek bir günlük planla yürütemezsin."
 
-KAMERAYA OKUNACAK METİN  (~145 kelime · ~64 sn)
+KAMERAYA OKUNACAK METİN  (~136 kelime · ~62 sn)
 ---------------------------------------------------------------
 (5 saniye sus)
 
-1 [KAMERA] Zaman yönetimi tavsiyelerinin çoğu, her günü aynı olan insanlar için yazılmış.
-           Ama benim haftam her hafta değişiyor: sabahçı, akşamcı, gece.
+1 [KAMERA] Vardiyalı çalışıyorsan, zaman yönetimi tavsiyelerinin çoğu sana göre değil.
+           Hepsi her günü aynı olan insanlar için yazılmış.
+           Benim haftamsa her hafta değişiyor: sabahçı, akşamcı, gece.
            Bu yüzden benim tek bir planım yok. Üç planım var.
 
 2 [KAMERA] İlk yıllarda tek bir plan yaptım.
@@ -57,9 +58,11 @@ VİRAL PUAN
 Kanca 5 (tavsiyelerin çoğu sana göre değil → "üç planım var") · Açık döngü 4 (üç plan nedir?)
 Özdeşleşme 5 (vardiyalı çalışan herkes; nişe tam hitap) · Kaydetme 5 (üç hafta tipi = ekran görüntüsü alınır)
 Paylaşma 5 (vardiyalı arkadaşa gönderilir) · Döngü sonu 4 → 4.7
+İlk 2 sn kontrolü: "Vardiyalı çalışıyorsan…" → hedef kitle ilk kelimede kendini tanır. ✓
 
 GÖRSEL PLAN
-- Kanca: yüz; "sabahçı, akşamcı, gece" kelimelerinde üç renkli kart tek tek düşer (sarı güneş · turuncu akşam ·
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "VARDİYALI ÇALIŞIYORSAN" (sarı), ilk kelime 0. saniyede.
+  "sabahçı, akşamcı, gece" kelimelerinde üç renkli kart tek tek düşer (sarı güneş · turuncu akşam ·
   lacivert ay ikonları); "üç planım var" cümlesinde üç kart yan yana.
 - Blok 2: tek bir plan kâğıdı; her vardiya değişiminde buruşur (animasyon), "pazartesi: sıfır" yazısı.
 - Blok 3: üç kart açılır.

@@ -1,30 +1,30 @@
-SABAH BEŞ BUÇUKTAKİ ÜÇ SAAT  (Hikâye, yaklaşık 62 sn)
-Seri: İşini Bırakmadan Başla
+SABAH BEŞ BUÇUKTAKİ ÜÇ SAAT  (Hikâye, yaklaşık 58 sn)
+Seri: İşini Bırakmadan Başla · v2 (2026-12-19): ilk 2 saniye kuralına göre açılış yeniden yazıldı
 ===============================================================
 
 KANCA: 3 SEÇENEK
-[A - ÖNERİLEN · Kallaway 3 adım]
-  Bağlam:     "Tam zamanlı çalışırken kendi işine vakit bulmak imkânsız gibi gelir."
-  Ama:        "Ama yaklaşık yüz yetmiş yıl önce bir posta memuru bunu her sabah yaptı."
-  Ters köşe:  "Ve sırrı, masasının üstüne koyduğu bir saatti."
-[B · Kallaway 3 adım] "Yazar olmak için tüm gününü yazmaya ayırman gerektiğini düşünürüz. Ama kırk yedi roman
-  yazan bir adam, yıllarca her sabah işe gitmeden önce yazdı. Hem de saate bakarak."
+[A - ÖNERİLEN · rakam → "ama" → merak]
+  İlk 2 sn:   "Kırk yedi roman yazdı."
+  Ama:        "Ama gündüzleri posta idaresinde çalışıyordu."
+  Ters köşe:  "Ve sırrı, her sabah masasına koyduğu bir saatti."
+[B · Kallaway 3 adım] "Yazar olmak için tüm gününü yazmaya ayırman gerektiğini düşünürüz. Ama yıllarca her sabah
+  işe gitmeden önce yazan bir adam vardı. Hem de saate bakarak."
 [C · rakam] "Her on beş dakikada iki yüz elli kelime. Bir posta memurunun kendine koyduğu kural buydu."
 
 (Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
 
-KAMERAYA OKUNACAK METİN  (~140 kelime · ~62 sn)
+KAMERAYA OKUNACAK METİN  (~125 kelime · ~58 sn)
 ---------------------------------------------------------------
 [KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
 
 (5 saniye sus)
 
-1 [KAMERA] Tam zamanlı çalışırken kendi işine vakit bulmak imkânsız gibi gelir.
-           Ama yaklaşık yüz yetmiş yıl önce bir posta memuru bunu her sabah yaptı.
-           Ve sırrı, masasının üstüne koyduğu bir saatti.
+1 [KAMERA] Kırk yedi roman yazdı.
+           Ama gündüzleri posta idaresinde çalışıyordu.
+           Ve sırrı, her sabah masasına koyduğu bir saatti.
 
-2 [KAMERA] Adı Anthony Trollope. Gündüzleri posta idaresinde çalışıyordu.
-           Yazmaya ayıracak boş bir günü yoktu.
+2 [KAMERA] Adı Anthony Trollope. Yaklaşık yüz yetmiş yıl önce yaşadı.
+           Tam zamanlı çalışıyordu. Yazmaya ayıracak boş bir günü yoktu.
 
 3 [SES]    Bu yüzden kendine bir kural koydu:
            Her sabah beş buçukta masaya oturmak. İşe gitmeden önce üç saat yazmak.
@@ -34,8 +34,8 @@ KAMERAYA OKUNACAK METİN  (~140 kelime · ~62 sn)
 
 5 [SES]    Görev için trenle yolculuk ettiğinde bile vagonda yazmayı sürdürdü.
 
-6 [KAMERA] Hayatı boyunca kırk yedi roman yazdı.
-           Ve bunların büyük kısmını, yıllarca posta idaresindeki işini sürdürürken yazdı.
+6 [KAMERA] Otuz üç yıl posta idaresinde çalıştı.
+           Ve kırk yedi romanın yaklaşık yirmisini, o iş devam ederken yazdı.
 
 7 [KAMERA] Bence bu hikâyede asıl ders kitap sayısı değil.
            Kendi saatini, gün başlamadan önce seçmiş olması.
@@ -51,25 +51,28 @@ BİLGİ KONTROLÜ (videoda geçmez)
 - Anthony Trollope (1815–1882), "An Autobiography" (1883): sabah 5.30'da masada olduğunu, saatini önüne koyup
   her çeyrek saatte 250 kelime istediğini, kahvaltıdan önce 3 saat yazdığını kendisi anlatır. Kaynak: Project
   Gutenberg #5978. Posta idaresinde 1834–1867 arasında çalıştı (33 yıl). Toplam 47 roman.
-- "Büyük kısmı işi sürerken": Barsetshire romanları ve diğer pek çok eser 1867'den önce yayımlandı. Emin olmak
-  istemezsen 6. bloğu şöyle söyle: "Romanlarının çoğunu yıllarca posta idaresinde çalışırken yazdı." → sorun
-  çıkarsa daha güvenli hali: "Romanlarını yıllarca posta idaresindeki işini sürdürürken yazdı."
+- DÜZELTME (2026-12-19): İlk sürümde "büyük kısmını işi sürerken yazdı" yazıyordu; bu YANLIŞ. Trollope Ekim 1867'de
+  posta idaresinden ayrıldı; o tarihe kadar yayımlanan romanları yaklaşık 19-20 tane (The Macdermots 1847'den
+  The Last Chronicle of Barset 1867'ye). Metin "yaklaşık yirmisini" olarak düzeltildi. Kanca "Kırk yedi roman yazdı"
+  ömrü boyunca toplamı söyler, doğru.
 - "Uşağına yılda 5 sterlin ödedi" detayı yaygın ama doğrulanamadı; kullanılmadı.
 - Trenlerde yazdığını Autobiography'de anlatır.
 - Ülke/milliyet vurgusu yok. Gelir/sağlık iddiası yok.
 
 VİRAL PUAN
-Kanca 5 (imkânsız → yaptı → "sırrı bir saat" merakı) · Açık döngü 4 (saatin ne işe yaradığı 4. blokta)
+Kanca 5 (47 roman → "ama" posta memuru → "sırrı bir saat" merakı) · Açık döngü 4 (saatin ne işe yaradığı 4. blokta)
 Özdeşleşme 4 (tam zamanlı çalışan herkes) · Kaydetme/paylaşma 4 ("çeyrek saatte 250 kelime" alıntılanır)
 Döngü sonu 5 (son cümle kancadaki saate döner) → 4.4
+İlk 2 sn kontrolü: "Kırk yedi roman yazdı." → net bir rakam, izleyen "kim, nasıl?" diye kalır. ✓
 
 GÖRSEL PLAN
-- Kanca: yüz; "bir saat" kelimesinde eski cep saati fotoğrafı (PD) tam ekran, tik-tak SFX.
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "47 ROMAN" (sarı), ilk kelime 0. saniyede; "posta idaresinde"
+  kelimesinde punch-in; "bir saat" kelimesinde eski cep saati fotoğrafı (PD) tam ekran, tik-tak SFX.
 - Blok 2: Trollope portre fotoğrafı (Wikimedia Commons, PD) + alt yazı "Posta memuru · yazar". Kaynak etiketi köşede.
 - Blok 3: koyu mavi sabah slaytı, dijital saat "05:30" sarı; altında "3 saat · işe gitmeden önce".
 - Blok 4: saat kadranı 15 dakikalık dilimlere bölünür, her dilime "250" yazısı tık sesiyle düşer.
 - Blok 5: eski tren vagonu fotoğrafı (PD), üstünde el yazısı sayfa efekti.
-- Blok 6: yüz; "47" sayısı büyük, sarı vurgu; ardından küçük yazı "çoğunu işi sürerken".
+- Blok 6: yüz; "33 yıl" ve "~20 / 47" sayıları sarı vurgu.
 - Blok 7-8: yüz; son soruda ekranda "Senin saatin: __:__" kartı.
 - Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
 
