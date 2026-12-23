@@ -1,0 +1,104 @@
+BU BİR ELEME VİDEOSU  (Davet / soru-cevap, yaklaşık 66 sn)
+Seri: İşini Bırakmadan Başla · davet videosu (sadece Instagram, organik)
+Kaynak fikir: Ferhat'ın gönderdiği "ön eleme" videosu (başka bir distribütörün, 4 dk). Yapı alındı, cümleler
+Ferhat'ın diline ve uyum kurallarına göre yeniden yazıldı. Orijinal video paylaşılmaz, görüntüleri kullanılmaz.
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · ters açılış → vaat → merak]
+  İlk 2 sn:   "Bu bir tanıtım videosu değil. Bir eleme videosu."
+  Vaat:       "Bir dakikada sana kimi aradığımı ve kimi aramadığımı söyleyeceğim."
+[B · çelişki] "Bu videoyu izleyenlerin çoğu, aradığım kişi değil. Belki sen de değilsin. Bir dakikada anlayacaksın."
+[C · gözlem] "Kendi işini kurmak isteyen çok insan tanıdım. Geride kalanların hiçbiri yeteneksiz değildi."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+KAMERAYA OKUNACAK METİN  (~147 kelime · ~66 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
+Hepsini tek kayıtta, sırayla söyle. Her blok arasında 1 nefes ver.
+
+(5 saniye sus)
+
+1 [KAMERA] Bu bir tanıtım videosu değil. Bir eleme videosu.
+           Bir dakikada sana kimi aradığımı ve kimi aramadığımı söyleyeceğim.
+
+2 [KAMERA] Dokuz yıldır vardiyalı çalışıyorum, üç yıldır da akşamları kendi işimi yürütüyorum.
+           Bu sürede şunu gördüm: Geride kalanlar yeteneksiz değildi.
+           Beğendiler, ama uygulamadılar.
+
+3 [SES]    Kimi aramıyorum:
+           Kolay para arayan birini.
+           Bir gecede değişen bir hayat bekleyen birini.
+           İncelemeden "bu bana göre değil" deyip kapıyı kapatan birini.
+
+4 [SES]    Kimi arıyorum:
+           Çalışıyor, ama akşamından bir saati kendine ayırmaya hazır.
+           Bilmediği bir alanda yeniden öğrenci olmaktan çekinmiyor.
+           Bir yöntemi görünce sadece beğenmiyor, uyguluyor.
+
+5 [KAMERA] Bu işi Bağımsız Herbalife Distribütörü olarak yapıyorum.
+           Nasıl başladığımı adım adım anlatan bir rehberim var.
+           Onu herkese değil, gerçekten okuyacak kişilere gönderiyorum.
+
+6 [KAMERA] Bu cümlelerde kendini gördüysen, yoruma PLAN yaz.
+           Rehberi gönderirim. Okuduktan sonra istersen konuşuruz.
+
+7 [KAMERA] Tek şartım var: Konuşmadan önce rehberi oku.
+           Çünkü bu bir tanıtım değil. Bir eleme.
+
+(3 saniye sus)
+
+Sadece Instagram (organik). Bu videonun özü PLAN çağrısı; YouTube Shorts'a ve reklama konmaz
+(reklamda ekip daveti ve PLAN yasak). Yorum sorusu yok, tek çağrı PLAN.
+
+BİLGİ KONTROLÜ / UYUM (videoda geçmez)
+Orijinal videodan BİLEREK ALINMAYANLAR:
+- "Öğretmenlikten istifa edebileceğim ekonomik güvence", "yaşam standardınızı yükselten gelir sistemi",
+  araba ve sahne (tanınma) görüntüleri → kazanç vaadi / istifa yasağı. Ferhat'ın mesajı zaten "işini bırakmadan".
+- "Daha sağlıklı, sabah enerjiyle uyanmak" → sağlık vaadi.
+- Wellness ekonomisi rakamları (6,8 trilyon dolar, "ilaç sektörünün 4 katı") → işi büyüklük/para üzerinden
+  satıyor ve sağlık çağrışımı yapıyor; ayrıca "4 kat" karşılaştırması doğrulanmadı. Kullanılmadı.
+- Şirket bilgileri (kuruluş yılı, borsa, ülke sayısı) → video markayı değil, kimi aradığını anlatıyor.
+Ferhat'a özel kontrol:
+- "Dokuz yıl vardiya, üç yıl kendi işim": CLAUDE.md'deki bilgi.
+- 2. bloktaki gözlem ("geride kalanlar yeteneksiz değildi, beğendiler ama uygulamadılar") Ferhat'ın kendi
+  deneyimine uymuyorsa söyleme; yerine: "Bu sürede şunu öğrendim: Beğenmek yetmiyor, uygulamak gerekiyor."
+- 5. blok: "Bağımsız Herbalife Distribütörü" ibaresi sözlü de geçiyor (şeffaflık). İsmi sesli söylemek istemezsen
+  ilk cümleyi atla; ibare ekranda zaten olacak.
+- "Rehber": ManyChat'in PLAN yorumuna gönderdiği PDF rehber (belgeler/). "Konuşuruz" = birebir görüşme;
+  ManyChat DM metninin bununla uyumlu olduğu kontrol edilecek (bilgisayar bağlanınca).
+- "Kolay para arayan birini aramıyorum" cümlesi kazanç beklentisini baştan kırıyor; uyum açısından artı.
+
+VİRAL PUAN
+Kanca 5 ("tanıtım değil, eleme" → izleyen "ben hangisiyim?" diye kalır)
+Açık döngü 5 (kimi arıyor / kimi aramıyor; cevap 3-4. blokta)
+Özdeşleşme 4 (çalışan, akşamından bir saat ayırmak isteyen kişi)
+Kaydetme / paylaşma 3 (davet videosu; kaydetmeden çok PLAN yorumu getirmesi beklenir)
+Döngü sonu 5 (son cümle ilk cümleyi tekrarlar: "bu bir tanıtım değil, bir eleme")
+ORTALAMA 4.4
+İlk 2 sn kontrolü: "Bu bir tanıtım videosu değil." → beklentiyi ters çeviren açılış. ✓
+
+GÖRSEL PLAN
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "BU BİR ELEME VİDEOSU" (sarı), ilk kelime 0. saniyede.
+  "Eleme" kelimesinde damga efekti (kırmızı kutu) + punch-in.
+- Blok 2: yüz; "9 yıl vardiya · 3 yıl kendi işim" iki küçük etiket.
+- Blok 3 (tam ekran): koyu kart "KİMİ ARAMIYORUM", üç satır kırmızı ✗ ile tek tek düşer.
+- Blok 4 (tam ekran): yeşil kart "KİMİ ARIYORUM", üç satır yeşil ✓ ile tek tek düşer.
+- Blok 5: yüz; PDF rehberin kapağı (belgeler/'deki rehber) küçük kart olarak sağ üstte, güvenli alan içinde.
+- Blok 6: split; "Yoruma PLAN yaz" kartı (seri şablonu).
+- Blok 7: yüz; son cümlede "ELEME" damgası tekrar gelir (döngü).
+- YOK: araba, para, tatil, sahne/ödül, ürün ve marka logosu görüntüsü.
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Akşam, sıcak masa lambası altında açık bir defter ve kalem; dışarıda karanlık. Işık sıcak ve sakin.
+Prompt (EN): "Cozy evening desk scene, warm lamp light on an open notebook and pen, dark window in background,
+calm, realistic, shallow depth of field, slow subtle camera drift, no text, no logos"
+
+ÇEKİM
+- Çalışma odası, gece ışık kurulumu. Osmo dikey 1080p 30 fps, mikrofon 15-20 cm, başta 5 sn sessizlik.
+- Ton: sakin, net, seçici; ikna eden değil, kapıda duran biri gibi. Gülümseme yalnızca 6. blokta.
+- 3-4. blokları kâğıttan okuyabilirsin (tam ekran kart olacak).
+- Yayın sırası önerisi: arka arkaya iki değer videosundan (ör. Gün 3, İşini yarım bırak) sonra paylaş.
+  Davet videoları seyrek gelince daha çok PLAN getirir.
