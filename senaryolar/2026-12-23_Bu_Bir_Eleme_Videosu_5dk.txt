@@ -158,6 +158,31 @@ GÖRSEL PLAN
 - YOK: araba, para, tatil, sahne/ödül, ürün yakın çekimi, marka logosu.
 - Altyazı kelime kelime, güvenli alanlar seri standardında. Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
 
+REKLAM SÜRÜMÜ (aynı çekimden ~60 sn kesilir · 2026-12-23)
+---------------------------------------------------------------
+5 dk'lık eleme videosu reklama verilemez: ekip daveti + iş anlatımı + Herbalife + vardiya/fabrika + PLAN
+(Meta MLM politikası ve CLAUDE.md reklam kuralları). Reklama sadece iş anlatmayan kısmı gider.
+Görevi: İskenderun'da yeni insanların seni tanıyıp TAKİP ETMESİ. Davet organikte kalır.
+
+Çekim sırasında 2 EK CÜMLE çek (ben reklam sürümünde bunları kullanacağım):
+  EK-1 [KAMERA] "Ben de tam zamanlı çalışıyorum."          (12. bloktaki "vardiyalı" cümlesinin reklam hâli)
+  EK-2 [KAMERA] "Akşamlarımı nasıl planladığımı burada paylaşıyorum. Takip et."   (reklam kapanışı)
+
+Reklam kurgusu (yeni çekim yok, bloklardan kesilir):
+  Kanca:  5. blok → "Geride kalanlar yeteneksiz değildi. Bir şeyi beğendiler, ama uygulamadılar.
+          Bir hafta başladılar, ikinci hafta yorgunluk kazandı."
+          (ilk karede büyük yazı: "YETENEK DEĞİL")
+  Orta:   12. blok "Vaktim yok" sorusu + EK-1 + "Mesele vaktin olması değil. Haftanın başında o saati yazıp yazmaman."
+          14. blok "Çevrem ne der?" (tamamı)
+          15. blok "Ne kadar zaman…" → sadece "Önce saati yaz, sonra başla. Az ama düzenli, çok ama ara sıradan iyidir."
+  Kapanış: 5. blok "Kendi işini kurmak bir yetenek meselesi değil. Her hafta aynı saatte masaya oturabilmek meselesi."
+          → EK-2 "Takip et."
+  Not: "Kendi işini kurmak" cümlesi reklamda "Bir şeye başlamak" diye geçmeli; çekimde 5. bloğun son cümlesini
+  bir kez de "Bir şeye başlamak bir yetenek meselesi değil." diye söyle (EK-3).
+Reklamda OLMAYACAKLAR: Herbalife, ekip, ürün, PLAN/ManyChat, vardiya, fabrika, İskenderun, kazanç.
+Bütçe: ön onaylı limit sadece "168 saat" reklamı için. Bu ikinci kampanya; kurmadan önce Ferhat'ın onayı ve
+"168 saat" sonuçları beklenir.
+
 ÇEKİM
 - Çalışma odası, gece ışık kurulumu. Osmo dikey 1080p 30 fps, mikrofon 15-20 cm.
 - Bölüm bölüm çek; her bölümden önce metne bir kez bak. Hata yaparsan cümlenin başından tekrar et, ben keserim.
