@@ -59,6 +59,19 @@ Farkı yaratan, o 32 saati kimin yönettiği.
 Ben kendi 32 saatimde neler yaptığımı burada paylaşıyorum. Takip et.
 
 ---------------------------------------------------------------
+ORGANİK INSTAGRAM SÜRÜMÜ (aynı çekim · 2026-12-23)
+---------------------------------------------------------------
+Aynı çekimden bir de organik Reels çıkar. Reklamdan tek farkı son cümle.
+Çekimde "Takip et." cümlesinden sonra 2 sn dur ve şunu da söyle:
+  "Bu saatlerde akşamları kendi işimi nasıl kurduğumu merak ediyorsan, yoruma PLAN yaz."
+Organik sürüm bu cümleyle biter ("Takip et." kesilir). PLAN yazana ManyChat: PDF rehber + 5 dk'lık
+eleme videosunun linki (senaryolar/2026-12-23_Bu_Bir_Eleme_Videosu_5dk.txt) gider.
+- REKLAM sürümünde PLAN cümlesi YOK, sonu "Takip et." (Meta MLM kuralı + CLAUDE.md).
+- ManyChat PLAN tetikleyicisi reklam gönderisine bağlanmaz; sadece organik gönderilerde çalışır.
+- Reklam ile organik sürüm aynı gün yayınlanmaz: önce organik, birkaç gün sonra reklam (aynı videoyu iki kez
+  görenin rahatsız olmaması için).
+
+---------------------------------------------------------------
 20 SANİYELİK SÜRÜM (ben keserim, ayrıca çekmene gerek yok)
 ---------------------------------------------------------------
 Kanca (3 cümle), ardından "Geriye 32 saat kalıyor. Her hafta.", ardından "Telefona. Diziye. Yarın başlarım'a.", ardından "Herkesin haftası 168 saat. Farkı yaratan, o 32 saati kimin yönettiği.", ardından "Takip et."
