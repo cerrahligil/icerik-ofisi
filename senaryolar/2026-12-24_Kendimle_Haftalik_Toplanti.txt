@@ -1,0 +1,86 @@
+KENDİMLE HAFTALIK TOPLANTI  (Kişisel, yaklaşık 57 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-24
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · merak → süre → ters köşe]
+  İlk 2 sn:   "Her pazar akşamı bir toplantım var. Katılan tek kişi benim."
+  Süre:       "On beş dakika sürüyor."
+  Ters köşe:  "Ve haftamın geri kalanını o belirliyor."
+[B · doğrudan sen] "Haftaya plansız girersen, haftan seni yönetir. Benim buna karşı on beş dakikalık bir toplantım var."
+[C · Patron Ferhat bağlantısı] "Kendi işinde patron da sensin, çalışan da. Peki ikisi en son ne zaman toplantı yaptı?"
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+KAMERAYA OKUNACAK METİN  (~125 kelime · ~57 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
+
+(5 saniye sus)
+
+1 [KAMERA] Her pazar akşamı bir toplantım var. Katılan tek kişi benim.
+           On beş dakika sürüyor. Ve haftamın geri kalanını o belirliyor.
+
+2 [KAMERA] Vardiyam her hafta değişiyor.
+           Haftaya plansız girersem, hafta beni yönetiyor.
+           O yüzden bu on beş dakikayı kimseye vermiyorum.
+
+3 [SES]    İlk beş dakika: Geçen haftaya bakıyorum.
+           Kaç akşam oturdum, kaçını kaçırdım? Suçlamadan, sadece not ediyorum.
+
+4 [SES]    İkinci beş dakika: Yeni vardiya listeme bakıyorum.
+           Kendi işime ayıracağım saatleri gün gün yazıyorum.
+
+5 [SES]    Son beş dakika: Haftanın tek önceliğini seçiyorum. Sadece bir tane.
+           Hafta kötü giderse bile o bir şey yapılacak.
+           Onu bir kâğıda yazıp masamın üstüne koyuyorum.
+
+6 [KAMERA] Bu toplantıyı atladığım haftaları hemen fark ediyorum.
+           Saatler kayboluyor, hafta dağınık geçiyor.
+
+7 [KAMERA] Kendi işinde patron da sensin, çalışan da. Toplantı da senin.
+           Bu pazar on beş dakikanı kendine ayır. Kaydet, pazar akşamı aç.
+
+(3 saniye sus)
+
+YouTube sürümü 7. bloğun ilk cümlesinde biter. PLAN yok; kapanış kaydetme çağrısı.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Tamamen kişisel yöntem; bir araştırmaya dayandırılmadı. Gün ("pazar akşamı"), süre (15 dk) ve üç adım ÖRNEK:
+  Ferhat'ın kendi düzenine göre değiştir. Gün 3'teki "haftanın başında saatleri yazıyorum" cümlesiyle uyumlu.
+- 6. blok kişisel gözlem; Ferhat'a uymuyorsa çıkar (video yine anlaşılır).
+- "Patron da sensin, çalışan da": Patron Ferhat videosuna gönderme; o video daha önce paylaşılırsa bağ güçlenir.
+- Gelir/sağlık iddiası yok.
+
+VİRAL PUAN
+Kanca 4 ("tek kişilik toplantı" merakı)
+Açık döngü 4 (15 dakikada ne yapıyor?)
+Özdeşleşme 4 (değişen hafta, dağılan saatler)
+Kaydetme / paylaşma 5 (5+5+5 dakika şablonu, pazar akşamı tekrar açılır)
+Döngü sonu 4 (son cümle "toplantı"ya döner)
+ORTALAMA 4.2
+İlk 2 sn kontrolü: "Her pazar akşamı bir toplantım var. Katılan tek kişi benim." → tuhaf bir detay, merak. ✓
+
+GÖRSEL PLAN
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "PAZAR 21:00 · TOPLANTI · KATILIMCI: 1" (sarı), takvim daveti
+  görünümünde kart. İlk kelime 0. saniyede.
+- Blok 2: yüz; sabah/akşam/gece üç vardiya ikonu döner.
+- Blok 3-5 (tam ekran): 15 dakikalık saat kadranı üçe bölünür; her dilim yandığında maddesi düşer:
+  "Geçen hafta · not et" / "Vardiya listesi · saatleri yaz" / "Tek öncelik · 1 tane".
+- Blok 4: Kendi Saatim masa takvimi ya da kâğıt vardiya listesi B-roll (kişisel bilgiler görünmesin).
+- Blok 6: yüz; dağılan saat parçaları.
+- Blok 7: yüz; "Kaydet · Pazar akşamı aç" kartı.
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Pazar akşamı, sakin oturma odası: sağda duvar saatinin ve masa lambasının büyük silüeti, pencerede koyu mavi gökyüzü.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. A calm living room on a Sunday evening, no people. On the right
+third, a large simple wall clock and a warm table lamp with a closed planner, upper 25-75% band. Warm lamp light from the
+right versus deep blue dusk window. Calm, high contrast simple shapes, shallow depth of field, subtle film grain. Composed
+for a presenter in front of the LEFT and CENTER, ALL key objects clustered large in the RIGHT 40%. No text, no logos,
+no people."
+
+ÇEKİM
+- Çalışma odası, gece ışık kurulumu (belgeler/Isik_3_Cozum_Semasi.png). Osmo dikey 1080p 30 fps, mikrofon 15-20 cm,
+  başta 5 sn sessizlik. İlk cümleyi kameraya bakarak, sakin ve emin söyle (videonun en önemli 2 saniyesi).
+- 4. blok için vardiya listen ya da defterinle 3 sn'lik masa B-roll'u çek (isimler/telefonlar görünmesin).

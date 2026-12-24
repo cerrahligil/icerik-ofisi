@@ -1,0 +1,488 @@
+HAFTANIN SENARYOLARI · 2026-12-24
+Seri: "İşini Bırakmadan Başla"
+===============================================================
+Bu hafta 5 yeni konu: hikâye, ders, kişisel, zaman yönetimi, soru-cevap.
+Hepsi KAMERA/SES işaretli, ~60 sn ve "ilk 2 saniye" kuralına göre yazıldı (ilk cümle çelişki, rakam ya da
+izleyenin kendi cümlesi; ilk karede büyük başlık). Her birinde TV sahnesi önerisi de var.
+Her senaryoda önce 3 kanca seçeneği, sonra SADECE KAMERAYA OKUYACAĞIN METİN var.
+Notlar, bilgi kontrolü ve görsel plan en altta. Onları okuman gerekmiyor, benim için.
+
+ÖNERİLEN ÇEKİM SIRASI
+1. Bir günü kaçırdım, her şey bozuldu mu?  (soru-cevap · viral 4.8 · en kolay, tamamı kameraya)
+2. Ertelemek tembellik değil  (ders · viral 4.6 · Osmo'yu masaya koyduğun 3 sn'lik bir görüntü de çek)
+3. İşler neden hep uzun sürer?  (zaman · viral 4.6)
+4. Kendimle haftalık toplantı  (kişisel · viral 4.2 · gün/süre/adımları kendi düzenine göre düzelt)
+5. Bulaşık makinesi takan besteci  (hikâye · viral 4.8 · isim telaffuzu: "Filip Gles")
+Hepsini aynı gün, aynı kıyafet ve ışıkla çekebilirsin. Her biri yaklaşık 3-4 dakikalık çekim.
+
+HATIRLATMA (bekleyen çekimler)
+- Elinde çekilmeyi bekleyen çok senaryo birikti. Öncelik sırası önerim:
+  1) Gün 3 · Saatini ve yerini yaz (v3, yeni açılış)  2) Reklam: Haftada 168 saat (organik PLAN sürümüyle aynı çekim)
+  3) Geçen haftanın "İşini yarım bırak" ve "Üç vardiya, üç plan"ı. Bu haftakiler onlardan sonra.
+- Bu bir eleme videosu (5 dk): senden 2 cevap bekleniyor (neden başladın, ilk aylarda ne zorladı) ve 12 dk'lık
+  iki videonun durumu.
+
+
+###############################################################
+
+BİR GÜNÜ KAÇIRDIM, HER ŞEY BOZULDU MU?  (Soru-cevap, yaklaşık 63 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-24
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · içindeki ses → kanıt → ters köşe]
+  İlk 2 sn:   "'Bir günü kaçırdım, her şey bozuldu.'"
+  Kanıt:      "Bunu düşündüysen, bir araştırma sana başka bir şey söylüyor."
+  Ters köşe:  "Bir günü kaçırmak değil, ertesi gün ne yaptığın belirliyor."
+[B · alıntı] "'Bir kez kaçırmak kazadır. İki kez kaçırmak, yeni bir alışkanlığın başlangıcıdır.'"
+[C · rakam + açıklama] "Yeni bir alışkanlığın oturması ortalama altmış altı gün sürüyor. Ve o sürede bir günü kaçırmak sorun değil."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+KAMERAYA OKUNACAK METİN  (~138 kelime · ~63 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
+
+(5 saniye sus)
+
+1 [KAMERA] "Bir günü kaçırdım, her şey bozuldu."
+           Bunu düşündüysen, bir araştırma sana başka bir şey söylüyor:
+           Bir günü kaçırmak değil, ertesi gün ne yaptığın belirliyor.
+
+2 [SES]    Psikolog Phillippa Lally ve ekibi, doksan altı kişiyi on iki hafta boyunca takip etti.
+           Herkes kendine yeni bir alışkanlık seçti.
+
+3 [SES]    Alışkanlığın kendiliğinden yapılır hâle gelmesi ortalama altmış altı gün sürdü.
+           Ama kişiden kişiye çok değişti: on sekiz günden, tahminen iki yüz elli dört güne kadar.
+
+4 [SES]    Ve bizi ilgilendiren kısım:
+           Tek bir günü kaçırmak, süreci belirgin şekilde bozmadı.
+           Bozan şey, sık sık kaçırmaktı.
+
+5 [KAMERA] Yazar James Clear bunu tek cümleyle özetliyor:
+           "Bir kez kaçırmak kazadır. İki kez kaçırmak, yeni bir alışkanlığın başlangıcıdır."
+
+6 [KAMERA] Vardiyalı çalışınca bazı günler gerçekten kaçıyor.
+           Ben o günlerin ertesinde ne olursa olsun oturuyorum. Beş dakika bile olsa.
+
+7 [KAMERA] Yani bir günü kaçırdıysan her şey bozulmadı.
+           Sadece bugün, kaçırmayacağın gün. Dün kaçırdıysan yoruma "bugün" yaz.
+
+(3 saniye sus)
+
+YouTube sürümü 7. bloğun ilk iki cümlesinde biter. PLAN yok; kapanış yorum çağrısı ("bugün").
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Lally, P., van Jaarsveld, C., Potts, H. & Wardle, J. (2010). "How are habits formed: Modelling habit formation in
+  the real world." European Journal of Social Psychology 40(6), 998-1009. 96 katılımcı, 84 gün (12 hafta). Otomatikliğe
+  ulaşma ortalama 66 gün; 18 günden tahmini 254 güne kadar. UCL haberi (2009): "Tek bir fırsatı kaçırmak alışkanlık
+  oluşumunu anlamlı şekilde etkilemedi; ama çok tutarsız olanlar alışkanlık oluşturamadı."
+  BPS Research Digest: tekrarlanan kaçırmaların birikimli olumsuz etkisi oldu ("sık sık kaçırmak").
+- Lally, "66 gün"ün standart bir kural gibi kullanılmasına karşı çıkıyor; videoda "ortalama" ve geniş aralıkla verildi.
+- James Clear: "Missing once is an accident. Missing twice is the start of a new habit." (jamesclear.com, Atomic Habits).
+  Kendi Saatim takviminin Kasım sözüyle ("Asla iki kez üst üste kaçırma") aynı fikir.
+- Üniversite/ülke adı videoda geçmiyor. 6. blok kişisel; Ferhat'a uymuyorsa "beş dakika" kısmını kendine göre söyle.
+- Sağlık iddiası yok (alışkanlık araştırması; örnek davranışlar videoda verilmiyor).
+
+VİRAL PUAN
+Kanca 5 (herkesin içinden geçen "her şey bozuldu" cümlesi)
+Açık döngü 4 (araştırma ne diyor?)
+Özdeşleşme 5 (kaçırılan gün herkesin)
+Kaydetme / paylaşma 5 (Clear alıntısı + "ertesi gün" kuralı; zincir koptu diyen arkadaşa gönderilir)
+Döngü sonu 5 (son cümle "her şey bozulmadı" ile kancaya döner)
+ORTALAMA 4.8
+İlk 2 sn kontrolü: "Bir günü kaçırdım, her şey bozuldu." → izleyenin kendi cümlesi. ✓
+
+GÖRSEL PLAN
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "BİR GÜNÜ KAÇIRDIM" (sarı), altında kopuk bir halka zinciri
+  (Kendi Saatim takvimindeki halkalar). İlk kelime 0. saniyede.
+- Blok 2: "96 kişi · 12 hafta" kartı + "Lally ve ark., 2010" kaynak etiketi.
+- Blok 3: eğri grafiği: yavaşça yükselip düzleşen "otomatiklik" çizgisi; "ort. 66 gün" işareti; altta "18 → ~254 gün".
+- Blok 4: halka zincirinde tek boş halka: "sorun değil ✓"; arka arkaya boş halkalar: "sorun ✗".
+- Blok 5: yüz; alıntı kartı "Bir kez kaçırmak kazadır. İki kez kaçırmak yeni bir alışkanlığın başlangıcıdır. · James Clear".
+- Blok 6: yüz; "ertesi gün · 5 dakika" etiketi.
+- Blok 7: yüz; boş halka dolar (döngü); "Yoruma: bugün" kartı.
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Sabaha karşı, pencerede ilk ışık: sağda masada açık bir takvim/defter ve yanında yanan küçük lamba.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Early dawn in a quiet room, no people. On the right third, a large
+open wall calendar and a small warm lamp on a desk, upper 25-75% band; first pale light through the window. Warm lamp from
+the right versus soft blue dawn light. Calm, hopeful, high contrast simple shapes, shallow depth of field, subtle film grain.
+Composed for a presenter in front of the LEFT and CENTER, ALL key objects clustered large in the RIGHT 40%. No text, no
+logos, no people."
+
+ÇEKİM
+- Çalışma odası, gece ışık kurulumu (belgeler/Isik_3_Cozum_Semasi.png). Osmo dikey 1080p 30 fps, mikrofon 15-20 cm,
+  başta 5 sn sessizlik. İlk cümleyi kameraya bakarak, sakin ve emin söyle (videonun en önemli 2 saniyesi).
+- Ton: rahatlatıcı ve net; ilk cümleyi kendi içinden geçiriyormuş gibi, hafif alçak sesle.
+- İsim telaffuzu: "Filipa Leli" ve "Ceyms Klir".
+
+###############################################################
+
+ERTELEMEK TEMBELLİK DEĞİL  (Ders, yaklaşık 61 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-24
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · inanca itiraz → kanıt → merak]
+  İlk 2 sn:   "Ertelemek tembellik değil."
+  Kanıt:      "Araştırmacılara göre çoğu zaman bir duygu meselesi."
+  Merak:      "Ve bunu bilmek, işe nasıl başlayacağını değiştiriyor."
+[B · doğrudan sen] "Telefonu eline aldığın an, aslında bir duygudan kaçıyorsun. İşten değil."
+[C · Kallaway 3 adım] "Ertelediğimizde kendimize tembel deriz. Ama psikologlara göre sorun zaman değil, duygu.
+  Ve çözümü düşündüğünden çok daha küçük."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+KAMERAYA OKUNACAK METİN  (~135 kelime · ~61 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
+
+(5 saniye sus)
+
+1 [KAMERA] Ertelemek tembellik değil.
+           Araştırmacılara göre çoğu zaman bir duygu meselesi.
+           Ve bunu bilmek, işe nasıl başlayacağını değiştiriyor.
+
+2 [SES]    Psikologlar Fuschia Sirois ve Tim Pychyl'e göre erteleme,
+           kötü bir duygudan kısa süreliğine kaçmaktır.
+           İş sıkıcı geliyor, zor geliyor ya da belirsiz geliyor.
+
+3 [SES]    O an kendimizi iyi hissettirecek bir şey seçiyoruz. Telefonu açıyoruz.
+           Biraz rahatlıyoruz. Ama iş yerinde duruyor.
+           Faturayı da, araştırmacıların deyişiyle, "gelecekteki kendimiz" ödüyor.
+
+4 [KAMERA] Yani sorun zaman değilse, çözüm de daha iyi bir plan değil.
+           Çözüm, o kötü duyguyu küçültmek.
+
+5 [KAMERA] Ben bunu şöyle yapıyorum: İşin ilk adımını o kadar küçültüyorum ki itiraz edecek bir şey kalmıyor.
+           "Videoyu çek" demiyorum. "Kamerayı masaya koy" diyorum.
+
+6 [SES]    Benim için çoğu zaman zor olan ilk adım. O atıldıktan sonra devamı geliyor.
+
+7 [KAMERA] Ertelemek tembellik değilse, çözüm de kendini zorlamak değil. İlk adımı küçült.
+           Bu akşam ertelediğin işin ilk adımı ne? Yoruma yaz.
+
+(3 saniye sus)
+
+YouTube sürümü 7. bloğun ilk iki cümlesinde biter. PLAN yok; kapanış yorum sorusu.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Sirois, F. & Pychyl, T. (2013). "Procrastination and the Priority of Short-Term Mood Regulation: Consequences for
+  Future Self." Social and Personality Psychology Compass 7(2), 115-127. Erteleme = uzun vadeli hedef yerine kısa
+  vadeli duygu onarımını öne almak; bedeli "gelecekteki benlik" öder. Pychyl ertelemeyi "zaman yönetimi değil, duygu
+  düzenleme sorunu" diye tanımlıyor (Carleton Üniversitesi haberleri).
+- "İlk adımı küçült" yöntemi araştırmacılara mal edilmedi; Ferhat'ın kendi uygulaması olarak söyleniyor.
+- 5-6. blok kişisel; Ferhat'ın gerçek örneği farklıysa ("Kamerayı masaya koy" yerine) kendi örneğini söyle.
+- Sağlık iddiası yok ("duygu" psikolojik araştırma bağlamında, tedavi/teşhis yok).
+
+VİRAL PUAN
+Kanca 5 (herkesin kendine söylediği "tembelim" cümlesine itiraz)
+Açık döngü 4 (o zaman sorun ne, çözüm ne?)
+Özdeşleşme 5 (telefonu açıp rahatlama anı herkesin)
+Kaydetme / paylaşma 5 ("ilk adımı küçült" + örnek, hemen uygulanır; ertelemeci arkadaşa gönderilir)
+Döngü sonu 4 (son cümle kancadaki "tembellik değil"e döner)
+ORTALAMA 4.6
+İlk 2 sn kontrolü: "Ertelemek tembellik değil." → yaygın inanca doğrudan itiraz. ✓
+
+GÖRSEL PLAN
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "ERTELEMEK TEMBELLİK DEĞİL" (sarı), "TEMBELLİK" kırmızı üstü çizili.
+  İlk kelime 0. saniyede.
+- Blok 2: kart "Erteleme = kötü duygudan kısa kaçış" + "Sirois & Pychyl, 2013" kaynak etiketi; üç etiket: sıkıcı · zor · belirsiz.
+- Blok 3: telefon ekranı açılır, "rahatlama" göstergesi kısa süre dolar, iş kartı yerinde kalır; "gelecekteki sen" faturası.
+- Blok 4: yüz; "plan değil → duygu" ok.
+- Blok 5: yüz; masaya kamera konan gerçek B-roll (Ferhat'ın Osmo'su) + yazı "Videoyu çek ✗ → Kamerayı masaya koy ✓".
+- Blok 6: merdivenin ilk basamağı büyür, kalanı otomatik dolar.
+- Blok 7: yüz; soru kartı "Bu akşamki ilk adımın?".
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Akşam, sakin masa: sağda tek bir büyük kalem ve açık defter, solda karanlıkta ekranı ters çevrilmiş telefon.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. A quiet home desk in the evening, no people. On the right
+third, a large open notebook with a single pen and a warm desk lamp, upper 25-75% band; a smartphone lying face-down
+in shadow. Warm lamp light from the right versus cool blue dusk window. Calm, high contrast simple shapes, shallow depth
+of field, subtle film grain. Composed for a presenter in front of the LEFT and CENTER, ALL key objects clustered large in
+the RIGHT 40%. No text, no logos, no people."
+
+ÇEKİM
+- Çalışma odası, gece ışık kurulumu (belgeler/Isik_3_Cozum_Semasi.png). Osmo dikey 1080p 30 fps, mikrofon 15-20 cm,
+  başta 5 sn sessizlik. İlk cümleyi kameraya bakarak, sakin ve emin söyle (videonun en önemli 2 saniyesi).
+- 5. blok için Osmo'yu masaya koyduğun 3 sn'lik bir B-roll çek (telefonla yandan).
+- İsim telaffuzu: "Fuşya Sirva" ve "Tim Pişıl".
+
+###############################################################
+
+İŞLER NEDEN HEP UZUN SÜRER?  (Zaman yönetimi, yaklaşık 62 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-24
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · suçluluğu kaldır → kanıt → merak]
+  İlk 2 sn:   "Her işin sandığından uzun sürmesi senin suçun değil."
+  Kanıt:      "Psikologlar buna bir isim bile vermiş."
+  Merak:      "Ve en ilginç tarafı: Geçen sefer de geç kaldığını bildiğin halde yine aynı tahmini yapıyorsun."
+[B · rakam + açıklama] "Öğrenciler tezlerini otuz dört günde bitireceklerini düşündü. Ortalama elli beş gün sürdü."
+[C · doğrudan sen] "Akşam bir saatine üç iş koyup biri bitince kendine kızıyorsan, sorun disiplin değil olabilir."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+KAMERAYA OKUNACAK METİN  (~137 kelime · ~62 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
+
+(5 saniye sus)
+
+1 [KAMERA] Her işin sandığından uzun sürmesi senin suçun değil.
+           Psikologlar buna bir isim bile vermiş.
+           Ve en ilginç tarafı: Geçen sefer de geç kaldığını bildiğin halde, yine aynı tahmini yapıyorsun.
+
+2 [SES]    Buna "planlama yanılgısı" deniyor.
+           Bir araştırmada üniversite öğrencilerine, bitirme tezlerini kaç günde bitirecekleri soruldu.
+
+3 [SES]    Ortalama tahmin: otuz dört gün.
+           Gerçekte süren: ortalama elli beş gün.
+           Tahmin ettikleri sürede bitirenler, yaklaşık üçte bir.
+
+4 [SES]    Daha ilginci: Aynı öğrenciler, önceki işlerinin çoğunu da geç bitirdiklerini biliyordu.
+           Yine de bu sefer farklı olacağını düşündüler.
+
+5 [KAMERA] Akşam bir saatine üç iş koyup biri bitince kendine kızıyorsan,
+           sorun disiplin değil olabilir. Tahmin.
+
+6 [KAMERA] Ben artık "Bu ne kadar sürer?" diye sormuyorum.
+           "Geçen sefer ne kadar sürmüştü?" diye soruyorum.
+           Ve akşamki bir saatime tek bir iş koyuyorum.
+
+7 [KAMERA] Her işin sandığından uzun sürmesi senin suçun değil.
+           Ama aynı tahmini tekrar yapmak senin elinde. Kaydet, bir dahaki planında hatırla.
+
+(3 saniye sus)
+
+YouTube sürümü 7. bloğun ilk iki cümlesinde biter. PLAN yok; kapanış kaydetme çağrısı.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Buehler, R., Griffin, D. & Ross, M. (1994). "Exploring the 'planning fallacy'." Journal of Personality and Social
+  Psychology 67(3), 366-381. 37 psikoloji öğrencisi: ortalama tahmin 33,9 gün, gerçek ortalama 55,5 gün; tahmin edilen
+  sürede bitiren ~%30 ("yaklaşık üçte bir"). Ayrı sınıf anketinde öğrenciler önceki projelerinin ortalama %68'ini
+  beklediklerinden geç bitirdiklerini bildirdi ("çoğunu").
+- Rakamlar ikincil kaynaklardan (Wikipedia "Planning fallacy", PMI makalesi) doğrulandı; orijinal makale PDF'i:
+  bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf.
+- "Planlama yanılgısı" kavramı Kahneman ve Tversky'ye (1979) aittir; videoda isim verilmedi (gerek yok).
+- 6. blok Ferhat'ın yöntemi olarak söyleniyor; "geçmiş deneyime bak" fikri literatürdeki "dış bakış" önerisiyle uyumlu.
+- "Bitirme tezi" = senior thesis (lisans bitirme tezi).
+
+VİRAL PUAN
+Kanca 5 (suçluluğu kaldıran açılış + "bildiğin halde" merakı)
+Açık döngü 4 (adı ne, kanıtı ne, çözümü ne?)
+Özdeşleşme 5 (bitmeyen akşam listesi herkesin)
+Kaydetme / paylaşma 5 ("Geçen sefer ne kadar sürmüştü?" sorusu kaydedilir)
+Döngü sonu 4 (son cümle ilk cümleyi tekrarlar)
+ORTALAMA 4.6
+İlk 2 sn kontrolü: "Her işin sandığından uzun sürmesi senin suçun değil." → izleyenin kendine kızdığı şeye cevap. ✓
+
+GÖRSEL PLAN
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "SENİN SUÇUN DEĞİL" (sarı), ilk kelime 0. saniyede.
+- Blok 2: "PLANLAMA YANILGISI" başlık kartı + "Buehler, Griffin & Ross · 1994" kaynak etiketi.
+- Blok 3: iki çubuk: "Tahmin 34 gün" (kısa, gri) → "Gerçek 55 gün" (uzun, kırmızı, tık sesiyle uzar); altında "1/3".
+- Blok 4: "Geçen sefer de geç kaldım ✓ · Bu sefer farklı olacak ✓" iki tik, ikincisi titreyip düşer.
+- Blok 5: yüz; akşam saatinde üç iş kartı sığmayıp taşar.
+- Blok 6: yüz; soru değişimi: "Ne kadar sürer? ✗ → Geçen sefer ne kadar sürdü? ✓"; ardından saatte tek kart.
+- Blok 7: yüz; "Kaydet" kartı.
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Gece, masa üstünde büyük bir kum saati; kumun neredeyse bitmiş olduğu net bir silüet, yanında yığılmış kâğıtlar.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. A desk at night, no people. On the right third, a large hourglass
+with sand almost run out next to a tall stack of papers, upper 25-75% band. Warm desk lamp from the right versus cool blue
+window light. Calm, high contrast simple shapes, shallow depth of field, subtle film grain. Composed for a presenter in front
+of the LEFT and CENTER, ALL key objects clustered large in the RIGHT 40%. No text, no logos, no people."
+
+ÇEKİM
+- Çalışma odası, gece ışık kurulumu (belgeler/Isik_3_Cozum_Semasi.png). Osmo dikey 1080p 30 fps, mikrofon 15-20 cm,
+  başta 5 sn sessizlik. İlk cümleyi kameraya bakarak, sakin ve emin söyle (videonun en önemli 2 saniyesi).
+- Ton: rahatlatıcı, hafif gülümseyerek başla ("senin suçun değil").
+
+###############################################################
+
+KENDİMLE HAFTALIK TOPLANTI  (Kişisel, yaklaşık 57 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-24
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · merak → süre → ters köşe]
+  İlk 2 sn:   "Her pazar akşamı bir toplantım var. Katılan tek kişi benim."
+  Süre:       "On beş dakika sürüyor."
+  Ters köşe:  "Ve haftamın geri kalanını o belirliyor."
+[B · doğrudan sen] "Haftaya plansız girersen, haftan seni yönetir. Benim buna karşı on beş dakikalık bir toplantım var."
+[C · Patron Ferhat bağlantısı] "Kendi işinde patron da sensin, çalışan da. Peki ikisi en son ne zaman toplantı yaptı?"
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+KAMERAYA OKUNACAK METİN  (~125 kelime · ~57 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
+
+(5 saniye sus)
+
+1 [KAMERA] Her pazar akşamı bir toplantım var. Katılan tek kişi benim.
+           On beş dakika sürüyor. Ve haftamın geri kalanını o belirliyor.
+
+2 [KAMERA] Vardiyam her hafta değişiyor.
+           Haftaya plansız girersem, hafta beni yönetiyor.
+           O yüzden bu on beş dakikayı kimseye vermiyorum.
+
+3 [SES]    İlk beş dakika: Geçen haftaya bakıyorum.
+           Kaç akşam oturdum, kaçını kaçırdım? Suçlamadan, sadece not ediyorum.
+
+4 [SES]    İkinci beş dakika: Yeni vardiya listeme bakıyorum.
+           Kendi işime ayıracağım saatleri gün gün yazıyorum.
+
+5 [SES]    Son beş dakika: Haftanın tek önceliğini seçiyorum. Sadece bir tane.
+           Hafta kötü giderse bile o bir şey yapılacak.
+           Onu bir kâğıda yazıp masamın üstüne koyuyorum.
+
+6 [KAMERA] Bu toplantıyı atladığım haftaları hemen fark ediyorum.
+           Saatler kayboluyor, hafta dağınık geçiyor.
+
+7 [KAMERA] Kendi işinde patron da sensin, çalışan da. Toplantı da senin.
+           Bu pazar on beş dakikanı kendine ayır. Kaydet, pazar akşamı aç.
+
+(3 saniye sus)
+
+YouTube sürümü 7. bloğun ilk cümlesinde biter. PLAN yok; kapanış kaydetme çağrısı.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Tamamen kişisel yöntem; bir araştırmaya dayandırılmadı. Gün ("pazar akşamı"), süre (15 dk) ve üç adım ÖRNEK:
+  Ferhat'ın kendi düzenine göre değiştir. Gün 3'teki "haftanın başında saatleri yazıyorum" cümlesiyle uyumlu.
+- 6. blok kişisel gözlem; Ferhat'a uymuyorsa çıkar (video yine anlaşılır).
+- "Patron da sensin, çalışan da": Patron Ferhat videosuna gönderme; o video daha önce paylaşılırsa bağ güçlenir.
+- Gelir/sağlık iddiası yok.
+
+VİRAL PUAN
+Kanca 4 ("tek kişilik toplantı" merakı)
+Açık döngü 4 (15 dakikada ne yapıyor?)
+Özdeşleşme 4 (değişen hafta, dağılan saatler)
+Kaydetme / paylaşma 5 (5+5+5 dakika şablonu, pazar akşamı tekrar açılır)
+Döngü sonu 4 (son cümle "toplantı"ya döner)
+ORTALAMA 4.2
+İlk 2 sn kontrolü: "Her pazar akşamı bir toplantım var. Katılan tek kişi benim." → tuhaf bir detay, merak. ✓
+
+GÖRSEL PLAN
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "PAZAR 21:00 · TOPLANTI · KATILIMCI: 1" (sarı), takvim daveti
+  görünümünde kart. İlk kelime 0. saniyede.
+- Blok 2: yüz; sabah/akşam/gece üç vardiya ikonu döner.
+- Blok 3-5 (tam ekran): 15 dakikalık saat kadranı üçe bölünür; her dilim yandığında maddesi düşer:
+  "Geçen hafta · not et" / "Vardiya listesi · saatleri yaz" / "Tek öncelik · 1 tane".
+- Blok 4: Kendi Saatim masa takvimi ya da kâğıt vardiya listesi B-roll (kişisel bilgiler görünmesin).
+- Blok 6: yüz; dağılan saat parçaları.
+- Blok 7: yüz; "Kaydet · Pazar akşamı aç" kartı.
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Pazar akşamı, sakin oturma odası: sağda duvar saatinin ve masa lambasının büyük silüeti, pencerede koyu mavi gökyüzü.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. A calm living room on a Sunday evening, no people. On the right
+third, a large simple wall clock and a warm table lamp with a closed planner, upper 25-75% band. Warm lamp light from the
+right versus deep blue dusk window. Calm, high contrast simple shapes, shallow depth of field, subtle film grain. Composed
+for a presenter in front of the LEFT and CENTER, ALL key objects clustered large in the RIGHT 40%. No text, no logos,
+no people."
+
+ÇEKİM
+- Çalışma odası, gece ışık kurulumu (belgeler/Isik_3_Cozum_Semasi.png). Osmo dikey 1080p 30 fps, mikrofon 15-20 cm,
+  başta 5 sn sessizlik. İlk cümleyi kameraya bakarak, sakin ve emin söyle (videonun en önemli 2 saniyesi).
+- 4. blok için vardiya listen ya da defterinle 3 sn'lik masa B-roll'u çek (isimler/telefonlar görünmesin).
+
+###############################################################
+
+BULAŞIK MAKİNESİ TAKAN BESTECİ  (Hikâye, yaklaşık 60 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-24
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · çelişki → soru → merak]
+  İlk 2 sn:   "Ünlü bir besteci, bir mutfakta bulaşık makinesi takıyordu."
+  Soru:       "Ev sahibi onu tanıdı ve şaşkınlıkla sordu: 'Sen burada ne yapıyorsun?'"
+  Merak:      "Verdiği cevap, bence bu hikâyenin özü."
+[B · rakam yok, kimlik] "Gündüzleri tesisatçıydı, taksi şoförüydü. Bugün dünyanın en tanınan bestecilerinden biri."
+[C · alıntı] "'Ben bir sanatçıyım. Ama bazen tesisatçıyım da.' Bu cümleyi bir mutfakta, bulaşık makinesi takarken söyledi."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+KAMERAYA OKUNACAK METİN  (~132 kelime · ~60 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
+
+(5 saniye sus)
+
+1 [KAMERA] Ünlü bir besteci, bir mutfakta bulaşık makinesi takıyordu.
+           Ev sahibi onu tanıdı ve şaşkınlıkla sordu: "Sen burada ne yapıyorsun?"
+           Verdiği cevap, bence bu hikâyenin özü.
+
+2 [SES]    Adı Philip Glass. Bugün dünyanın en tanınan bestecilerinden biri.
+           Ama yıllarca gündüzleri tesisatçılık yaptı, taksi şoförlüğü yaptı.
+           Kalan saatlerde beste yaptı.
+
+3 [SES]    O gün mutfağa giren ev sahibi, tanınmış bir sanat eleştirmeniydi.
+           Glass'ı hemen tanıdı. "Ama sen bir sanatçısın" dedi.
+
+4 [KAMERA] Glass ona sakince şöyle açıkladı:
+           "Ben bir sanatçıyım. Ama bazen tesisatçıyım da."
+
+5 [SES]    Yıllar sonra bir röportajda, hayatı boyunca bir gündüz işi olacağını düşündüğünü anlattı.
+           Bu düşünce onu durdurmamıştı. Sadece iki işi birlikte taşımıştı.
+
+6 [KAMERA] Ben de dokuz yıldır vardiyalı çalışıyorum. Üç yıldır da akşamları kendi işimi yürütüyorum.
+           Gündüz işin, kim olduğunu belirlemiyor. Kalan saatlerde ne kurduğun belirliyor.
+
+7 [KAMERA] Sana da sorsalar: "Sen burada ne yapıyorsun?"
+           Cevabın ne olurdu? Yoruma yaz.
+
+(3 saniye sus)
+
+YouTube sürümü 6. blokta biter. PLAN yok; kapanış yorum sorusu.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Philip Glass (d. 1937), besteci. Uzun yıllar tesisatçılık ve taksi şoförlüğü yaptı; bunu kendisi pek çok röportajda
+  anlattı. Kaynaklar: therumpus.net "Meet Philip Glass, Plumber" (2009); kottke.org "Philip Glass: I expected to have a
+  day job for the rest of my life" (2018).
+- Mutfak anısı: SoHo'daki evinde bulaşık makinesi takarken sanat eleştirmeni Robert Hughes tarafından tanınması.
+  Hikâye pek çok kaynakta aynı anlatılıyor; tam cümlelerin sürümleri farklı. Videoda "Ben bir sanatçıyım ama bazen
+  tesisatçıyım da" anlamca aktarıldı. Eleştirmenin adı ve ülkesi videoda geçmiyor.
+- "41 yaşına kadar" detayı kaynaklarda 41-44 arası değişiyor ve işten ayrılmayı çağrıştırıyor; kullanılmadı.
+- Ülke/milliyet vurgusu yok. Kazanç ("geçimini müzikten sağladı" vb.) yok.
+- 6. blok: CLAUDE.md'deki bilgi.
+
+VİRAL PUAN
+Kanca 5 ("ünlü besteci + bulaşık makinesi" çelişkisi ilk cümlede)
+Açık döngü 5 ("verdiği cevap" 4. bloğa kadar saklı)
+Özdeşleşme 5 (gündüz işi olan herkes)
+Kaydetme / paylaşma 4 ("Ben bir sanatçıyım ama bazen tesisatçıyım da" alıntılanır, gönderilir)
+Döngü sonu 5 (son soru kancadaki "Sen burada ne yapıyorsun?"a döner)
+ORTALAMA 4.8
+İlk 2 sn kontrolü: "Ünlü bir besteci, bir mutfakta bulaşık makinesi takıyordu." → beklenmeyen ikili. ✓
+
+GÖRSEL PLAN
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "ÜNLÜ BESTECİ · BULAŞIK MAKİNESİ" (sarı), ilk kelime 0. saniyede.
+  "Sen burada ne yapıyorsun?" sorusu ekranda tırnaklı kart.
+- Blok 2: Philip Glass portresi (Wikimedia Commons, CC; gorsel-bul ile, kaynak etiketi köşede). Altında iki etiket:
+  "tesisatçı · taksi şoförü" → "besteci".
+- Blok 3: loft mutfak / bulaşık makinesi fotoğrafı (CC), anlatım kartı.
+- Blok 4: yüz; alıntı ekranda büyük: "Ben bir sanatçıyım. Ama bazen tesisatçıyım da."
+- Blok 5: gündüz/akşam ikiye bölünmüş saat kadranı.
+- Blok 6: yüz; "9 yıl vardiya · 3 yıl kendi işim".
+- Blok 7: yüz; soru kartı "Sen burada ne yapıyorsun?" tekrar (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Gece, loş bir atölye/mutfak: sağda tezgâh üstünde büyük bir anahtar takımı, solda karanlıkta bir piyano silüeti.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. A dim loft workshop at night, no people. A large grand piano
+silhouette on the right third and a workbench with big wrenches, upper 25-75% band. Warm tungsten lamp from the right
+versus cool blue window light. Moody and calm, high contrast simple shapes, shallow depth of field, subtle film grain.
+Composed for a presenter in front of the LEFT and CENTER, ALL key objects clustered large in the RIGHT 40%. No text,
+no logos, no people."
+
+ÇEKİM
+- Çalışma odası, gece ışık kurulumu (belgeler/Isik_3_Cozum_Semasi.png). Osmo dikey 1080p 30 fps, mikrofon 15-20 cm,
+  başta 5 sn sessizlik. İlk cümleyi kameraya bakarak, sakin ve emin söyle (videonun en önemli 2 saniyesi).
+- Ton: hikâye anlatır gibi; alıntıyı ("Ben bir sanatçıyım…") yavaş ve hafif gülümseyerek söyle.
+- İsim telaffuzu: "Filip Gles".

@@ -1,0 +1,92 @@
+BULAŞIK MAKİNESİ TAKAN BESTECİ  (Hikâye, yaklaşık 60 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-24
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · çelişki → soru → merak]
+  İlk 2 sn:   "Ünlü bir besteci, bir mutfakta bulaşık makinesi takıyordu."
+  Soru:       "Ev sahibi onu tanıdı ve şaşkınlıkla sordu: 'Sen burada ne yapıyorsun?'"
+  Merak:      "Verdiği cevap, bence bu hikâyenin özü."
+[B · rakam yok, kimlik] "Gündüzleri tesisatçıydı, taksi şoförüydü. Bugün dünyanın en tanınan bestecilerinden biri."
+[C · alıntı] "'Ben bir sanatçıyım. Ama bazen tesisatçıyım da.' Bu cümleyi bir mutfakta, bulaşık makinesi takarken söyledi."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+KAMERAYA OKUNACAK METİN  (~132 kelime · ~60 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
+
+(5 saniye sus)
+
+1 [KAMERA] Ünlü bir besteci, bir mutfakta bulaşık makinesi takıyordu.
+           Ev sahibi onu tanıdı ve şaşkınlıkla sordu: "Sen burada ne yapıyorsun?"
+           Verdiği cevap, bence bu hikâyenin özü.
+
+2 [SES]    Adı Philip Glass. Bugün dünyanın en tanınan bestecilerinden biri.
+           Ama yıllarca gündüzleri tesisatçılık yaptı, taksi şoförlüğü yaptı.
+           Kalan saatlerde beste yaptı.
+
+3 [SES]    O gün mutfağa giren ev sahibi, tanınmış bir sanat eleştirmeniydi.
+           Glass'ı hemen tanıdı. "Ama sen bir sanatçısın" dedi.
+
+4 [KAMERA] Glass ona sakince şöyle açıkladı:
+           "Ben bir sanatçıyım. Ama bazen tesisatçıyım da."
+
+5 [SES]    Yıllar sonra bir röportajda, hayatı boyunca bir gündüz işi olacağını düşündüğünü anlattı.
+           Bu düşünce onu durdurmamıştı. Sadece iki işi birlikte taşımıştı.
+
+6 [KAMERA] Ben de dokuz yıldır vardiyalı çalışıyorum. Üç yıldır da akşamları kendi işimi yürütüyorum.
+           Gündüz işin, kim olduğunu belirlemiyor. Kalan saatlerde ne kurduğun belirliyor.
+
+7 [KAMERA] Sana da sorsalar: "Sen burada ne yapıyorsun?"
+           Cevabın ne olurdu? Yoruma yaz.
+
+(3 saniye sus)
+
+YouTube sürümü 6. blokta biter. PLAN yok; kapanış yorum sorusu.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Philip Glass (d. 1937), besteci. Uzun yıllar tesisatçılık ve taksi şoförlüğü yaptı; bunu kendisi pek çok röportajda
+  anlattı. Kaynaklar: therumpus.net "Meet Philip Glass, Plumber" (2009); kottke.org "Philip Glass: I expected to have a
+  day job for the rest of my life" (2018).
+- Mutfak anısı: SoHo'daki evinde bulaşık makinesi takarken sanat eleştirmeni Robert Hughes tarafından tanınması.
+  Hikâye pek çok kaynakta aynı anlatılıyor; tam cümlelerin sürümleri farklı. Videoda "Ben bir sanatçıyım ama bazen
+  tesisatçıyım da" anlamca aktarıldı. Eleştirmenin adı ve ülkesi videoda geçmiyor.
+- "41 yaşına kadar" detayı kaynaklarda 41-44 arası değişiyor ve işten ayrılmayı çağrıştırıyor; kullanılmadı.
+- Ülke/milliyet vurgusu yok. Kazanç ("geçimini müzikten sağladı" vb.) yok.
+- 6. blok: CLAUDE.md'deki bilgi.
+
+VİRAL PUAN
+Kanca 5 ("ünlü besteci + bulaşık makinesi" çelişkisi ilk cümlede)
+Açık döngü 5 ("verdiği cevap" 4. bloğa kadar saklı)
+Özdeşleşme 5 (gündüz işi olan herkes)
+Kaydetme / paylaşma 4 ("Ben bir sanatçıyım ama bazen tesisatçıyım da" alıntılanır, gönderilir)
+Döngü sonu 5 (son soru kancadaki "Sen burada ne yapıyorsun?"a döner)
+ORTALAMA 4.8
+İlk 2 sn kontrolü: "Ünlü bir besteci, bir mutfakta bulaşık makinesi takıyordu." → beklenmeyen ikili. ✓
+
+GÖRSEL PLAN
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "ÜNLÜ BESTECİ · BULAŞIK MAKİNESİ" (sarı), ilk kelime 0. saniyede.
+  "Sen burada ne yapıyorsun?" sorusu ekranda tırnaklı kart.
+- Blok 2: Philip Glass portresi (Wikimedia Commons, CC; gorsel-bul ile, kaynak etiketi köşede). Altında iki etiket:
+  "tesisatçı · taksi şoförü" → "besteci".
+- Blok 3: loft mutfak / bulaşık makinesi fotoğrafı (CC), anlatım kartı.
+- Blok 4: yüz; alıntı ekranda büyük: "Ben bir sanatçıyım. Ama bazen tesisatçıyım da."
+- Blok 5: gündüz/akşam ikiye bölünmüş saat kadranı.
+- Blok 6: yüz; "9 yıl vardiya · 3 yıl kendi işim".
+- Blok 7: yüz; soru kartı "Sen burada ne yapıyorsun?" tekrar (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Gece, loş bir atölye/mutfak: sağda tezgâh üstünde büyük bir anahtar takımı, solda karanlıkta bir piyano silüeti.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. A dim loft workshop at night, no people. A large grand piano
+silhouette on the right third and a workbench with big wrenches, upper 25-75% band. Warm tungsten lamp from the right
+versus cool blue window light. Moody and calm, high contrast simple shapes, shallow depth of field, subtle film grain.
+Composed for a presenter in front of the LEFT and CENTER, ALL key objects clustered large in the RIGHT 40%. No text,
+no logos, no people."
+
+ÇEKİM
+- Çalışma odası, gece ışık kurulumu (belgeler/Isik_3_Cozum_Semasi.png). Osmo dikey 1080p 30 fps, mikrofon 15-20 cm,
+  başta 5 sn sessizlik. İlk cümleyi kameraya bakarak, sakin ve emin söyle (videonun en önemli 2 saniyesi).
+- Ton: hikâye anlatır gibi; alıntıyı ("Ben bir sanatçıyım…") yavaş ve hafif gülümseyerek söyle.
+- İsim telaffuzu: "Filip Gles".

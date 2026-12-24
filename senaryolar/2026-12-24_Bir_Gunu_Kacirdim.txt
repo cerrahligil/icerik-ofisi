@@ -1,0 +1,92 @@
+BİR GÜNÜ KAÇIRDIM, HER ŞEY BOZULDU MU?  (Soru-cevap, yaklaşık 63 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-24
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · içindeki ses → kanıt → ters köşe]
+  İlk 2 sn:   "'Bir günü kaçırdım, her şey bozuldu.'"
+  Kanıt:      "Bunu düşündüysen, bir araştırma sana başka bir şey söylüyor."
+  Ters köşe:  "Bir günü kaçırmak değil, ertesi gün ne yaptığın belirliyor."
+[B · alıntı] "'Bir kez kaçırmak kazadır. İki kez kaçırmak, yeni bir alışkanlığın başlangıcıdır.'"
+[C · rakam + açıklama] "Yeni bir alışkanlığın oturması ortalama altmış altı gün sürüyor. Ve o sürede bir günü kaçırmak sorun değil."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+KAMERAYA OKUNACAK METİN  (~138 kelime · ~63 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak.
+
+(5 saniye sus)
+
+1 [KAMERA] "Bir günü kaçırdım, her şey bozuldu."
+           Bunu düşündüysen, bir araştırma sana başka bir şey söylüyor:
+           Bir günü kaçırmak değil, ertesi gün ne yaptığın belirliyor.
+
+2 [SES]    Psikolog Phillippa Lally ve ekibi, doksan altı kişiyi on iki hafta boyunca takip etti.
+           Herkes kendine yeni bir alışkanlık seçti.
+
+3 [SES]    Alışkanlığın kendiliğinden yapılır hâle gelmesi ortalama altmış altı gün sürdü.
+           Ama kişiden kişiye çok değişti: on sekiz günden, tahminen iki yüz elli dört güne kadar.
+
+4 [SES]    Ve bizi ilgilendiren kısım:
+           Tek bir günü kaçırmak, süreci belirgin şekilde bozmadı.
+           Bozan şey, sık sık kaçırmaktı.
+
+5 [KAMERA] Yazar James Clear bunu tek cümleyle özetliyor:
+           "Bir kez kaçırmak kazadır. İki kez kaçırmak, yeni bir alışkanlığın başlangıcıdır."
+
+6 [KAMERA] Vardiyalı çalışınca bazı günler gerçekten kaçıyor.
+           Ben o günlerin ertesinde ne olursa olsun oturuyorum. Beş dakika bile olsa.
+
+7 [KAMERA] Yani bir günü kaçırdıysan her şey bozulmadı.
+           Sadece bugün, kaçırmayacağın gün. Dün kaçırdıysan yoruma "bugün" yaz.
+
+(3 saniye sus)
+
+YouTube sürümü 7. bloğun ilk iki cümlesinde biter. PLAN yok; kapanış yorum çağrısı ("bugün").
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Lally, P., van Jaarsveld, C., Potts, H. & Wardle, J. (2010). "How are habits formed: Modelling habit formation in
+  the real world." European Journal of Social Psychology 40(6), 998-1009. 96 katılımcı, 84 gün (12 hafta). Otomatikliğe
+  ulaşma ortalama 66 gün; 18 günden tahmini 254 güne kadar. UCL haberi (2009): "Tek bir fırsatı kaçırmak alışkanlık
+  oluşumunu anlamlı şekilde etkilemedi; ama çok tutarsız olanlar alışkanlık oluşturamadı."
+  BPS Research Digest: tekrarlanan kaçırmaların birikimli olumsuz etkisi oldu ("sık sık kaçırmak").
+- Lally, "66 gün"ün standart bir kural gibi kullanılmasına karşı çıkıyor; videoda "ortalama" ve geniş aralıkla verildi.
+- James Clear: "Missing once is an accident. Missing twice is the start of a new habit." (jamesclear.com, Atomic Habits).
+  Kendi Saatim takviminin Kasım sözüyle ("Asla iki kez üst üste kaçırma") aynı fikir.
+- Üniversite/ülke adı videoda geçmiyor. 6. blok kişisel; Ferhat'a uymuyorsa "beş dakika" kısmını kendine göre söyle.
+- Sağlık iddiası yok (alışkanlık araştırması; örnek davranışlar videoda verilmiyor).
+
+VİRAL PUAN
+Kanca 5 (herkesin içinden geçen "her şey bozuldu" cümlesi)
+Açık döngü 4 (araştırma ne diyor?)
+Özdeşleşme 5 (kaçırılan gün herkesin)
+Kaydetme / paylaşma 5 (Clear alıntısı + "ertesi gün" kuralı; zincir koptu diyen arkadaşa gönderilir)
+Döngü sonu 5 (son cümle "her şey bozulmadı" ile kancaya döner)
+ORTALAMA 4.8
+İlk 2 sn kontrolü: "Bir günü kaçırdım, her şey bozuldu." → izleyenin kendi cümlesi. ✓
+
+GÖRSEL PLAN
+- Kanca: İLK KAREDEN itibaren üstte büyük yazı "BİR GÜNÜ KAÇIRDIM" (sarı), altında kopuk bir halka zinciri
+  (Kendi Saatim takvimindeki halkalar). İlk kelime 0. saniyede.
+- Blok 2: "96 kişi · 12 hafta" kartı + "Lally ve ark., 2010" kaynak etiketi.
+- Blok 3: eğri grafiği: yavaşça yükselip düzleşen "otomatiklik" çizgisi; "ort. 66 gün" işareti; altta "18 → ~254 gün".
+- Blok 4: halka zincirinde tek boş halka: "sorun değil ✓"; arka arkaya boş halkalar: "sorun ✗".
+- Blok 5: yüz; alıntı kartı "Bir kez kaçırmak kazadır. İki kez kaçırmak yeni bir alışkanlığın başlangıcıdır. · James Clear".
+- Blok 6: yüz; "ertesi gün · 5 dakika" etiketi.
+- Blok 7: yüz; boş halka dolar (döngü); "Yoruma: bugün" kartı.
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Sabaha karşı, pencerede ilk ışık: sağda masada açık bir takvim/defter ve yanında yanan küçük lamba.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Early dawn in a quiet room, no people. On the right third, a large
+open wall calendar and a small warm lamp on a desk, upper 25-75% band; first pale light through the window. Warm lamp from
+the right versus soft blue dawn light. Calm, hopeful, high contrast simple shapes, shallow depth of field, subtle film grain.
+Composed for a presenter in front of the LEFT and CENTER, ALL key objects clustered large in the RIGHT 40%. No text, no
+logos, no people."
+
+ÇEKİM
+- Çalışma odası, gece ışık kurulumu (belgeler/Isik_3_Cozum_Semasi.png). Osmo dikey 1080p 30 fps, mikrofon 15-20 cm,
+  başta 5 sn sessizlik. İlk cümleyi kameraya bakarak, sakin ve emin söyle (videonun en önemli 2 saniyesi).
+- Ton: rahatlatıcı ve net; ilk cümleyi kendi içinden geçiriyormuş gibi, hafif alçak sesle.
+- İsim telaffuzu: "Filipa Leli" ve "Ceyms Klir".
