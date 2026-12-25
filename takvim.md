@@ -6,7 +6,7 @@
 | 2026-12-10 | Nike Hikâyesi (Gün 1) | **Silindi** (2026-12-11): boykot hassasiyeti. Bundan sonra marka değil konu üzerine video. Kurgu ayarları arşivde | `senaryolar/2026-12-10_Nike_Hikayesi_Metinler.txt` · proje: `projeler/nike/` |
 | 2026-12-14 | İki Ses (vardiya sonrası iki ses + 3 yöntem) | **PAYLAŞILDI** (IG, 2026-12-15) · v2: sondaki ses, kameraya bakmama anları ve altyazı konumu düzeltildi | `senaryolar/2026-12-14_Iki_Ses*` · proje: `projeler/iki_ses/` · Kamera/ses karma çekimin ilk videosu |
 | — | Gün 2 · Her gün %1 | Senaryo hazır (viral 4.6), çekim bekleniyor | `senaryolar/2026-12-10_Gun2_*` |
-| — | Gün 3 · Saatini ve yerini yaz | **Sıradaki çekim.** v3 (2026-12-19, açılış ilk 2 sn kuralına göre: "Motivasyonu beklemek işe yaramıyor olabilir.") · KAMERA/SES, ~70 sn, viral 4.8: `senaryolar/2026-12-15_Gun3_Saatini_ve_Yerini_Yaz.txt` | Paylaşma çağrısı (C), PLAN yok · eski metin: 2026-12-10_Gun3 |
+| 2026-12-25 | Gün 3 · Motivasyonu bekleme (saatini ve yerini yaz) | **KURGU HAZIR**, paylaşım bekleniyor · IG 67,8 sn, YT 63,5 sn | `projeler/gun3/` · Paylaşma çağrısı ("arkadaşına gönder"), PLAN yok · teleprompter ile ilk çekim · senaryo: `senaryolar/2026-12-15_Gun3_Saatini_ve_Yerini_Yaz.txt` |
 | — | Patron Ferhat, çalışan Ferhat | Senaryo hazır (KAMERA/SES, ~65 sn, viral 4.6): `senaryolar/2026-12-16_Patron_Ferhat_Calisan_Ferhat.txt` | Ferhat'ın gönderdiği İngilizce eğitim videosundaki fikirden, kendi cümleleriyle · orijinal video paylaşılmaz · İki Ses'in devamı gibi, arka arkaya koyma |
 | — | Bu bir eleme videosu (davet · sadece IG organik) | Senaryo hazır (KAMERA/SES, ~60 sn, viral 4.4), çekim bekleniyor | Ferhat'ın gönderdiği "ön eleme" videosundan uyarlama; kazanç/istifa/sağlık kısımları çıkarıldı · tek çağrı PLAN · YT ve reklamda kullanılmaz · iki değer videosundan sonra paylaş · `senaryolar/2026-12-23_Bu_Bir_Eleme_Videosu.txt` |
 | — | Bu bir eleme videosu · 5 dk ön eleme (dikey, YouTube liste dışı) | **Beklemede (Ferhat, 2026-12-25).** Taslak hazır; ileride 2 kişisel cümle gerekecek (neden başladı, ilk aylarda ne zorladı) | PLAN yazana ManyChat ile PDF rehber + bu videonun linki gider · bölüm bölüm çekilir · `senaryolar/2026-12-23_Bu_Bir_Eleme_Videosu_5dk.txt` |
@@ -37,7 +37,7 @@
 - Bilgisayar kurulumu: Claude masaüstü + Claude in Chrome + Remote Control klasörü "Icerik_Ofisi".
 - ManyChat PLAN kurulumu: bilgisayar bağlanınca.
 - Haftalık senaryo görevi: her perşembe ~12:00 (İstanbul), 5 senaryo. İlk teslim 2026-12-10. İkinci teslim 2026-12-17: `senaryolar/Hafta_2026-12-17.txt`. Üçüncü teslim 2026-12-24: `senaryolar/Hafta_2026-12-24.txt`.
-- **Birikme uyarısı (2026-12-24):** ~20 senaryo çekim bekliyor. Öncelik: Gün 3 v3 → 168 saat (reklam + organik PLAN) → İşini yarım bırak → Üç vardiya.
+- **Birikme uyarısı (2026-12-24):** ~20 senaryo çekim bekliyor. Öncelik: ~~Gün 3 v3~~ (çekildi) → 168 saat (reklam + organik PLAN) → İşini yarım bırak → Üç vardiya.
 - **Hatırlatma:** Reklam videosu (Haftada 168 saat, v3) hâlâ çekim bekliyor. Çekince `OFİS: reklam` + video.
 - Gün 7 "Benim hikâyem": Ferhat'ın kendi anlatımıyla yazılacak (kişisel cümleler ondan gelecek).
 
