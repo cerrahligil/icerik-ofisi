@@ -1,4 +1,4 @@
-🎯 REKLAM VİDEOSU v3: KONUŞMA METNİ (yaklaşık 40 saniye)
+🎯 REKLAM VİDEOSU v4: KONUŞMA METNİ (yaklaşık 40 saniye) · açılış ilk 2 sn kuralına göre
 ========================================================
 BU VİDEO REKLAM İÇİN. Çekip "OFİS: reklam" yazarak gönder.
 
@@ -18,11 +18,13 @@ Ezberleme. Bir kez oku, sonra kendi cümlelerinle anlat.
 ---------------------------------------------------------------
 KANCA (ilk 5 saniye)
 ---------------------------------------------------------------
-[1 - Bağlam]
-Haftada 168 saat var.
+[1 - İlk 2 sn · v4 (2026-12-25), ilk 2 saniye kuralı]
+Her hafta otuz iki saatin kayboluyor.
 
-[2 - "Ama" anı]
-Ama çoğumuz bunun sadece 45'ini işe verdiğimiz hâlde "hiç zamanım yok" diyoruz.
+[2 - Bağlam + "ama" anı]
+Haftada 168 saat var. Çoğumuz bunun sadece 45'ini işe veriyoruz.
+Ama yine de "hiç zamanım yok" diyoruz.
+(Eski açılış "Haftada 168 saat var." sadece bilgi veriyordu; merak ancak 2. cümlede geliyordu.)
 
 [3 - Ters köşe]
 Sorun zaman değil. O saatleri kimin yönettiği.

@@ -26,7 +26,7 @@
 | — | Gün 6 · 5.126 kez olmadı | Senaryo v2 hazır (konu odaklı, isim/marka yok, viral 4.8), çekim bekleniyor | Vazgeçmemek |
 | — | Mark Hughes ve Jim Rohn · Bir amaç ve doğru insan | Beklemede: v3 Ferhat'ın içine sinmedi, paylaşılmayabilir | Hikâye · `senaryolar/2026-12-10_Mark_Hughes_ve_Jim_Rohn.txt` |
 | — | İmam Gazali · İçindeki şehir | Senaryo v4 hazır (kıssadan hisse, sadece Kimya-yı Saadet alıntıları, viral 5.0, ~85 sn), çekim bekleniyor | Hikâye · Nike'a gelen boykot yorumundan sonra öneri | · RAFA KALKTI (2026-12-14), yerine "İki Ses"
-| — | Reklam: Haftada 168 saat | Senaryo hazır (v3), çekim bekleniyor | Sadece bu videoya reklam · `OFİS: reklam` |
+| — | Reklam: Haftada 168 saat | Senaryo hazır (v4, 2026-12-25: açılış "Her hafta otuz iki saatin kayboluyor." · aynı çekimden reklam + organik PLAN sürümü), çekim bekleniyor | Sadece bu videoya reklam · `OFİS: reklam` |
 
 ## Sıradaki adımlar
 - İki Ses: istatistik alındı (aşağıda). YT Shorts paylaşıldıysa not et. Kullanılan müziği `belgeler/Muzik_Gecmisi.txt`'ye yaz.
