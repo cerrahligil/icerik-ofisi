@@ -47,6 +47,7 @@ Referans: `ornek_proje/` (Kaplumbağa ve Tavşan), `belgeler/Kurgu_Stili_ve_Ceki
   ```
   eq=contrast=1.06:saturation=1.25:gamma=1.02,selectivecolor=greens=0.3 -0.18 0.22 0:cyans=0.18 -0.12 0.06 0,vibrance=intensity=0.15
   ```
+- **Temiz 1080p (2026-12-25):** renk notundan ÖNCE hafif gren temizleme `hqdn3d=2.5:2:4:4`, SONRA hafif keskinleştirme `unsharp=5:5:0.45:5:5:0` (comp.py'de varsayılan; `DN=`/`SH=` ile ayarlanır). Az ışıklı çekimde gren için. Her videoda önce/sonra karesini Ferhat'a göster; yüz plastikleşirse DN'yi düşür. 4K'ya büyütme yapılmaz.
 - **Çıktı:** libx264 crf18 yuv420p, AAC 256k, `+faststart`, 30 fps.
 
 ## İki sürüm

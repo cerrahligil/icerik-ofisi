@@ -5,7 +5,12 @@ SRC=os.environ['KAYNAK']  # ham video yolu
 OUT=sys.argv[1] if len(sys.argv)>1 else 'cikti.mp4'
 ONLY=[float(x) for x in sys.argv[2:]]
 FPS=30;W,H=1080,1920;TOT=49.87;N=round(TOT*FPS)
-G="eq=contrast=1.06:saturation=1.25:gamma=1.02,selectivecolor=greens=0.3 -0.18 0.22 0:cyans=0.18 -0.12 0.06 0,vibrance=intensity=0.15"
+# Temiz 1080p (2026-12-25, Ferhat onayladı): önce hafif gren temizleme, sonra renk, en sonda hafif keskinleştirme.
+# Gerekirse ortam değişkeniyle ayarlanır: DN="hqdn3d=..." / SH="unsharp=..." (kapatmak için "null").
+import os as _os
+DN=_os.environ.get('DN','hqdn3d=2.5:2:4:4')
+SH=_os.environ.get('SH','unsharp=5:5:0.45:5:5:0')
+G=DN+","+"eq=contrast=1.06:saturation=1.25:gamma=1.02,selectivecolor=greens=0.3 -0.18 0.22 0:cyans=0.18 -0.12 0.06 0,vibrance=intensity=0.15"+","+SH
 def cl(x,a=0.,b=1.): return max(a,min(b,x))
 def pr(t,a,b): return cl((t-a)/(b-a))
 def back(k): c=1.7; return 1+(c+1)*(k-1)**3+c*(k-1)**2
