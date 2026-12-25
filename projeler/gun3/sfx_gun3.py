@@ -4,9 +4,10 @@ SC=json.load(open('scenes.json'))
 for k in range(1,len(SC)):
     if SC[k][3]==SC[k-1][3] and SC[k][3]: continue
     put(whoosh(),SC[k][0]-.22,.16)
-for a in [8.62,25.3,44.2,66.42]: put(pop(),a,.16)
+for a in [8.62,11.8,20.86,25.3,44.2,66.42]: put(pop(),a,.16)
 for a in [14.12,14.26,14.40,15.46,17.76,22.2,24.6,26.8,41.28,41.6,42.24,45.8,46.42]: put(click(),a,.20); put(pop(500,1100),a+.02,.10)
 for i in range(7): put(click(),51.6+i*.28,.14)
+for i in range(7): put(click(),30.55+i*.16,.12)
 for i in range(16): put(click(),3.0+i*.075,.05)
 put(whoosh(.3),8.18,.22)
 for a in [32.78,35.14]: put(whoosh(.5),a,.12)

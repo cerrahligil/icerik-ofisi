@@ -12,3 +12,7 @@ Ham video (98 sn, 1080p30) ve büyük çıktılar repoda yok.
 ## Sıra
 renk.sh → edl.py → cut.py → transkript → words.json → scenes.json/tasks.json → `node gshot3.js all` (4 sayfa paralel) →
 sfx_gun3.py + mix → `comp_gun3.py` parça parça (I0/I1, 4 paralel) → concat + mix.wav.
+
+## Düzeltme (v2, Ferhat'ın geri bildirimi)
+İlk sürümde [SES] blokları 2, 4 ve 5'in bir kısmında Ferhat görünüyordu (split ve yüz). Artık üçü de tamamen `full`
+(11,66-26,46 · 29,8-48,74). Bitmiş videoda yüz taraması: [SES] 0 kare, [KAMERA] tüm kareler.

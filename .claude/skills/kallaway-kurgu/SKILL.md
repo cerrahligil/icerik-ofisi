@@ -21,6 +21,8 @@ Referans: `ornek_proje/` (Kaplumbağa ve Tavşan), `belgeler/Kurgu_Stili_ve_Ceki
 4. **Sahne planı** `scenes.json`:
    - Her satır `[başla, bitir, "split"|"face", "slayt_adi"]` biçiminde olur.
    - Konu değişince split'e geç, vurgulu cümlede face'e dön.
+   - **KAMERA/SES kuralı (zorunlu, Ferhat ile anlaşma):** Senaryodaki [SES] blokları baştan sona `full` olur: sadece grafik + ses, Ferhat hiç görünmez (split kart da olmaz). Ferhat yalnızca [KAMERA] bloklarında görünür (face ya da split). Kendi kararınla [SES] bloğuna yüz ekleme.
+   - Sahne planından önce senaryonun bloklarını kurgu zamanına çevir (`projeler/gun3/bloklar.json`), teslimden önce bitmiş videoda yüz taramasıyla doğrula: [SES] bloklarında yüz görünen kare 0 olmalı.
 5. **Slaytlar:**
    - `araclar/gfx_sablon.html` dosyasını projeye `gfx.html` olarak kopyala. `InstrumentSerif-Italic.ttf` dosyasını da yanına koy.
    - Her slayt için `render(sahne, t)` fonksiyonunu yaz.

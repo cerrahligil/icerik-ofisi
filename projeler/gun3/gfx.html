@@ -69,16 +69,19 @@ body.full .inner{transform:translateY(170px) scale(.9)}
 <div class="sl light" id="kisi"><div class="ttl">248 kişi, <i class="red">tek soru</i></div><div class="src" style="top:300px;font-size:40px">Bizi harekete geçiren ne?</div><div id="dots"></div></div>
 <div class="sl light" id="cizik"><div class="ttl" style="top:330px;font-size:64px;color:#555">Sonuç?</div><div class="ttl" style="top:510px;font-size:118px">MOTİVASYON</div><div id="strk"></div><div class="lab r" id="ck" style="left:540px;top:790px;font-size:54px">fark yaratmadı</div></div>
 <div class="sl light" id="gruplar"><div class="ttl" id="gt1">Hedef: <i>düzenli spor</i></div>
+ <div class="ic" id="g0" style="left:540px;top:680px;font-size:380px">🏃</div>
  <div class="card g" id="g1" style="left:45px;top:400px"><div class="n">1</div><div class="e">🤐</div><div class="x">Hiçbir şey<br>söylenmedi</div></div>
  <div class="card g" id="g2" style="left:385px;top:400px"><div class="n">2</div><div class="e">📣</div><div class="x">Motivasyon<br>verildi</div></div>
  <div class="card g" id="g3" style="left:725px;top:400px;background:#111"><div class="n" style="color:#FFD21F">3</div><div class="e">📣</div><div class="x" style="color:#fff">Motivasyon</div>
   <div id="g3b" style="opacity:0"><div style="font-weight:900;font-size:54px;color:#FFD21F;line-height:1">+</div><div class="pap" style="position:relative;margin:8px 30px 0;height:120px;transform:rotate(-3deg);padding-top:6px"><div class="ln"></div><div class="ln"></div></div></div></div>
+ <div class="lab y" id="g5" style="left:540px;top:1060px">= motivasyon</div>
  <div class="lab r" id="g4" style="left:540px;top:1060px">+ kâğıda tek cümle</div></div>
 <div class="sl light" id="kagit"><div class="ttl">O <i class="red">cümle</i> neydi?</div><div class="pap" id="kp" style="left:190px;top:400px;width:700px;height:600px;padding-top:110px"><div class="ln" style="height:34px;margin:34px 60px"></div><div class="ln" style="height:34px;margin:34px 120px 34px 60px"></div><div class="ln" style="height:34px;margin:34px 200px 34px 60px"></div></div><div class="ttl" id="kq" style="top:530px;font-size:300px;color:#C8161F">?</div></div>
 <div class="sl light" id="sonuc"><div class="ttl">Spor <i>yapanlar</i></div>
  <div style="position:absolute;left:0;right:0;top:360px;height:690px;border-bottom:6px solid #222"><div class="bar" id="s1" style="left:85px"></div><div class="bar" id="s2" style="left:425px"></div><div class="bar" id="s3" style="left:765px;background:#C8161F"></div></div>
  <div class="bv" id="v1" style="left:50px">%38</div><div class="bv" id="v2" style="left:390px">%35</div><div class="bv" id="v3" style="left:730px;color:#C8161F;font-size:116px">%91</div>
  <div class="bn" id="l1" style="left:45px">Hiçbir şey<br>söylenmedi</div><div class="bn" id="l2" style="left:385px">Motivasyon<br>verildi</div><div class="bn" id="l3" style="left:725px;color:#C8161F">Motivasyon<br>+ 1 cümle</div>
+ <div id="wk" style="position:absolute;left:0;right:0;top:330px;height:760px;background:#ECECEA;opacity:0"><div style="text-align:center;font-family:IS;font-style:italic;font-size:120px;color:#C8161F;margin-top:90px">sonraki hafta</div><div id="wd" style="display:flex;justify-content:center;gap:16px;margin-top:70px"></div></div>
  <div class="src" style="top:1220px">Milne, Orbell ve Sheeran, 2002 · 248 kişi</div></div>
 <div class="sl light" id="cumle"><div class="ttl">Kâğıttaki <i class="red">tek cümle</i></div>
  <div class="pap" id="cp" style="left:90px;top:380px;width:900px;height:740px;padding:50px 60px;font-weight:800;font-size:74px;line-height:1.7;color:#222;transform:rotate(-1.2deg)">Önümüzdeki hafta<br><span class="slot"><b id="f1">şu gün</b></span> <span class="slot" style="min-width:330px"><b id="f2">şu saatte</b></span><br><span class="slot" style="min-width:330px"><b id="f3">şu yerde</b></span><br><span id="f4" style="opacity:0">spor yapacağım.</span></div></div>
@@ -95,6 +98,7 @@ body.full .inner{transform:translateY(170px) scale(.9)}
 <script>
 const $=id=>document.getElementById(id);
 {let h='';for(let i=0;i<248;i++)h+='<span></span>';$('dots').innerHTML=h;}
+const D0=['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'];$('wd').innerHTML=D0.map(d=>`<div style="width:122px;height:190px;border-radius:20px;background:#fff;box-shadow:0 10px 24px rgba(0,0,0,.12);text-align:center;font-weight:900;font-size:38px;color:#444;padding-top:20px">${d}<div class="wc" style="font-size:80px;line-height:1.1;color:#C8161F">✓</div></div>`).join('');
 const D=['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'];const S=[90,90,90,270,270,null,null];
 // vardiya blokları temsili; kişisel program değil
 {let h='';D.forEach((d,i)=>{h+=`<div class="day" style="left:${58+i*138}px"><div class="d">${d}</div>`+(S[i]!==null?`<div class="sh" style="top:${S[i]}px"></div>`:'')+`<div class="me" id="m${i}" style="top:${[420,420,420,110,110,250,250][i]}px"></div></div>`});$('tk').innerHTML=h;}
@@ -110,11 +114,11 @@ function bar(n,t,a,p){const k=eo(pr(t,a,a+.55)),h=6.6*p*k;$('s'+n).style.height=
 function render(sc,t){ show(sc);
  if(sc==='kisi'){const n=248*eo(pr(t,2.95,4.2));[...$('dots').children].forEach((e,i)=>e.style.opacity=i<n?1:.12);}
  if(sc==='cizik'){$('strk').style.width=900*io(pr(t,8.2,8.5))+'px';pop('ck',t,8.62);}
- if(sc==='gruplar'){rise('g1',t,14.12,-1.5);rise('g2',t,14.26,0);rise('g3',t,14.40,1.5);
+ if(sc==='gruplar'){pop('g0',t,11.8);$('g0').style.opacity*=1-pr(t,13.75,14.05);pop('g5',t,20.86);if(t>22.1)$('g5').style.opacity=1-pr(t,22.1,22.3);rise('g1',t,14.12,-1.5);rise('g2',t,14.26,0);rise('g3',t,14.40,1.5);
   const A=[[15.46,17.7],[17.76,22.15],[22.2,99]];['g1','g2','g3'].forEach((g,i)=>{if(t>15.46){const on=t>=A[i][0]&&t<A[i][1];$(g).style.opacity=on?1:.38;}});
   $('g3b').style.opacity=pr(t,24.6,24.9);pop('g4',t,25.3);}
  if(sc==='kagit'){rise('kp',t,26.36,-2);$('kp').style.opacity=1;const k=pr(t,26.75,27.05);$('kq').style.opacity=k;$('kq').style.transform=`scale(${lerp(.5,1,back(k))}) rotate(${4*Math.sin(t*6)}deg)`;}
- if(sc==='sonuc'){bar(1,t,32.78,38);fade('l1',t,32.16);fade('l2',t,34.02);bar(2,t,35.14,35);fade('l3',t,36.24);bar(3,t,37.84,91);}
+ if(sc==='sonuc'){$('wk').style.opacity=1-pr(t,31.9,32.15);[...document.querySelectorAll('.wc')].forEach((e,i)=>e.style.opacity=pr(t,30.55+i*.16,30.65+i*.16));bar(1,t,32.78,38);fade('l1',t,32.16);fade('l2',t,34.02);bar(2,t,35.14,35);fade('l3',t,36.24);bar(3,t,37.84,91);}
  if(sc==='cumle'){[['f1',41.28],['f2',41.6],['f3',42.24]].forEach(([i,a])=>pop(i,t,a,''));fade('f4',t,42.94);}
  if(sc==='fark'){rise('h0',t,44.2);$('h0').style.opacity=t<45.2?pr(t,44.2,44.5):lerp(1,.5,pr(t,45.2,45.6));rise('h1',t,45.8,-2);rise('h2',t,46.42,2);}
  if(sc==='takvim'){for(let i=0;i<7;i++)pop('m'+i,t,51.6+i*.28,'');}
