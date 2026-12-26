@@ -101,14 +101,8 @@ logos, no people."
 - İsim telaffuzu: "Sera Bleykli".
 - Takılırsan cümleyi baştan söyle, ben keserim.
 
-REKLAM SÜRÜMÜ HAZIRLIĞI (Ferhat, 2026-12-27; bütçe ONAYLANMADI, yayından önce sorulacak)
-- Müziksiz: yalnız ses + araclar/sfx.py efektleri. Instagram kütüphanesinden müzik eklenirse video öne çıkarılamayabilir.
-- Reklamda çıkanlar: PLAN cümlesi, "Bağımsız Herbalife Distribütörü" kapanışı, fatura cümleleri (Meta: izleyenin mali durumunu
-  ima etme kuralı bu cümlede net değil, risk alınmaz), Sara Blakely adı (reklamda izinsiz isim kullanmamak için).
-- PLAN'dan sonra çekilecek 2 ek cümle:
-  [SES]    Bu gerçek bir hikâye. Bir kadın, yedi yıl boyunca kapı kapı faks makinesi sattı.
-  [KAMERA] Devamı için takip et.
-- Işık şeması: teslim/Gun4_Pazar_Sabahi_Cekim_Semasi.png
+REKLAM: Bu videoya reklam verilmeyecek (Ferhat, 2026-12-27). Yalnız organik; ek cümle çekilmez.
+Işık şeması: teslim/Gun4_Pazar_Sabahi_Cekim_Semasi.png
 
 ESKİ METİN (v2, karşılaştırma için)
 ---------------------------------------------------------------
