@@ -54,6 +54,8 @@ Referans: `ornek_proje/` (Kaplumbağa ve Tavşan), `belgeler/Kurgu_Stili_ve_Ceki
   - *Pazar sabahı (11:00-12:00 paylaşım):* perde açık, gerçek gün ışığı ana ışık, VL49 5600K düşük dolgu, renkli ışık kapalı, kadrajda çay/kahve (logosuz). Kurguda aydınlık, hafif sıcak, yumuşak kontrast, krem slayt, az SFX.
   - *Akşam paylaşımı:* perde kapalı, sıcak lamba havası (VL49 ~4000K, çubuk ışık kehribar %30-40).
   - Ferhat'a onaylatmak için aynı kareden önce/sonra gönder.
+- **Ek efektler (`araclar/sfx_paket.py`, 2026-12-27, Ferhat'ın gönderdiği 4 örnek videoya göre üretildi):** sayac, klavye, kalem, disli, onay, yukselis, derin, parilti, yumusak_vurus. Hepsi hesapla üretilir. İnternetteki "yorum yaz, DM'den göndereyim" efektleri izin belgesi olmadan kullanılmaz.
+  - Az ve yerinde: 60 sn'de aynı efekt en fazla 2-3 kez, konuşmanın altında kalacak seviyede. Kullanılmaz: kasa sesi (para çağrışımı), savaş davulu, sert bas patlaması.
 - **Kırmızı dolap önü çekimi:** G notunu kullanma (cilt yeşile kaçar). `projeler/gun3/renk.sh` + gren `hqdn3d=4:3.5:6:6` kullan. Slayt ve birleştirme için paralel sürümler: `projeler/gun3/gshot3.js`, `comp_gun3.py`.
 - **Çıktı:** libx264 crf18 yuv420p, AAC 256k, `+faststart`, 30 fps.
 

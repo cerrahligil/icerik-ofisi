@@ -68,7 +68,7 @@ Ayrıntılar için `kallaway-kurgu` skill'ine ve `belgeler/Kurgu_Stili_ve_Cekim_
 ## Depo yapısı
 - `.claude/skills/`: iş adımları (skill'ler).
 - `araclar/`: kurgu araçları.
-  - `hum_temizle.py`, `transkript.py`, `video_olc.py`, `gfx_sablon.html`, `gshot.js`, `comp.py`, `sfx.py`, `safe.py`, `commons_ara.py`.
+  - `hum_temizle.py`, `transkript.py`, `video_olc.py`, `gfx_sablon.html`, `gshot.js`, `comp.py`, `sfx.py`, `sfx_paket.py`, `safe.py`, `commons_ara.py`.
   - Kurulum: `./kurulum.sh`.
 - `belgeler/`: ofis talimatı, kurgu stili, reklam kampanyası, PLAN DM metinleri, PDF rehber.
 - `senaryolar/`: yazılan senaryolar. Her yeni senaryo buraya `YYYY-AA-GG_konu.txt` olarak eklenir.
