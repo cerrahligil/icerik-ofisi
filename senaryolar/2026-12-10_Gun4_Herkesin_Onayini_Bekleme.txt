@@ -1,4 +1,4 @@
-GÜN 4 · HERKESİN ONAYINI BEKLEME  (Konu: "Çevrem ne der?", yaklaşık 67 sn)
+GÜN 4 · HERKESİN ONAYINI BEKLEME  (Konu: "Çevrem ne der?", yaklaşık 69 sn)
 Seri: İşini Bırakmadan Başla
 Sürüm: v3 (2026-12-26): hikâye ve ana fikir v2'den aynen; açılış hızlandı, "Çevrem ne der?" sorusu eklendi, KAMERA/SES düzeni
 ===============================================================
@@ -12,7 +12,7 @@ KANCA: 3 SEÇENEK
 
 (Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun ilk iki cümlesinin yerine onu söyle.)
 
-KAMERAYA OKUNACAK METİN  (~145 kelime · ~67 sn)
+KAMERAYA OKUNACAK METİN  (~150 kelime · ~69 sn)
 ---------------------------------------------------------------
 [KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak, sen görünmeyeceksin.
 
@@ -23,18 +23,19 @@ KAMERAYA OKUNACAK METİN  (~145 kelime · ~67 sn)
 
 2 [KAMERA] Yeni bir şeye başlayacakken çoğumuzun aklına aynı soru gelir: Çevrem ne der?
 
-3 [SES]    Bu gerçek bir hikâye. Bir kadın, yedi yıl boyunca kapı kapı satış yaptı.
-           Bir gün aklına basit bir fikir geldi.
+3 [SES]    Bu gerçek bir hikâye. Sara Blakely, yedi yıl boyunca kapı kapı faks makinesi sattı.
+           Bir gün aklına yeni bir fikir geldi.
            Gündüzleri işine devam etti, akşamları bu fikir üzerinde çalıştı.
 
-4 [SES]    Ve yaklaşık bir yıl boyunca bunu en yakınlarına bile söylemedi.
-           O fikir yıllar sonra dünyaca bilinen bir işe dönüştü.
+4 [SES]    Ve bir yıl boyunca bunu ne ailesine ne de arkadaşlarına söyledi.
+           O fikir sonradan dünyaca bilinen bir markaya dönüştü.
 
 5 [KAMERA] Peki neden söylemedi?
-           Çünkü yeni bir fikir kırılgandır. İyi niyetli bir "boş ver, olmaz" bile onu durdurabilir.
+           Kendi anlatımıyla, onu sevdikleri için risk almaktan vazgeçirebilirlerdi.
+           Çünkü iyi niyetli bir "boş ver, olmaz" bile yeni bir fikri durdurabilir.
 
-6 [KAMERA] Bu, çevren kötü demek değil. Seni korumak isterler.
-           Ama henüz ortada olmayan bir şeyi, senin gördüğün gibi göremezler.
+6 [KAMERA] Bu, çevren kötü demek değil.
+           Ama henüz ortada olmayan bir şeyi, kimse senin gördüğün gibi göremez.
 
 7 [KAMERA] O yüzden önce sessizce çalış. Küçük de olsa ilk adımını at, sonra anlat.
            Onay değil, ilerleme ara.
@@ -52,7 +53,7 @@ NE DEĞİŞTİ, NE KALDI
 - Çıktı: "Nedenini sona bırakıyorum, hepimiz bunu bir kez yaşadık" (merakı "Peki neden söylemedi?" taşıyor) ve birikim cümlesi.
 - Eklendi (incelenen videodaki FİKİRDEN, cümle alınmadı): ilk karede konu yazısı ve "Çevrem ne der?" sorusu.
 - Bilerek alınmadı: çevreyi suçlayan dil, fatura baskısı, "rahat yaşam" vaadi.
-- "Bir kadın düşün" yerine "Bu gerçek bir hikâye": uydurma örnek sanılmasın.
+- "Bir kadın düşün" yerine "Bu gerçek bir hikâye. Sara Blakely...": kişinin adı, faks makinesi ve söylememe nedeni eklendi (Ferhat, 2026-12-26). Marka adı yok.
 - "Sakla" yerine "ilk adımını at, sonra anlat": yakınlardan gizli iş yapmayı öğütlüyor gibi anlaşılmasın.
 
 VİRAL PUAN
@@ -67,8 +68,8 @@ ORTALAMA 4.8
 GÖRSEL PLAN (logo yok, kişi fotoğrafı yok)
 - Kanca: İLK KAREDEN itibaren büyük yazı "ÇEVREM NE DER?" (sarı kutu), yüzü ve altyazıyı kapatmadan. Söz ile yazı aynı anda okunur.
 - Blok 2: yüz; yanda beliren konuşma balonları "boş iş", "olmaz", "ne gerek var?".
-- Blok 3 (tam grafik): üstte "GERÇEK HİKÂYE" etiketi, isimsiz siluet, "7 YIL · kapı kapı satış"; sonra gündüz satış çantası / akşam masa lambası ve defter.
-- Blok 4 (tam grafik): kilitli defter, 12 aylık şerit tek tek dolar "1 YIL · kimseye söylemedi"; ampul yanar.
+- Blok 3 (tam grafik): üstte "GERÇEK HİKÂYE" etiketi, "SARA BLAKELY" yazısı ve siluet, "7 YIL · kapı kapı faks makinesi"; sonra gündüz satış çantası / akşam masa lambası ve defter.
+- Blok 4 (tam grafik): kilitli defter, 12 aylık şerit tek tek dolar "1 YIL · ailesine ve arkadaşlarına söylemedi"; ampul yanar.
 - Blok 5: yüz; "boş ver, olmaz" balonu kırmızıyla çizilir.
 - Blok 6: yüz; bölünmüş kart: "onların gördüğü" boş kâğıt / "senin gördüğün" çizilmiş taslak.
 - Blok 7: yüz; not kartında büyük "Onay değil, ilerleme ara" (kaydetme anı).
@@ -76,10 +77,10 @@ GÖRSEL PLAN (logo yok, kişi fotoğrafı yok)
 - Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
 
 BİLGİ KONTROLÜ (videoda geçmez)
-- Hikâyenin kaynağı (videoda isim geçmez): Sara Blakely. Yedi yıl kapı kapı faks makinesi sattı; gündüz işini sürdürürken
+- Hikâyenin kaynağı: Sara Blakely (videoda adı geçer). Yedi yıl kapı kapı faks makinesi sattı; gündüz işini sürdürürken
   geceleri fikri üzerinde çalıştı (Entrepreneur). Fikrini arkadaşlarından ve ailesinden bir yıl sakladığını kendisi yazdı;
   nedeni: sevgiden dolayı onu risk almaktan alıkoyabilirlerdi (CNBC Make It, 6 Şubat 2020). 2026-12-26'da yeniden arandı.
-- Gerçek hikâye olduğu söylenir ama kişi ve marka adı videoda, yazılarda ve açıklamada kullanılmaz (Ferhat, 2026-12-26; kural: video marka değil konu üzerine; 2026-12-11).
+- Kişinin adı kullanılır; MARKA ADI (Spanx) videoda, ekran yazılarında, açıklamada ve etiketlerde kullanılmaz, logo ve ürün gösterilmez (Ferhat, 2026-12-26).
 - Para tutarı, kazanç, istifa ve sağlık bilgisi yok.
 
 TV SAHNESİ ÖNERİSİ
@@ -94,6 +95,7 @@ logos, no people."
 - 1080p 30 fps, dikey. Mikrofon 15-20 cm. Başta 5 sn sessizlik. Işık önden; klima, vantilatör ve kombi kapalı.
 - İlk cümleyi kameraya bakarak, sakin ve net söyle. 2-3 kez çek, en iyisini ben seçerim.
 - 6. blokta ton yumuşak: çevreyi eleştirmiyorsun, onları anlıyorsun.
+- İsim telaffuzu: "Sera Bleykli".
 - Takılırsan cümleyi baştan söyle, ben keserim.
 
 ESKİ METİN (v2, karşılaştırma için)
