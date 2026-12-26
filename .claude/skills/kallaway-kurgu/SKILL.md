@@ -50,8 +50,9 @@ Referans: `ornek_proje/` (Kaplumbağa ve Tavşan), `belgeler/Kurgu_Stili_ve_Ceki
   eq=contrast=1.06:saturation=1.25:gamma=1.02,selectivecolor=greens=0.3 -0.18 0.22 0:cyans=0.18 -0.12 0.06 0,vibrance=intensity=0.15
   ```
 - **Temiz 1080p (2026-12-25):** renk notundan ÖNCE hafif gren temizleme `hqdn3d=2.5:2:4:4`, SONRA hafif keskinleştirme `unsharp=5:5:0.45:5:5:0` (comp.py'de varsayılan; `DN=`/`SH=` ile ayarlanır). Az ışıklı çekimde gren için. Her videoda önce/sonra karesini Ferhat'a göster; yüz plastikleşirse DN'yi düşür. 4K'ya büyütme yapılmaz.
-- **Renk havası videoya göre değişir (Ferhat, 2026-12-27; Barış Özcan'ı örnek gösterdi):** her video aynı renkte olmasın. Konuya, paylaşım gününe ve saatine göre bir hava seç, ışık tarifini çekimden ÖNCE ver, kurguda aynı yönde tamamla. Cilt rengi her havada doğal kalır; yazı stili ve altyazı aynı kalır (hesap tanınsın).
-  - *Pazar akşamı / sakin:* sıcak kehribar, düşük doygunluk, yumuşak kontrast, krem slayt zemini, sakin müzik, az SFX.
+- **Işık, izleyicinin izlediği anla aynı olur (Ferhat, 2026-12-27; Barış Özcan'ı örnek gösterdi):** amaç, videonun izlendiği saatteki ortam ile Ferhat'ın arka planının uyuşması ve izleyicinin videoda kalması. Önce PAYLAŞIM saatini öğren, ışık ve arka plan tarifini çekimden ÖNCE ona göre ver, kurguda aynı yönde tamamla. Paylaşım saati değişirse tarifi de değiştir. Cilt doğal kalır; yazı stili ve altyazı aynı kalır (hesap tanınsın).
+  - *Pazar sabahı (11:00-12:00 paylaşım):* perde açık, gerçek gün ışığı ana ışık, VL49 5600K düşük dolgu, renkli ışık kapalı, kadrajda çay/kahve (logosuz). Kurguda aydınlık, hafif sıcak, yumuşak kontrast, krem slayt, az SFX.
+  - *Akşam paylaşımı:* perde kapalı, sıcak lamba havası (VL49 ~4000K, çubuk ışık kehribar %30-40).
   - Ferhat'a onaylatmak için aynı kareden önce/sonra gönder.
 - **Kırmızı dolap önü çekimi:** G notunu kullanma (cilt yeşile kaçar). `projeler/gun3/renk.sh` + gren `hqdn3d=4:3.5:6:6` kullan. Slayt ve birleştirme için paralel sürümler: `projeler/gun3/gshot3.js`, `comp_gun3.py`.
 - **Çıktı:** libx264 crf18 yuv420p, AAC 256k, `+faststart`, 30 fps.
