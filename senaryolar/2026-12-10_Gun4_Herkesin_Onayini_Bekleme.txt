@@ -1,4 +1,4 @@
-GÜN 4 · HERKESİN ONAYINI BEKLEME  (Konu: "Çevrem ne der?", yaklaşık 66 sn)
+GÜN 4 · HERKESİN ONAYINI BEKLEME  (Konu: "Çevrem ne der?", yaklaşık 67 sn)
 Seri: İşini Bırakmadan Başla
 Sürüm: v3 (2026-12-26): hikâye ve ana fikir v2'den aynen; açılış hızlandı, "Çevrem ne der?" sorusu eklendi, KAMERA/SES düzeni
 ===============================================================
@@ -12,7 +12,7 @@ KANCA: 3 SEÇENEK
 
 (Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun ilk iki cümlesinin yerine onu söyle.)
 
-KAMERAYA OKUNACAK METİN  (~142 kelime · ~66 sn)
+KAMERAYA OKUNACAK METİN  (~145 kelime · ~67 sn)
 ---------------------------------------------------------------
 [KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak, sen görünmeyeceksin.
 
@@ -23,7 +23,7 @@ KAMERAYA OKUNACAK METİN  (~142 kelime · ~66 sn)
 
 2 [KAMERA] Yeni bir şeye başlayacakken çoğumuzun aklına aynı soru gelir: Çevrem ne der?
 
-3 [SES]    Bir kadın düşün. Yedi yıl boyunca kapı kapı satış yaptı.
+3 [SES]    Bu gerçek bir hikâye. Bir kadın, yedi yıl boyunca kapı kapı satış yaptı.
            Bir gün aklına basit bir fikir geldi.
            Gündüzleri işine devam etti, akşamları bu fikir üzerinde çalıştı.
 
@@ -52,6 +52,7 @@ NE DEĞİŞTİ, NE KALDI
 - Çıktı: "Nedenini sona bırakıyorum, hepimiz bunu bir kez yaşadık" (merakı "Peki neden söylemedi?" taşıyor) ve birikim cümlesi.
 - Eklendi (incelenen videodaki FİKİRDEN, cümle alınmadı): ilk karede konu yazısı ve "Çevrem ne der?" sorusu.
 - Bilerek alınmadı: çevreyi suçlayan dil, fatura baskısı, "rahat yaşam" vaadi.
+- "Bir kadın düşün" yerine "Bu gerçek bir hikâye": uydurma örnek sanılmasın.
 - "Sakla" yerine "ilk adımını at, sonra anlat": yakınlardan gizli iş yapmayı öğütlüyor gibi anlaşılmasın.
 
 VİRAL PUAN
@@ -66,7 +67,7 @@ ORTALAMA 4.8
 GÖRSEL PLAN (logo yok, kişi fotoğrafı yok)
 - Kanca: İLK KAREDEN itibaren büyük yazı "ÇEVREM NE DER?" (sarı kutu), yüzü ve altyazıyı kapatmadan. Söz ile yazı aynı anda okunur.
 - Blok 2: yüz; yanda beliren konuşma balonları "boş iş", "olmaz", "ne gerek var?".
-- Blok 3 (tam grafik): isimsiz siluet, "7 YIL · kapı kapı satış"; sonra gündüz satış çantası / akşam masa lambası ve defter.
+- Blok 3 (tam grafik): üstte "GERÇEK HİKÂYE" etiketi, isimsiz siluet, "7 YIL · kapı kapı satış"; sonra gündüz satış çantası / akşam masa lambası ve defter.
 - Blok 4 (tam grafik): kilitli defter, 12 aylık şerit tek tek dolar "1 YIL · kimseye söylemedi"; ampul yanar.
 - Blok 5: yüz; "boş ver, olmaz" balonu kırmızıyla çizilir.
 - Blok 6: yüz; bölünmüş kart: "onların gördüğü" boş kâğıt / "senin gördüğün" çizilmiş taslak.
@@ -78,7 +79,7 @@ BİLGİ KONTROLÜ (videoda geçmez)
 - Hikâyenin kaynağı (videoda isim geçmez): Sara Blakely. Yedi yıl kapı kapı faks makinesi sattı; gündüz işini sürdürürken
   geceleri fikri üzerinde çalıştı (Entrepreneur). Fikrini arkadaşlarından ve ailesinden bir yıl sakladığını kendisi yazdı;
   nedeni: sevgiden dolayı onu risk almaktan alıkoyabilirlerdi (CNBC Make It, 6 Şubat 2020). 2026-12-26'da yeniden arandı.
-- Kişi ve marka adı bilerek kullanılmıyor (kural: video marka değil konu üzerine; 2026-12-11).
+- Gerçek hikâye olduğu söylenir ama kişi ve marka adı videoda, yazılarda ve açıklamada kullanılmaz (Ferhat, 2026-12-26; kural: video marka değil konu üzerine; 2026-12-11).
 - Para tutarı, kazanç, istifa ve sağlık bilgisi yok.
 
 TV SAHNESİ ÖNERİSİ
