@@ -1,4 +1,4 @@
-GÜN 4 · HERKESİN ONAYINI BEKLEME  (Konu: "Çevrem ne der?", yaklaşık 70 sn)
+GÜN 4 · HERKESİN ONAYINI BEKLEME  (Konu: "Çevrem ne der?", yaklaşık 60 sn)
 Seri: İşini Bırakmadan Başla
 Sürüm: v3 (2026-12-26): hikâye ve ana fikir v2'den aynen; açılış hızlandı, "Çevrem ne der?" sorusu eklendi, KAMERA/SES düzeni
 ===============================================================
@@ -12,7 +12,7 @@ KANCA: 3 SEÇENEK
 
 (Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun ilk iki cümlesinin yerine onu söyle.)
 
-KAMERAYA OKUNACAK METİN  (~151 kelime · ~70 sn)
+KAMERAYA OKUNACAK METİN  (~130 kelime · ~60 sn)
 ---------------------------------------------------------------
 [KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak, sen görünmeyeceksin.
 
@@ -24,23 +24,21 @@ KAMERAYA OKUNACAK METİN  (~151 kelime · ~70 sn)
 2 [KAMERA] Yeni bir şeye başlayacakken çoğumuzun aklına aynı soru gelir: Çevrem ne der?
 
 3 [SES]    Bu gerçek bir hikâye. Sara Blakely, yedi yıl boyunca kapı kapı faks makinesi sattı.
-           Bir gün aklına yeni bir fikir geldi.
-           Gündüzleri işine devam etti, akşamları bu fikir üzerinde çalıştı.
+           Aklına bir fikir geldi. Gündüzleri işine gitti, akşamları bu fikir üzerinde çalıştı.
 
 4 [SES]    Ve bir yıl boyunca bunu ne ailesine ne de arkadaşlarına söyledi.
            O fikir sonradan dünyaca bilinen bir markaya dönüştü.
 
 5 [KAMERA] Peki neden söylemedi?
-           Kendi anlatımıyla, onu sevdikleri için risk almaktan vazgeçirebilirlerdi.
-           Çünkü iyi niyetli bir "boş ver, olmaz" bile yeni bir fikri durdurabilir.
+           Çünkü onu sevdikleri için, "boş ver, olmaz" deyip vazgeçirebilirlerdi.
 
 6 [KAMERA] Bu, çevren kötü demek değil.
            Ama ay sonunda faturaları onlar değil, sen ödüyorsun. Karar da senin olmalı.
 
-7 [KAMERA] O yüzden önce sessizce çalış. Küçük de olsa ilk adımını at, sonra anlat.
+7 [KAMERA] Önce sessizce çalış. İlk adımını at, sonra anlat.
            Onay değil, ilerleme ara.
 
-8 [KAMERA] Çünkü "Çevrem ne der?" sorusunun en iyi cevabı, atılmış bir ilk adımdır.
+8 [KAMERA] "Çevrem ne der?" sorusunun en iyi cevabı, atılmış bir ilk adımdır.
 
 (1 saniye sus)
 9 [KAMERA] Ücretsiz başlangıç rehberi için yoruma PLAN yaz.   [sadece Instagram; YouTube sürümünde kesilir]
@@ -51,6 +49,7 @@ NE DEĞİŞTİ, NE KALDI
 - Kaldı: hikâyenin tamamı, "fikri öldürmenin en kolay yolu", "boş ver, olmaz", "Onay değil, ilerleme ara".
 - Kısaldı: v2'nin ilk cümlesi tek başına ~4,5 sn sürüyordu; yerine ~2 sn'lik cümle geldi.
 - Çıktı: "Nedenini sona bırakıyorum, hepimiz bunu bir kez yaşadık" (merakı "Peki neden söylemedi?" taşıyor) ve birikim cümlesi.
+- 70 sn'den 60 sn'ye indi (Ferhat, 2026-12-26): tekrar eden cümleler birleşti, hikâye ve fatura bölümü kaldı.
 - Eklendi (incelenen videodaki FİKİRDEN, cümle alınmadı): ilk karede konu yazısı, "Çevrem ne der?" sorusu ve fatura düşüncesi (6. blok, yumuşatılmış; Ferhat istedi).
 - Bilerek alınmadı: çevreyi suçlayan dil, "rahat yaşam" vaadi.
 - "Bir kadın düşün" yerine "Bu gerçek bir hikâye. Sara Blakely...": kişinin adı, faks makinesi ve söylememe nedeni eklendi (Ferhat, 2026-12-26). Marka adı yok.
