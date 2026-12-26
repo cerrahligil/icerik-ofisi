@@ -1,4 +1,4 @@
-GÜN 4 · HERKESİN ONAYINI BEKLEME  (Konu: "Çevrem ne der?", yaklaşık 69 sn)
+GÜN 4 · HERKESİN ONAYINI BEKLEME  (Konu: "Çevrem ne der?", yaklaşık 70 sn)
 Seri: İşini Bırakmadan Başla
 Sürüm: v3 (2026-12-26): hikâye ve ana fikir v2'den aynen; açılış hızlandı, "Çevrem ne der?" sorusu eklendi, KAMERA/SES düzeni
 ===============================================================
@@ -12,7 +12,7 @@ KANCA: 3 SEÇENEK
 
 (Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun ilk iki cümlesinin yerine onu söyle.)
 
-KAMERAYA OKUNACAK METİN  (~150 kelime · ~69 sn)
+KAMERAYA OKUNACAK METİN  (~151 kelime · ~70 sn)
 ---------------------------------------------------------------
 [KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak, sen görünmeyeceksin.
 
@@ -35,7 +35,7 @@ KAMERAYA OKUNACAK METİN  (~150 kelime · ~69 sn)
            Çünkü iyi niyetli bir "boş ver, olmaz" bile yeni bir fikri durdurabilir.
 
 6 [KAMERA] Bu, çevren kötü demek değil.
-           Ama henüz ortada olmayan bir şeyi, kimse senin gördüğün gibi göremez.
+           Ama ay sonunda faturaları onlar değil, sen ödüyorsun. Karar da senin olmalı.
 
 7 [KAMERA] O yüzden önce sessizce çalış. Küçük de olsa ilk adımını at, sonra anlat.
            Onay değil, ilerleme ara.
@@ -51,8 +51,8 @@ NE DEĞİŞTİ, NE KALDI
 - Kaldı: hikâyenin tamamı, "fikri öldürmenin en kolay yolu", "boş ver, olmaz", "Onay değil, ilerleme ara".
 - Kısaldı: v2'nin ilk cümlesi tek başına ~4,5 sn sürüyordu; yerine ~2 sn'lik cümle geldi.
 - Çıktı: "Nedenini sona bırakıyorum, hepimiz bunu bir kez yaşadık" (merakı "Peki neden söylemedi?" taşıyor) ve birikim cümlesi.
-- Eklendi (incelenen videodaki FİKİRDEN, cümle alınmadı): ilk karede konu yazısı ve "Çevrem ne der?" sorusu.
-- Bilerek alınmadı: çevreyi suçlayan dil, fatura baskısı, "rahat yaşam" vaadi.
+- Eklendi (incelenen videodaki FİKİRDEN, cümle alınmadı): ilk karede konu yazısı, "Çevrem ne der?" sorusu ve fatura düşüncesi (6. blok, yumuşatılmış; Ferhat istedi).
+- Bilerek alınmadı: çevreyi suçlayan dil, "rahat yaşam" vaadi.
 - "Bir kadın düşün" yerine "Bu gerçek bir hikâye. Sara Blakely...": kişinin adı, faks makinesi ve söylememe nedeni eklendi (Ferhat, 2026-12-26). Marka adı yok.
 - "Sakla" yerine "ilk adımını at, sonra anlat": yakınlardan gizli iş yapmayı öğütlüyor gibi anlaşılmasın.
 
@@ -71,7 +71,7 @@ GÖRSEL PLAN (logo yok, kişi fotoğrafı yok)
 - Blok 3 (tam grafik): üstte "GERÇEK HİKÂYE" etiketi, "SARA BLAKELY" yazısı ve siluet, "7 YIL · kapı kapı faks makinesi"; sonra gündüz satış çantası / akşam masa lambası ve defter.
 - Blok 4 (tam grafik): kilitli defter, 12 aylık şerit tek tek dolar "1 YIL · ailesine ve arkadaşlarına söylemedi"; ampul yanar.
 - Blok 5: yüz; "boş ver, olmaz" balonu kırmızıyla çizilir.
-- Blok 6: yüz; bölünmüş kart: "onların gördüğü" boş kâğıt / "senin gördüğün" çizilmiş taslak.
+- Blok 6: yüz; fatura kartı (kurum adı, tutar ve logo yok) "ödeyen: sen", yanına "karar: senin" gelir.
 - Blok 7: yüz; not kartında büyük "Onay değil, ilerleme ara" (kaydetme anı).
 - Blok 8: yüz; "ÇEVREM NE DER?" yazısı geri gelir, altına "1. adım ✓" damgası (döngü).
 - Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
