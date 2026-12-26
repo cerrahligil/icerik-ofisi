@@ -16,6 +16,7 @@ Bu depo Ferhat'ın kişisel marka içerik ofisidir. Claude burada planlamacı, s
 | `OFİS: <konu>` | Verilen konuda senaryo yaz. |
 | `OFİS: hafta` | Haftanın 5 senaryosunu yaz. |
 | `OFİS: reklam` + video | Reklam videosunu kurgula (40 ve 20 sn sürümleri), reklam metinlerini hazırla. Bilgisayar bağlıysa kampanyayı `reklam-kur` ile limit içinde kur. |
+| `ANALİZ` + video | Videoyu incele, trend durumunu ayrı bölümde araştır (`video-analiz`). Kurgu yapılmaz. |
 | `DUR` | Tüm aktif reklamları duraklat. Paylaşım planlarına dokunma. |
 
 **Her senaryo viral potansiyelli olmalı.** Kurallar `senaryo-yaz` skill'inde:
@@ -67,7 +68,7 @@ Ayrıntılar için `kallaway-kurgu` skill'ine ve `belgeler/Kurgu_Stili_ve_Cekim_
 ## Depo yapısı
 - `.claude/skills/`: iş adımları (skill'ler).
 - `araclar/`: kurgu araçları.
-  - `hum_temizle.py`, `transkript.py`, `gfx_sablon.html`, `gshot.js`, `comp.py`, `sfx.py`, `safe.py`, `commons_ara.py`.
+  - `hum_temizle.py`, `transkript.py`, `video_olc.py`, `gfx_sablon.html`, `gshot.js`, `comp.py`, `sfx.py`, `safe.py`, `commons_ara.py`.
   - Kurulum: `./kurulum.sh`.
 - `belgeler/`: ofis talimatı, kurgu stili, reklam kampanyası, PLAN DM metinleri, PDF rehber.
 - `senaryolar/`: yazılan senaryolar. Her yeni senaryo buraya `YYYY-AA-GG_konu.txt` olarak eklenir.
