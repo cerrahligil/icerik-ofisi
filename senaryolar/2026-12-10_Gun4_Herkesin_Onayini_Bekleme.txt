@@ -1,20 +1,102 @@
-GÜN 4 · HERKESIN ONAYINI BEKLEME  (Konu: fikrini korumak, yaklaşık 45 sn)
+GÜN 4 · HERKESİN ONAYINI BEKLEME  (Konu: "Çevrem ne der?", yaklaşık 66 sn)
 Seri: İşini Bırakmadan Başla
-Sürüm: v2 (konu odaklı; kişi ve marka adı yok)
+Sürüm: v3 (2026-12-26): hikâye ve ana fikir v2'den aynen; açılış hızlandı, "Çevrem ne der?" sorusu eklendi, KAMERA/SES düzeni
 ===============================================================
 
 KANCA: 3 SEÇENEK
----------------------------------------------------------------
-[A - ÖNERİLEN] Yanlış inanç: "Bir fikri öldürmenin en kolay yolu, onu çok erken herkese anlatmaktır."
-[B] Çelişki: "Gündüzleri kapı kapı satış yapıyordu. Akşamları kimseye söylemeden kendi fikri üzerinde çalışıyordu."
-[C] Doğrudan sen: "Fikrini anlattığın herkes "boş iş" diyorsa, bu videoyu sonuna kadar izle."
+[A - ÖNERİLEN · çelişki → neden]
+  İlk 2 sn:   "Fikrini hemen herkese anlatma."
+  Neden:      "Bir fikri öldürmenin en kolay yolu, onu çok erken anlatmaktır."
+[B · v2'nin açılışı] "Bir fikri öldürmenin en kolay yolu, onu çok erken herkese anlatmaktır."
+[C · içindeki ses] "'Çevrem ne der?' Bu soru, başlamadan bitirdiğin kaç işe mal oldu?"
 
-(Metin A ile başlıyor. B veya C'yi seçersen, metindeki ilk cümlenin yerine onu söyle.)
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun ilk iki cümlesinin yerine onu söyle.)
 
-KAMERAYA OKUNACAK METİN
+KAMERAYA OKUNACAK METİN  (~142 kelime · ~66 sn)
 ---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak, sen görünmeyeceksin.
+
 (5 saniye sus)
 
+1 [KAMERA] Fikrini hemen herkese anlatma.
+           Bir fikri öldürmenin en kolay yolu, onu çok erken anlatmaktır.
+
+2 [KAMERA] Yeni bir şeye başlayacakken çoğumuzun aklına aynı soru gelir: Çevrem ne der?
+
+3 [SES]    Bir kadın düşün. Yedi yıl boyunca kapı kapı satış yaptı.
+           Bir gün aklına basit bir fikir geldi.
+           Gündüzleri işine devam etti, akşamları bu fikir üzerinde çalıştı.
+
+4 [SES]    Ve yaklaşık bir yıl boyunca bunu en yakınlarına bile söylemedi.
+           O fikir yıllar sonra dünyaca bilinen bir işe dönüştü.
+
+5 [KAMERA] Peki neden söylemedi?
+           Çünkü yeni bir fikir kırılgandır. İyi niyetli bir "boş ver, olmaz" bile onu durdurabilir.
+
+6 [KAMERA] Bu, çevren kötü demek değil. Seni korumak isterler.
+           Ama henüz ortada olmayan bir şeyi, senin gördüğün gibi göremezler.
+
+7 [KAMERA] O yüzden önce sessizce çalış. Küçük de olsa ilk adımını at, sonra anlat.
+           Onay değil, ilerleme ara.
+
+8 [KAMERA] Çünkü "Çevrem ne der?" sorusunun en iyi cevabı, atılmış bir ilk adımdır.
+
+(1 saniye sus)
+9 [KAMERA] Ücretsiz başlangıç rehberi için yoruma PLAN yaz.   [sadece Instagram; YouTube sürümünde kesilir]
+
+(3 saniye sus)
+
+NE DEĞİŞTİ, NE KALDI
+- Kaldı: hikâyenin tamamı, "fikri öldürmenin en kolay yolu", "boş ver, olmaz", "Onay değil, ilerleme ara".
+- Kısaldı: v2'nin ilk cümlesi tek başına ~4,5 sn sürüyordu; yerine ~2 sn'lik cümle geldi.
+- Çıktı: "Nedenini sona bırakıyorum, hepimiz bunu bir kez yaşadık" (merakı "Peki neden söylemedi?" taşıyor) ve birikim cümlesi.
+- Eklendi (incelenen videodaki FİKİRDEN, cümle alınmadı): ilk karede konu yazısı ve "Çevrem ne der?" sorusu.
+- Bilerek alınmadı: çevreyi suçlayan dil, fatura baskısı, "rahat yaşam" vaadi.
+- "Sakla" yerine "ilk adımını at, sonra anlat": yakınlardan gizli iş yapmayı öğütlüyor gibi anlaşılmasın.
+
+VİRAL PUAN
+Kanca 5 ("Fikrini hemen herkese anlatma": alışılmışın tersi)
+Merak / açık döngü 4 (neden söylemedi?)
+Özdeşleşme 5 ("Çevrem ne der?" herkesin içinden geçer)
+Kaydetme / paylaşma 5 ("Onay değil, ilerleme ara" + son cümle)
+Döngü sonu 5 (son cümle ilk karedeki soruyu cevaplar)
+ORTALAMA 4.8
+İlk 2 sn kontrolü: "Fikrini hemen herkese anlatma." → "Neden?" dedirtiyor. ✓
+
+GÖRSEL PLAN (logo yok, kişi fotoğrafı yok)
+- Kanca: İLK KAREDEN itibaren büyük yazı "ÇEVREM NE DER?" (sarı kutu), yüzü ve altyazıyı kapatmadan. Söz ile yazı aynı anda okunur.
+- Blok 2: yüz; yanda beliren konuşma balonları "boş iş", "olmaz", "ne gerek var?".
+- Blok 3 (tam grafik): isimsiz siluet, "7 YIL · kapı kapı satış"; sonra gündüz satış çantası / akşam masa lambası ve defter.
+- Blok 4 (tam grafik): kilitli defter, 12 aylık şerit tek tek dolar "1 YIL · kimseye söylemedi"; ampul yanar.
+- Blok 5: yüz; "boş ver, olmaz" balonu kırmızıyla çizilir.
+- Blok 6: yüz; bölünmüş kart: "onların gördüğü" boş kâğıt / "senin gördüğün" çizilmiş taslak.
+- Blok 7: yüz; not kartında büyük "Onay değil, ilerleme ara" (kaydetme anı).
+- Blok 8: yüz; "ÇEVREM NE DER?" yazısı geri gelir, altına "1. adım ✓" damgası (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Hikâyenin kaynağı (videoda isim geçmez): Sara Blakely. Yedi yıl kapı kapı faks makinesi sattı; gündüz işini sürdürürken
+  geceleri fikri üzerinde çalıştı (Entrepreneur). Fikrini arkadaşlarından ve ailesinden bir yıl sakladığını kendisi yazdı;
+  nedeni: sevgiden dolayı onu risk almaktan alıkoyabilirlerdi (CNBC Make It, 6 Şubat 2020). 2026-12-26'da yeniden arandı.
+- Kişi ve marka adı bilerek kullanılmıyor (kural: video marka değil konu üzerine; 2026-12-11).
+- Para tutarı, kazanç, istifa ve sağlık bilgisi yok.
+
+TV SAHNESİ ÖNERİSİ
+Gece, sağda masa lambasının aydınlattığı kapalı bir defter; arkada penceresinde ışık yanan tek bir ev.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Quiet night room, no people. On the right third, a large closed
+notebook under a warm desk lamp, upper 25-75% band; through the window, dark houses with a single lit window. Warm lamp from
+the right versus soft blue night light. Calm, intimate, high contrast simple shapes, shallow depth of field, subtle film grain.
+Composed for a presenter in front of the LEFT and CENTER, ALL key objects clustered large in the RIGHT 40%. No text, no
+logos, no people."
+
+ÇEKİM
+- 1080p 30 fps, dikey. Mikrofon 15-20 cm. Başta 5 sn sessizlik. Işık önden; klima, vantilatör ve kombi kapalı.
+- İlk cümleyi kameraya bakarak, sakin ve net söyle. 2-3 kez çek, en iyisini ben seçerim.
+- 6. blokta ton yumuşak: çevreyi eleştirmiyorsun, onları anlıyorsun.
+- Takılırsan cümleyi baştan söyle, ben keserim.
+
+ESKİ METİN (v2, karşılaştırma için)
+---------------------------------------------------------------
 Bir fikri öldürmenin en kolay yolu, onu çok erken herkese anlatmaktır.
 Nedenini sona bırakıyorum, çünkü bence hepimiz bunu bir kez yaşadık.
 
@@ -33,42 +115,3 @@ Sen de bir şeye başlıyorsan, herkese anlatmak zorunda değilsin.
 
 (1 saniye sus)
 Ücretsiz başlangıç rehberi için yoruma PLAN yaz.   [sadece Instagram; YouTube sürümünde kesilir]
-
-(3 saniye sus)
-
-Tahmini süre: ~105 kelime, yaklaşık 45-50 sn.
-
-VİRAL PUAN
----------------------------------------------------------------
-Kanca gücü             5  ("fikri öldürmenin en kolay yolu" yanlış inancı yıkıyor)
-Merak / açık döngü     5  ("nedenini sona bırakıyorum")
-Özdeşleşme             5  ("boş ver, olmaz" sözünü duyan herkes)
-Kaydetme / paylaşma    5  ("Onay değil, ilerleme ara" alıntılanır)
-Döngü sonu             5  (son cümle kancadaki "herkese anlatmak"a döner)
-ORTALAMA               5.0
-
-GÖRSEL PLAN (logo yok, kişi fotoğrafı yok)
----------------------------------------------------------------
-- Kanca: söndürülen bir ampul ikonu + "ÇOK ERKEN" etiketi.
-- "Bir kadın düşün": isimsiz siluet kartı, "7 YIL · kapı kapı satış" etiketi.
-- "Gündüz / Akşam" bölünmüş ekran: gündüz satış çantası, akşam masa lambası ve defter.
-- "1 yıl söylemedi": kilitli bir defter / "GİZLİ" damgalı not kartı + "1 YIL".
-- "boş ver, olmaz" yazısı konuşma balonunda belirir, kırmızıyla üstü çizilir.
-- "Onay değil, ilerleme ara" not kartında büyük (kaydetme anı).
-- Son: ampul yeniden yanar (döngü).
-- Marka adı, ürün adı ve logo YOK.
-
-BİLGİ KONTROLÜ
----------------------------------------------------------------
-- Hikâyenin kaynağı (videoda isim geçmez): Sara Blakely. Kendi işini kurmadan önce yaklaşık 7 yıl
-  kapı kapı faks makinesi sattı; birikimini fikrine yatırdı; gündüz işine devam ederken akşamları fikri
-  üzerinde çalıştı; fikrini yaklaşık bir yıl yakın çevresine anlatmadığını kendi röportajlarında söyler.
-- Kişi ve marka adı bilerek kullanılmıyor (kural: video marka değil konu üzerine; 2026-12-11).
-- Para tutarı (birikim miktarı) ve kazanç bilgisi yok.
-
-ÇEKİM NOTLARI
-- Kayda başlayınca 5 saniye hiç konuşmadan dur. Bitince 2-3 saniye sessiz kal.
-- Klima, vantilatör ve kombi kapalı olsun. Mikrofon ağzına 15-20 cm uzakta olsun.
-- Telefon dikey dursun. 1080p, 30 fps. Işık önünden gelsin, arkandan değil.
-- Kancayı 2-3 kez çek. En enerjik olanı ben seçerim.
-- Takılırsan o cümleyi baştan söyle, ben keserim.
