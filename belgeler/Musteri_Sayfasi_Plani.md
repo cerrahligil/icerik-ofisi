@@ -3,7 +3,7 @@
 Ana sayfadan (@ferhat.cerrahligil) ayrı, beslenme alışkanlıkları sayfası. **Amaç: müşteri bulmak** (Ferhat, 2026-12-27).
 Kullanıcı adı ekran görüntüsündeki filigrandan okundu.
 
-> **SU GRUBU İPTAL (Ferhat, 2026-12-27).** Önceki su davetine sadece kadınlar geldi, erkeklerden pek ilgilenen olmadı. Aşağıdaki "Yol", "İlk gönderi" ve "Mesajlar" bölümleri su konusuyla KULLANILMAZ, sadece arşiv. Yeni konu seçilecek; öneri: 7 günlük kahvaltı düzeni (Ferhat onayı bekleniyor).
+> **SU GRUBU İPTAL (Ferhat, 2026-12-27).** Önceki su davetine sadece kadınlar geldi, erkeklerden pek ilgilenen olmadı. Aşağıdaki "Yol", "İlk gönderi" ve "Mesajlar" bölümleri su konusuyla KULLANILMAZ, sadece arşiv. Yerine Reels (aşağıdaki karar).
 
 ## Durum (2026-12-27)
 - 297 takipçi, 22 gönderi, son 30 günde 783 görüntüleme. Medyan gönderi ~790.
@@ -44,3 +44,4 @@ Açıklama: Su içmeyi sürekli unutanlardan mısın? 7 gün boyunca küçük ad
   - direnkartaltr: "Doğru bilinen yanlış" serisi (başkasının videosu ve sağlık iddiası olmadan), sabitlenmiş tanışma videosu. Ürün videoları onda da geride.
   - Kallaway: kurgu stili zaten kullanılıyor.
 - Uzak durulacaklar: kilo ve gelir mesajları, "3 ayda 100 bin" gibi vaatler, uzman gibi konuşma.
+- **Ferhat'ın kararı:** Odak Reels. Beslenme koçluğu ile kişisel marka; Herbalife olduğu belli, ürün ön planda değil, satıcı gibi görünmek yok. İlk 5: `senaryolar/2026-12-27_Musteri_Sayfasi_Ilk_5_Reels.txt`.
