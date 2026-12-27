@@ -82,3 +82,21 @@ Bağımsız Herbalife Distribütörü
 - Düzeltme: "davet gönderileri tutuyor" yorumu reklam payı bilinmeden yapılmıştı; geçerli sayılmaz. "Sadece kadınlar geldi" sonucu da konudan değil
   reklamın kadınlara gösterilmesinden olabilir (su gönderisinin rakamları görülmedi).
 - Öneri: bu sayfada 6 video ve 10 sohbet tamamlanana kadar reklam yok.
+
+### Üç reklamın karşılaştırması (ekran görüntüleri 2026-12-27)
+| | Fit Maraton (12 Eki) | 20 kişi arıyorum (2 Kas) | Arabanın harareti (9 Kas) |
+|---|---|---|---|
+| Toplam görüntüleme | 9.661 | 12.913 | 3.031 |
+| Reklamdan | 8.631 (%89) | 3.974 (%31) | 2.526 (%83) |
+| Harcama | 643,67 TL | 201,44 TL | 252,18 TL |
+| Mesajlaşma / birim | 2 / 321,84 TL | 16 / 12,59 TL | 7 / 36,03 TL |
+| Yorum | 0 | 57 (reklamdan 5) | 0 |
+| Reklamı gören erkek | %10,7 | %57,3 | %89,2 |
+| En büyük konum | Mersin %33 | İstanbul %87 | İstanbul %88 |
+| Hatay | %18 | %3 | %3 |
+- Toplam 1.097,29 TL, 25 mesajlaşma.
+- DÜZELTME: "kadınlar geldi çünkü reklam kadınlara gösterildi" tahmini su gönderisi için YANLIŞ. Görenlerin %57'si erkekti; Ferhat'ın gözlemi doğru.
+- DÜZELTME: "tanımadığına kelime yazmak zor geliyor" genellemesi de yanlış. Teklif net olunca yazıyorlar.
+- Ders: konu (su) değil KALIP alınır: belli sayıda kişi + belli süre + ücretsiz + tek kelime. Su teması iptal, geri getirilmez.
+- "Reklam" sekmesi yalnızca son reklamı gösteriyor olabilir; reklam dışı pay kesin değil. 57 yoruma Ferhat'ın kendi cevapları da dahil olabilir.
+- Bilinmiyor: bu 25 mesajlaşmanın kaçı erkek, kaçı müşteri oldu, sohbet nerede kesildi.
