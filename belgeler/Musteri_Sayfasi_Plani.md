@@ -100,3 +100,13 @@ Bağımsız Herbalife Distribütörü
 - Ders: konu (su) değil KALIP alınır: belli sayıda kişi + belli süre + ücretsiz + tek kelime. Su teması iptal, geri getirilmez.
 - "Reklam" sekmesi yalnızca son reklamı gösteriyor olabilir; reklam dışı pay kesin değil. 57 yoruma Ferhat'ın kendi cevapları da dahil olabilir.
 - Bilinmiyor: bu 25 mesajlaşmanın kaçı erkek, kaçı müşteri oldu, sohbet nerede kesildi.
+
+### Kopma noktası: 7 gün bitince (Ferhat, 2026-12-27)
+Gruba gelenler 7 gün bitince kopuyor. Muhtemel neden: bitişten sonrası için belli bir adım yok (tahmin, mesajlar görülmedi).
+Kural: sonraki adım 7. günde değil 5. günde, grupta değil birebir konuşulur. Konu ne olursa olsun geçerli.
+- 1. gün (birebir): "Bu 7 günde en çok neyi düzene sokmak istiyorsun?" Cevap not edilir.
+- 3. gün (birebir): "Nasıl gidiyor? En çok hangi saatte zorlanıyorsun?"
+- 5. gün (birebir): "İki gün kaldı. Bitince tek başına mı devam etmek istersin, yoksa birlikte sürdürelim mi?"
+- 7. gün: kişinin 1. gün cevabı hatırlatılır, 10 dk'lık görüşme için iki saat önerilir.
+- Görüşme: önce dinle; Herbalife Distribütörü olduğunu ve ürünlerin isteğe bağlı olduğunu açıkça söyle; sağlık/kilo sözü yok.
+- "Hayır" diyene bir kez teşekkür, ısrar yok.
