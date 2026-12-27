@@ -33,3 +33,12 @@ Açıklama: Su içmeyi sürekli unutanlardan mısın? 7 gün boyunca küçük ad
 **"Evet" derse:** İstersen 15 dakika konuşalım, gününün nasıl geçtiğini anlat. Kullandığım ürünleri de merak edersen anlatırım, karar senin. Yarın hangi saat uygun?
 
 **"Hayır" derse:** Hiç sorun değil, katıldığın için teşekkürler 🙂 Bir sonraki gruba haber vermemi ister misin?
+
+## Kararlar ve örnek sayfalar (2026-12-27)
+- **Ferhat'ın kararı:** İlk başlarda belli bir meslek grubuna (vardiyalı çalışan vb.) seslenilmez. Davet herkese açık: "20 kişi arıyorum".
+- Örnek sayfalardan önerilenler (Ferhat henüz tek tek onaylamadı):
+  - elcinyavuzcoguplugil: tek kelimelik DM çağrısı, "Beni Tanı" öne çıkanı.
+  - medyalaktif: ilk kareden itibaren üstte sabit başlık, belirli bir sorunla açılış, hep aynı mekân.
+  - direnkartaltr: "Doğru bilinen yanlış" serisi (başkasının videosu ve sağlık iddiası olmadan), sabitlenmiş tanışma videosu. Ürün videoları onda da geride.
+  - Kallaway: kurgu stili zaten kullanılıyor.
+- Uzak durulacaklar: kilo ve gelir mesajları, "3 ayda 100 bin" gibi vaatler, uzman gibi konuşma.
