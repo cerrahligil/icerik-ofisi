@@ -1,0 +1,35 @@
+# Müşteri sayfası (@ferhatcerrahligilcoach)
+
+Ana sayfadan (@ferhat.cerrahligil) ayrı, beslenme alışkanlıkları sayfası. **Amaç: müşteri bulmak** (Ferhat, 2026-12-27).
+Kullanıcı adı ekran görüntüsündeki filigrandan okundu.
+
+## Durum (2026-12-27)
+- 297 takipçi, 22 gönderi, son 30 günde 783 görüntüleme. Medyan gönderi ~790.
+- En çok görülenler: maraton daveti 22 bin, "20 kişi arıyorum" (7 günlük su) 12,9 bin, "Fit maratonda destek" 9.661. Üçü de katılım daveti.
+- Bilinmiyor: bu üçüne reklam verildi mi, kaç mesaj ve müşteri geldi.
+
+## Yol
+Gönderi/story → "SU" mesajı → 7 günlük su grubu → birebir sohbet → isteyene ürün bilgisi.
+- Ayda 1 grup, en fazla 20 kişi. Haftada 1 kaydırmalı gönderi.
+- Ölçü görüntülenme değil: gelen mesaj, katılan, 7. günü bitiren, sohbet, müşteri.
+- Ürün grup içinde anlatılmaz. Bağımsız Herbalife Distribütörü olduğu baştan söylenir.
+- Kilo, sağlık sonucu, önce-sonra yok. Hastalığı, ilacı, gebeliği olan ya da sıvı kısıtı bulunan kişi doktoruna danışır.
+
+## İlk gönderi (6 kare)
+1. 7 gün boyunca su içmeyi birlikte hatırlayacak 20 kişi arıyorum
+2. Su içmeyi unutmanın sebebi çoğu zaman basit: gözünün önünde değil.
+3. Nasıl işliyor? Her gün tek bir küçük adım. Sabah hatırlatma, akşam "tamam" mesajı.
+4. İlk 3 gün: 1) Bardağını masana koy. 2) Uyanınca bir bardak iç. 3) Çıkarken şişeni yanına al.
+5. Ücretsiz. Bir şey satın alman gerekmiyor.
+6. Katılmak için bana "SU" yaz. / Bağımsız Herbalife Distribütörü
+
+Açıklama: Su içmeyi sürekli unutanlardan mısın? 7 gün boyunca küçük adımlarla birlikte hatırlayalım. Ücretsiz, 20 kişilik bir grup. Katılmak için mesajla "SU" yaz. Su kaçıran arkadaşına da gönder 💧 Sağlık durumun nedeniyle sıvı alımına dikkat ediyorsan önce doktoruna danış. Bağımsız Herbalife Distribütörü
+
+## Mesajlar
+**"SU" yazana:** Merhaba [isim] 🙂 Hoş geldin. 7 gün boyunca her gün küçük bir adım atacağız, ücretsiz. Baştan söyleyeyim, ben Bağımsız Herbalife Distribütörüyüm ama katılmak için bir şey alman gerekmiyor. Sen gün içinde suyu en çok ne zaman unutuyorsun?
+
+**7. gün, birebir:** [isim], 7 günü tamamladın, tebrikler 👏 Sana en kolay gelen adım hangisiydi? Beslenme düzeninde sırada değiştirmek istediğin bir şey var mı?
+
+**"Evet" derse:** İstersen 15 dakika konuşalım, gününün nasıl geçtiğini anlat. Kullandığım ürünleri de merak edersen anlatırım, karar senin. Yarın hangi saat uygun?
+
+**"Hayır" derse:** Hiç sorun değil, katıldığın için teşekkürler 🙂 Bir sonraki gruba haber vermemi ister misin?

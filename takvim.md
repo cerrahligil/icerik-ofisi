@@ -29,6 +29,7 @@
 | — | Reklam: Haftada 168 saat | Senaryo hazır (v5, 2026-12-27: açılış "Her yıl altmış dokuz günün kayboluyor." · aynı çekimden reklam + organik PLAN sürümü), çekim 27 Aralık gecesi, organik paylaşım 28 Aralık akşam | Sadece bu videoya reklam · `OFİS: reklam` |
 
 ## Sıradaki adımlar
+- **Müşteri sayfası (@ferhatcerrahligilcoach):** amaç müşteri bulmak. Plan, ilk gönderi metni ve mesajlar: `belgeler/Musteri_Sayfasi_Plani.md`. Görseller Ferhat başlangıç gününü söyleyince hazırlanacak.
 - İki Ses: istatistik alındı (aşağıda). YT Shorts paylaşıldıysa not et. Kullanılan müziği `belgeler/Muzik_Gecmisi.txt`'ye yaz.
 - Çekim yeri artık çalışma odası (masa kurulumu): `belgeler/Calisma_Odasi_Kurulum_Semasi.png`, `belgeler/Isik_3_Cozum_Semasi.png`.
 - **İş geliştirme konuşmasına devam:** Ferhat sunumlarını gönderecek. Notlar: `belgeler/Is_Gelistirme_Notlari.md`.
