@@ -41,7 +41,10 @@ KAMERAYA OKUNACAK METİN  (~130 kelime · ~60 sn)
 8 [KAMERA] "Çevrem ne der?" sorusunun en iyi cevabı, atılmış bir ilk adımdır.
 
 (1 saniye sus)
-9 [KAMERA] Ücretsiz başlangıç rehberi için yoruma PLAN yaz.   [sadece Instagram; YouTube sürümünde kesilir]
+9 [KAMERA] Tanıdığın biri hâlâ onay bekliyorsa, bu videoyu ona gönder.   [ana kapanış; Instagram ve YouTube]
+
+(1 saniye sus)
+10 [KAMERA] Ücretsiz başlangıç rehberi için yoruma PLAN yaz.   [sadece Instagram; YouTube sürümünde kesilir]
 
 (3 saniye sus)
 
@@ -102,6 +105,9 @@ logos, no people."
 - 6. blokta ton yumuşak: çevreyi eleştirmiyorsun, onları anlıyorsun.
 - İsim telaffuzu: "Sera Bleykli".
 - Takılırsan cümleyi baştan söyle, ben keserim.
+
+KAPANIŞ (Ferhat, 2026-12-27): hedef, videonun başkasına gönderilmesi. Önerilen: video "ona gönder" cümlesiyle biter; PLAN çağrısı
+açıklamaya ve sabit yoruma taşınır (videoda tek çağrı). PLAN cümlesi yedek olarak yine çekilir; son karar Ferhat'ın.
 
 REKLAM: Bu videoya reklam verilmeyecek (Ferhat, 2026-12-27). Yalnız organik; ek cümle çekilmez.
 Işık şeması: teslim/Gun4_Pazar_Sabahi_Cekim_Semasi.png
