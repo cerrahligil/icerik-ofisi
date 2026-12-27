@@ -1,4 +1,4 @@
-GÜN 4 · HERKESİN ONAYINI BEKLEME  (Konu: "Çevrem ne der?", yaklaşık 60 sn)
+GÜN 4 · HERKESİN ONAYINI BEKLEME  (Konu: "Çevrem ne der?", yaklaşık 79 sn)
 Seri: İşini Bırakmadan Başla
 Sürüm: v3 (2026-12-26): hikâye ve ana fikir v2'den aynen; açılış hızlandı, "Çevrem ne der?" sorusu eklendi, KAMERA/SES düzeni
 ===============================================================
@@ -12,7 +12,7 @@ KANCA: 3 SEÇENEK
 
 (Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun ilk iki cümlesinin yerine onu söyle.)
 
-KAMERAYA OKUNACAK METİN  (~130 kelime · ~60 sn)
+KAMERAYA OKUNACAK METİN  (~170 kelime · ~79 sn, PLAN hariç)
 ---------------------------------------------------------------
 [KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan okuyabilirsin, ekranda tam grafik olacak, sen görünmeyeceksin.
 
@@ -27,10 +27,15 @@ KAMERAYA OKUNACAK METİN  (~130 kelime · ~60 sn)
            Aklına bir fikir geldi. Gündüzleri işine gitti, akşamları bu fikir üzerinde çalıştı.
 
 4 [SES]    Ve bir yıl boyunca bunu ne ailesine ne de arkadaşlarına söyledi.
-           O fikir sonradan dünyaca bilinen bir markaya dönüştü.
 
 5 [KAMERA] Peki neden söylemedi?
            Çünkü onu sevdikleri için, "boş ver, olmaz" deyip vazgeçirebilirlerdi.
+
+5b [SES]   Bir yıl sonra anlattı. Yakınları ona şunu sordu:
+           "Canım, bu kadar iyi bir fikirse, neden şimdiye kadar kimse yapmadı?"
+           Ama Sara durmadı. Çünkü arkasında bir yıllık emek vardı.
+           Kendisi diyor ki: "Onları dinleseydim, muhtemelen hâlâ faks makinesi satıyordum."
+           O fikir sonradan dünyaca bilinen bir markaya dönüştü.
 
 6 [KAMERA] Bu, çevren kötü demek değil.
            Ama ay sonunda faturaları onlar değil, sen ödüyorsun. Karar da senin olmalı.
@@ -105,6 +110,11 @@ logos, no people."
 - 6. blokta ton yumuşak: çevreyi eleştirmiyorsun, onları anlıyorsun.
 - İsim telaffuzu: "Sera Bleykli".
 - Takılırsan cümleyi baştan söyle, ben keserim.
+
+HİKÂYE GÜÇLENDİRME (Ferhat, 2026-12-27: "hikâye yok gibi, çok basit oldu"): 60 sn'ye inerken hikâyenin olayı kesilmişti.
+5b bloğu eklendi. Sabah çekilen görüntüler aynen kullanılır; yalnız 5b sesi ayrıca kaydedilir. "O fikir sonradan..." cümlesi
+ilk çekimden alınıp 5b'nin sonuna taşınır. Grafik: soru balonu -> üst üste dizilen 12 ay -> tırnak kartı "hâlâ faks makinesi satıyordum".
+Kaynak (sayfa açılıp okundu, CNBC Make It 2020-02-06): "why hasn't somebody else already done it?", "I'd probably still be selling fax machines".
 
 KAPANIŞ (Ferhat, 2026-12-27): hedef, videonun başkasına gönderilmesi. Önerilen: video "ona gönder" cümlesiyle biter; PLAN çağrısı
 açıklamaya ve sabit yoruma taşınır (videoda tek çağrı). PLAN cümlesi yedek olarak yine çekilir; son karar Ferhat'ın.
