@@ -11,7 +11,7 @@
 | — | Bu bir eleme videosu (davet · sadece IG organik) | Senaryo hazır (KAMERA/SES, ~60 sn, viral 4.4), çekim bekleniyor | Ferhat'ın gönderdiği "ön eleme" videosundan uyarlama; kazanç/istifa/sağlık kısımları çıkarıldı · tek çağrı PLAN · YT ve reklamda kullanılmaz · iki değer videosundan sonra paylaş · `senaryolar/2026-12-23_Bu_Bir_Eleme_Videosu.txt` |
 | — | Bu bir eleme videosu · 5 dk ön eleme (dikey, YouTube liste dışı) | **Beklemede (Ferhat, 2026-12-25).** Taslak hazır; ileride 2 kişisel cümle gerekecek (neden başladı, ilk aylarda ne zorladı) | PLAN yazana ManyChat ile PDF rehber + bu videonun linki gider · bölüm bölüm çekilir · `senaryolar/2026-12-23_Bu_Bir_Eleme_Videosu_5dk.txt` |
 | — | İşini yarım bırak (ders · Hemingway 1935) | Senaryo hazır (KAMERA/SES, ~60 sn, viral 4.8), çekim bekleniyor | Hafta 2026-12-17 · çekim sırası 1 · `senaryolar/2026-12-17_Isini_Yarim_Birak.txt` |
-| — | Üç vardiya, üç plan (kişisel) | Senaryo hazır (~64 sn, viral 4.7), çekim bekleniyor | Hafta 2026-12-17 · 4-6. bloklar Ferhat'ın vardiya saatlerine göre düzeltilecek · isteğe bağlı PLAN · reklamda kullanılmaz |
+| — | Üç vardiya, üç plan (kişisel) | Senaryo v3 hazır · çekim 28 Aralık 10:00, paylaşım 13:00 | Hafta 2026-12-17 · 4-6. bloklar Ferhat'ın vardiya saatlerine göre düzeltilecek · isteğe bağlı PLAN · reklamda kullanılmaz |
 | — | Zaman konfetisi (zaman yönetimi · Brigid Schulte) | Senaryo hazır (~60 sn, viral 4.6), çekim bekleniyor | Hafta 2026-12-17 · telefon ekran kaydı B-roll |
 | — | Yan iş aileden çalmaz mı? (soru-cevap · kavanoz deneyi) | Senaryo hazır (~62 sn, viral 4.6), çekim bekleniyor | Hafta 2026-12-17 · kavanoz deneyi ayrıca çekilecek |
 | — | Sabah beş buçuktaki üç saat (hikâye · Anthony Trollope) | Senaryo hazır (~62 sn, viral 4.4), çekim bekleniyor | Hafta 2026-12-17 · portre fotoğrafı Wikimedia (PD) |
@@ -26,7 +26,7 @@
 | — | Gün 6 · 5.126 kez olmadı | Senaryo v2 hazır (konu odaklı, isim/marka yok, viral 4.8), çekim bekleniyor | Vazgeçmemek |
 | — | Mark Hughes ve Jim Rohn · Bir amaç ve doğru insan | Beklemede: v3 Ferhat'ın içine sinmedi, paylaşılmayabilir | Hikâye · `senaryolar/2026-12-10_Mark_Hughes_ve_Jim_Rohn.txt` |
 | — | İmam Gazali · İçindeki şehir | Senaryo v4 hazır (kıssadan hisse, sadece Kimya-yı Saadet alıntıları, viral 5.0, ~85 sn), çekim bekleniyor | Hikâye · Nike'a gelen boykot yorumundan sonra öneri | · RAFA KALKTI (2026-12-14), yerine "İki Ses"
-| — | Reklam: Haftada 168 saat | Senaryo hazır (v5, 2026-12-27: açılış "Her yıl altmış dokuz günün kayboluyor." · aynı çekimden reklam + organik PLAN sürümü), çekim bekleniyor | Sadece bu videoya reklam · `OFİS: reklam` |
+| — | Reklam: Haftada 168 saat | Senaryo hazır (v5, 2026-12-27: açılış "Her yıl altmış dokuz günün kayboluyor." · aynı çekimden reklam + organik PLAN sürümü), çekim 27 Aralık gecesi, organik paylaşım 28 Aralık akşam | Sadece bu videoya reklam · `OFİS: reklam` |
 
 ## Sıradaki adımlar
 - İki Ses: istatistik alındı (aşağıda). YT Shorts paylaşıldıysa not et. Kullanılan müziği `belgeler/Muzik_Gecmisi.txt`'ye yaz.
