@@ -3,3 +3,4 @@ Seri "Önce Alışkanlık". Stil Ferhat'ın standart kapağı (`../gun4/kapak.ht
 1. `python3 kes.py foto.jpg ../../teslim/ferhat_portre.png`
 2. `node kapak.js` (yeni video: `V` listesine satır ekle)
 3. Öne çıkan kapakları: `node one_cikan.js`
+4. "Beni Tanı" ve "Nasıl İşler" story'leri: `node story.js`
