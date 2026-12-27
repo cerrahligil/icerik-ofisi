@@ -4,7 +4,7 @@ K=os.environ.get('PROJE','.')  # proje klasörü: scenes.json, words.json, g/, s
 SRC=os.environ['KAYNAK']  # ham video yolu
 OUT=sys.argv[1] if len(sys.argv)>1 else 'cikti.mp4'
 ONLY=[float(x) for x in sys.argv[2:]]
-FPS=30;W,H=1080,1920;TOT=float(os.environ.get('TOT','77.8'));N=round(TOT*FPS)
+FPS=30;W,H=1080,1920;TOT=float(os.environ.get('TOT','72.13'));N=round(TOT*FPS)
 G="null"  # kaynak zaten renklendirildi (cut.py)
 def cl(x,a=0.,b=1.): return max(a,min(b,x))
 def pr(t,a,b): return cl((t-a)/(b-a))
@@ -61,7 +61,7 @@ def crop(fr,cx,cy,z,ow,oh,fy=.40):
     return fr.resize((ow,oh),Image.BILINEAR,box=(l,tp,l+cw,tp+ch))
 def gimg(i):
     for j in (i,i-1,i+1,i-2,i+2):
-        f=f'{K}/g2/{j:05d}.jpg'
+        f=f'{K}/g3/{j:05d}.jpg'
         if os.path.exists(f): return Image.open(f).convert('RGBA')
     raise FileNotFoundError(i)
 # ---- kanca başlığı (ilk kareden itibaren, göğüs hizasında; yüzü kapatmaz) ----
@@ -99,7 +99,7 @@ def frame(i,src):
 I0=int(os.environ.get('I0','0')); I1=int(os.environ.get('I1',str(N))); FS=W*H*3
 if ONLY:
     for t in ONLY:
-        b=subprocess.run(['ffmpeg','-loglevel','error','-ss',str(min(t,77.2)),'-i',SRC,'-frames:v','1','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE).stdout
+        b=subprocess.run(['ffmpeg','-loglevel','error','-ss',str(min(t,13.8)),'-i',SRC,'-frames:v','1','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE).stdout
         frame(round(t*FPS),Image.frombytes('RGB',(W,H),b)).save(f'{K}/pv_{t}.jpg',quality=88)
     sys.exit()
 dec=subprocess.Popen(['ffmpeg','-loglevel','error','-ss',f'{max(0,I0/FPS-.001):.4f}','-i',SRC,'-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE)

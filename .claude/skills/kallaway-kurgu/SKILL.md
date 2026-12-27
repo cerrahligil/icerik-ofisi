@@ -14,6 +14,8 @@ Referans: `ornek_proje/` (Kaplumbağa ve Tavşan), `belgeler/Kurgu_Stili_ve_Ceki
    - Vurgulanacak anahtar kelimeleri seç. Bunlar kırmızı kutuda gösterilir.
 3b. **Kesim ve duraksama (Ferhat'ın tercihi):**
    - Tekrar çekilen cümlelerde en iyi çekimi seç. 0,26 sn üstü sessizlikleri 0,18 sn'ye indir (örnek: `projeler/nike/edl2.py`).
+   - **Takılma ve tekrar denetimi (zorunlu):** Tam transkript tekrarları gizler (tek cümle gibi yazar). Ses, duraklamalardan parçalara bölünür ve her parça ayrı dinletilir (`projeler/gun4/parca.py`). Yarım kalan ilk deneme atılır, son tam söyleyiş kalır. Kesimden sonra `cut.wav` aynı yolla bir kez daha dinletilir.
+   - Cümle aralarındaki masa gıcırtısı ve bardak sesi bırakılmaz: aralar sessizlikle doldurulur (`projeler/gun4/edl2.py`). Gıcırtıya benzeyen `disli` ve `kalem` efektleri konuşma videolarında kullanılmaz.
    - Bilerek bırakılan tek bekleme: "üçüncüsü…" gibi merak anlarında ~0,45 sn, CTA öncesi ~0,6 sn.
 3c. **Metne bakma kontrolü (zorunlu):** Ferhat bazen metni okumak için yana bakıyor, bu görünmemeli.
    - `projeler/nike/gaze.py` (MediaPipe yüz yönü + göz bakışı) ile her 0,1 sn'yi puanla, `away2.py` ile kurguda kalanları listele.

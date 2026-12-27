@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><style>
+@font-face{font-family:IS;src:url(InstrumentSerif-Italic.ttf);font-style:italic}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:"Inter",sans-serif}
+.sl{position:absolute;inset:0;display:none}
+.light{background:#F5EEE1;background-image:linear-gradient(rgba(120,80,20,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(120,80,20,.055) 1px,transparent 1px);background-size:44px 44px}
+.dark{background:#0d1018}
+.ttl{position:absolute;left:0;right:0;top:150px;text-align:center;font-weight:800;font-size:92px;letter-spacing:-1.5px;line-height:1.08}
+.light .ttl{color:#111}.dark .ttl{color:#fff}
+.ttl i{font-family:IS;font-style:italic;font-weight:400;font-size:122px;letter-spacing:0}
+.red{color:#D3222A}
+.redbox{display:inline-block;background:#C8161F;color:#fff;padding:2px 18px 8px;border-radius:8px}
+.lab{position:absolute;background:#fff;color:#000;font-weight:800;font-size:44px;padding:8px 22px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-50%);box-shadow:0 8px 20px rgba(0,0,0,.18);opacity:0}
+.lab.r{background:#C8161F;color:#fff}.lab.y{background:#FFD21F;color:#111}.lab.k{background:#111;color:#fff}
+.num{position:absolute;left:70px;top:130px;width:150px;height:150px;border-radius:30px;background:#C8161F;color:#fff;font-weight:900;font-size:110px;display:flex;align-items:center;justify-content:center;opacity:0}
+.ttl.l{left:250px;right:40px;text-align:left;font-size:78px;top:140px}.ttl.l i{font-size:104px}
+.card{position:absolute;border-radius:28px;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.16);text-align:center;opacity:0}
+.card .e{font-family:"Noto Color Emoji";font-size:120px;line-height:1.2}
+.card .h{font-weight:900;font-size:60px;color:#111}
+.card .t{font-family:IS;font-style:italic;font-size:64px;color:#333;line-height:1.05}
+.card.k{background:#111}.card.k .h{color:#FFD21F}.card.k .t{color:#ddd}
+.bal{position:absolute;border-radius:40px;padding:40px 46px;font-weight:700;font-size:60px;line-height:1.2;opacity:0;box-shadow:0 20px 44px rgba(0,0,0,.35)}
+.bal .who{display:block;font-size:32px;font-weight:900;letter-spacing:3px;margin-bottom:14px}
+#b1{left:60px;top:400px;width:800px;background:#2a2f3a;color:#c9ccd3}#b1 .who{color:#8b92a1}
+#b2{right:60px;top:860px;width:640px;background:#FFD21F;color:#111}#b2 .who{color:#7a5d00}
+#moon{position:absolute;right:80px;top:250px;font-size:110px;font-family:"Noto Color Emoji"}
+.ic{position:absolute;font-family:"Noto Color Emoji";font-size:120px;transform:translate(-50%,-50%);opacity:0}
+.icl{position:absolute;font-weight:800;font-size:40px;color:#333;transform:translate(-50%,0);opacity:0;white-space:nowrap}
+#tl{position:absolute;left:120px;right:120px;top:700px;height:10px;background:#bbb;border-radius:5px}
+#note{position:absolute;left:170px;top:800px;width:740px;height:330px;background:#FFF6C9;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.15);transform:rotate(-2deg);opacity:0;padding:40px 50px}
+#note .h{font-weight:800;font-size:46px;color:#7a5d00}
+#note .t{font-family:IS;font-style:italic;font-size:84px;color:#222;margin-top:20px;border-bottom:4px dashed #d6c37a;padding-bottom:10px}
+.box{position:absolute;left:110px;width:860px;border-radius:30px;padding:36px 46px;opacity:0;box-shadow:0 18px 40px rgba(0,0,0,.15)}
+.box .k{font-weight:900;font-size:44px;letter-spacing:4px}
+.box .t{font-weight:800;font-size:62px;line-height:1.15;margin-top:10px}
+#ar{position:absolute;left:540px;top:720px;font-size:90px;font-weight:900;color:#C8161F;transform:translate(-50%,0);opacity:0}
+.cr{position:absolute;left:0;right:0;text-align:center;font-size:30px;font-weight:600;color:#888;opacity:0}
+.row{position:absolute;left:90px;right:90px;height:150px;border-radius:26px;background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.12);display:flex;align-items:center;padding:0 40px;opacity:0}
+.row .a{font-weight:800;font-size:54px;color:#111;flex:1}.row .b{font-weight:900;font-size:50px;padding:10px 24px;border-radius:12px}
+#room{position:absolute;left:600px;top:430px;width:380px;height:330px;border:8px solid #333;border-radius:14px;opacity:0;background:#fff}
+#room .e{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:"Noto Color Emoji";font-size:150px}
+#room .c{position:absolute;left:0;right:0;bottom:-60px;text-align:center;font-weight:800;font-size:36px;color:#333}
+#me{position:absolute;left:250px;top:600px;font-family:"Noto Color Emoji";font-size:170px;transform:translate(-50%,-50%);opacity:0}
+#guide{position:absolute;left:50%;top:400px;width:350px;border-radius:18px;box-shadow:0 30px 60px rgba(0,0,0,.28)}
+#gsub{position:absolute;left:0;right:0;top:1020px;text-align:center;font-weight:700;font-size:40px;color:#444}
+.disc{position:absolute;left:0;right:0;top:300px;text-align:center;font-weight:600;font-size:38px;color:#888}
+.inner{position:absolute;inset:0;transform:translateY(100px) scale(.72);transform-origin:540px 0}
+body.full .inner{transform:translateY(170px) scale(.9)}
+
+
+.src{position:absolute;left:0;right:0;text-align:center;font-size:32px;font-weight:600;color:#888}
+#plane{position:absolute;left:540px}
+.em{position:absolute;font-family:"Noto Color Emoji";transform:translate(-50%,-50%);line-height:1}
+.tag{position:absolute;left:540px;top:175px;transform:translate(-50%,-50%);background:#111;color:#FFD21F;font-weight:900;font-size:44px;letter-spacing:5px;padding:14px 34px;border-radius:999px;white-space:nowrap}
+.sp{position:absolute;border-radius:42px;font-weight:800;padding:34px 46px;box-shadow:0 18px 40px rgba(90,60,10,.18);opacity:0;line-height:1.15}
+.mo{position:absolute;width:130px;height:130px;border-radius:24px;background:#fff;box-shadow:0 10px 22px rgba(90,60,10,.14);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:52px;color:#c9bda6}
+.half{position:absolute;top:360px;width:460px;height:700px;border-radius:36px;opacity:0;box-shadow:0 18px 40px rgba(90,60,10,.18);text-align:center;padding-top:300px;font-weight:900;font-size:62px}
+.half small{display:block;font-family:IS;font-style:italic;font-weight:400;font-size:60px;margin-top:8px}
+.door{position:absolute;top:560px;width:150px;height:300px;border-radius:14px 14px 0 0;background:#B98A56;box-shadow:inset 0 0 0 10px #9c7040;opacity:.25}.door:after{content:"";position:absolute;right:26px;top:150px;width:20px;height:20px;border-radius:50%;background:#FFD21F}
+.br{position:absolute;height:84px;border-radius:14px;background:#C8161F;color:#fff;font-weight:900;font-size:36px;display:flex;align-items:center;justify-content:center;opacity:0;box-shadow:0 8px 18px rgba(90,60,10,.2)}
+.stp{position:absolute;left:90px;width:900px;height:210px;border-radius:32px;background:#fff;box-shadow:0 16px 36px rgba(90,60,10,.15);display:flex;align-items:center;padding:0 44px;font-weight:800;font-size:68px;color:#111;opacity:0}
+.stp b{width:110px;height:110px;border-radius:28px;background:#C8161F;color:#fff;font-size:70px;font-weight:900;display:flex;align-items:center;justify-content:center;margin-right:40px}
+.ln2{height:22px;border-radius:11px;background:#d9d2c4;margin:26px 0}
+.fr{display:flex;align-items:center;justify-content:space-between;font-weight:800;font-size:68px;color:#333;height:150px;border-top:5px dashed #d9d2c4}
+.fr b{background:#C8161F;color:#fff;font-weight:900;padding:6px 30px 12px;border-radius:14px;opacity:0;display:inline-block}
+</style></head><body>
+<div class="sl light" id="sonuk"><div class="em" id="so1" style="left:540px;top:640px;font-size:460px">💡</div><div class="sp" id="so2" style="left:60px;top:220px;background:#fff;font-size:58px;color:#333">“Boş iş.”</div><div class="sp" id="so3" style="right:60px;top:300px;background:#fff;font-size:58px;color:#333">“Olmaz.”</div><div class="sp" id="so4" style="left:100px;top:1010px;background:#fff;font-size:58px;color:#333">“Ne gerek var?”</div><div class="lab r" id="so5" style="left:700px;top:1210px;font-size:66px;padding:14px 34px">çok erken</div></div>
+<div class="sl light" id="balon"><div class="ttl" style="top:120px">Çoğumuzun aklına<br><i class="red">aynı soru gelir</i></div><div class="sp" id="ba1" style="left:60px;top:440px;background:#111;color:#fff;font-size:64px">Annem?</div><div class="sp" id="ba2" style="left:400px;top:560px;background:#FFD21F;color:#111;font-size:64px">Arkadaşlarım?</div><div class="sp" id="ba3" style="left:110px;top:720px;background:#fff;color:#111;font-size:64px">İş yerindekiler?</div></div>
+<div class="sl light" id="kim"><div class="tag" id="k0">GERÇEK HİKÂYE</div><div id="kf" style="position:absolute;left:230px;top:265px;width:620px;height:740px;background:#fff;border-radius:18px;padding:22px 22px 0;box-shadow:0 24px 54px rgba(90,60,10,.25);opacity:0;z-index:2"><img src="foto/sara_kart.jpg" style="width:576px;height:646px;object-fit:cover;border-radius:8px;display:block"><div style="text-align:center;font-size:28px;font-weight:600;color:#777;margin-top:16px">Fotoğraf: David Shankbone · CC BY 3.0</div></div><div class="ttl" id="k1" style="top:290px;font-size:128px;opacity:0">Sara <i class="red" style="font-size:168px">Blakely</i></div><div class="door" id="d0" style="left:78px"></div><div class="door" id="d1" style="left:268px"></div><div class="door" id="d2" style="left:458px"></div><div class="door" id="d3" style="left:648px"></div><div class="door" id="d4" style="left:838px"></div><div id="kz" style="position:absolute;left:50px;right:50px;top:860px;height:10px;border-radius:5px;background:#9c7040"></div><div class="em" id="k2" style="left:150px;top:770px;font-size:170px;opacity:0">📠</div><div class="ttl" id="k3" style="top:930px;font-size:220px;letter-spacing:-6px;opacity:0"><span class="red" id="k3n">7</span> yıl</div><div class="src" id="k4" style="top:1200px;font-size:52px;color:#555;opacity:0">kapı kapı faks makinesi sattı</div></div>
+<div class="sl light" id="fikir"><div class="em" id="f1" style="left:540px;top:620px;font-size:480px">💡</div><div id="glow" style="position:absolute;left:90px;top:170px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,210,31,.75),rgba(255,210,31,0) 65%);opacity:0"></div><div class="em" id="f1b" style="left:540px;top:620px;font-size:480px">💡</div><div class="ttl" id="f2" style="top:960px">bir <i class="red">fikir</i></div><div class="half" id="h1" style="left:60px;background:#FFE58A;color:#5b4300">GÜNDÜZ<small>işine gitti</small></div><div class="half" id="h2" style="left:560px;background:#1F2A4A;color:#fff">AKŞAM<small>fikrine çalıştı</small></div><div class="em" id="h1e" style="left:290px;top:520px;font-size:190px;opacity:0">☀️</div><div class="em" id="h2e" style="left:790px;top:520px;font-size:190px;opacity:0">🌙</div></div>
+<div class="sl light" id="yil"><div class="ttl">1 yıl boyunca <i class="red">sır</i></div><div class="em" id="y1" style="left:540px;top:480px;font-size:300px">📓</div><div class="em" id="y2" style="left:660px;top:580px;font-size:150px">🔒</div><div class="mo" id="m0" style="left:92px;top:700px">1</div><div class="mo" id="m1" style="left:245px;top:700px">2</div><div class="mo" id="m2" style="left:398px;top:700px">3</div><div class="mo" id="m3" style="left:551px;top:700px">4</div><div class="mo" id="m4" style="left:704px;top:700px">5</div><div class="mo" id="m5" style="left:857px;top:700px">6</div><div class="mo" id="m6" style="left:92px;top:860px">7</div><div class="mo" id="m7" style="left:245px;top:860px">8</div><div class="mo" id="m8" style="left:398px;top:860px">9</div><div class="mo" id="m9" style="left:551px;top:860px">10</div><div class="mo" id="m10" style="left:704px;top:860px">11</div><div class="mo" id="m11" style="left:857px;top:860px">12</div><div class="lab k" id="y3" style="left:310px;top:1110px;font-size:54px">ailesi ✕</div><div class="lab k" id="y4" style="left:740px;top:1110px;font-size:54px">arkadaşları ✕</div></div>
+<div class="sl light" id="neden"><div class="ttl" id="n0">Neden <i class="red">söylemedi?</i></div><div class="em" id="n1" style="left:540px;top:520px;font-size:300px;opacity:0">❤️</div><div class="src" id="n2" style="top:700px;font-size:54px;color:#444;opacity:0">onu sevdikleri için…</div><div class="sp" id="n3" style="left:130px;width:820px;top:830px;background:#fff;color:#111;font-size:88px;padding:44px 20px;white-space:nowrap;text-align:center">“Boş ver, olmaz.”</div><div id="n4" style="position:absolute;left:150px;top:918px;height:20px;width:0;border-radius:10px;background:#C8161F;transform:rotate(-3deg)"></div><div id="n5"></div></div>
+<div class="sl light" id="soru"><div class="ttl" id="q0">1 yıl sonra <i class="red">anlattı</i></div><div class="em" id="q1" style="left:300px;top:480px;font-size:230px;opacity:0">👨‍👩‍👧</div><div class="em" id="q1b" style="left:760px;top:480px;font-size:230px;opacity:0">🧑‍🤝‍🧑</div><div class="sp" id="q2" style="left:80px;width:920px;top:660px;background:#111;color:#fff;font-size:76px;padding:56px 60px 62px"><span style="display:block;font-size:36px;letter-spacing:5px;color:#FFD21F;margin-bottom:22px">YAKINLARI</span>“Bu kadar iyi bir fikirse, <span style="color:#FFD21F">neden kimse yapmadı?</span>”</div></div>
+<div class="sl light" id="emek"><div class="ttl" id="e0">Ama Sara <i class="red">durmadı</i></div><div id="wall"></div><div class="lab y" id="e1" style="left:540px;top:1180px;font-size:62px;padding:12px 34px">1 yıllık emek</div></div>
+<div class="sl light" id="alinti"><div style="position:absolute;left:70px;top:90px;font-family:IS;font-style:italic;font-size:420px;line-height:1;color:#C8161F">“</div><img src="foto/sara_yuz.jpg" style="position:absolute;left:760px;top:110px;width:230px;height:230px;border-radius:50%;object-fit:cover;border:10px solid #fff;box-shadow:0 14px 34px rgba(90,60,10,.25)"><div class="ttl" id="a1" style="top:380px;font-size:92px;left:70px;right:70px">Onları dinleseydim,<br>muhtemelen <i class="red">hâlâ</i></div><div class="ttl" id="a2" style="top:640px;font-size:92px;opacity:0">faks makinesi<br>satıyordum.</div><div class="em" id="a3" style="left:540px;top:980px;font-size:200px;opacity:0">📠</div><div class="src" style="top:1130px;font-size:48px;color:#444;font-weight:800">Sara Blakely</div><div class="src" style="top:1200px;font-size:30px">Kaynak: CNBC Make It, 2020 · Fotoğraf: David Shankbone, CC BY 3.0</div></div>
+<div class="sl light" id="marka"><div class="em" id="w1" style="left:540px;top:600px;font-size:200px">💡</div><div id="w0"></div><div class="em" id="w2" style="left:540px;top:600px;font-size:520px;opacity:0">🌍</div><div class="ttl" id="w3" style="top:960px;font-size:100px;opacity:0">dünyaca bilinen<br><i class="red">bir marka</i></div></div>
+<div class="sl light" id="fatura"><div id="t0"><div class="ttl" style="top:330px;font-size:110px">Çevren kötü<br><i class="red" style="font-size:150px">değil</i></div><div class="em" style="left:540px;top:860px;font-size:260px">🤝</div></div><div id="t1" style="position:absolute;left:150px;top:200px;width:780px;height:940px;background:#fff;border-radius:26px;box-shadow:0 22px 50px rgba(90,60,10,.2);padding:54px 64px;opacity:0"><div style="font-weight:900;font-size:84px;letter-spacing:4px;color:#111">FATURA</div><div style="font-weight:700;font-size:38px;color:#999;margin-top:6px">ay sonu</div><div class="ln2" style="margin-top:56px"></div><div class="ln2" style="width:80%"></div><div class="ln2" style="width:62%;margin-bottom:60px"></div><div class="fr">Ödeyen <b id="t2">SEN</b></div><div class="fr">Karar <b id="t3">SENİN</b></div></div></div>
+<div class="sl light" id="adim"><div class="ttl">Sıra <i class="red">önemli</i></div><div class="stp" id="s0" style="top:370px"><b>1</b>Sessizce çalış</div><div class="stp" id="s1" style="top:630px"><b>2</b>İlk adımını at</div><div class="stp" id="s2" style="top:890px"><b>3</b>Sonra anlat</div></div>
+<div class="sl light" id="onay"><div id="o1" style="position:absolute;left:110px;top:300px;width:860px;height:780px;background:#FFF3B0;border-radius:14px;box-shadow:0 24px 54px rgba(90,60,10,.22);transform:rotate(-2deg)"><div style="position:absolute;left:330px;top:-34px;width:200px;height:68px;background:rgba(200,22,31,.75);transform:rotate(2deg)"></div><div class="ttl" id="o2" style="top:120px;font-size:150px;color:#8d8468">Onay <span style="font-family:IS;font-style:italic;font-weight:400">değil,</span></div><div class="ttl" id="o3" style="top:360px;font-size:170px;opacity:0"><span class="redbox" style="padding:4px 34px 20px">ilerleme</span><br>ara.</div></div><div class="src" style="top:1150px;font-size:42px">📌 kaydet</div></div>
+<div class="sl light" id="cevap"><div class="ttl" id="c0" style="top:330px;font-size:132px"><span style="background:#FFD21F;border-radius:20px;padding:10px 34px 20px;display:inline-block">ÇEVREM</span><br><span style="background:#C8161F;color:#fff;border-radius:20px;padding:10px 34px 20px;display:inline-block;margin-top:22px">NE DER?</span></div><div class="ttl" id="c1" style="top:760px;font-size:64px;color:#555;opacity:0">en iyi cevap</div><div id="c2" style="position:absolute;left:190px;top:880px;width:700px;height:230px;border:14px solid #1C7A45;border-radius:34px;color:#1C7A45;font-weight:900;font-size:120px;display:flex;align-items:center;justify-content:center;opacity:0;background:rgba(255,255,255,.6)">1. ADIM ✓</div></div>
+<div class="sl light" id="gonder"><div class="ttl" style="font-size:96px">Hâlâ <i class="red">onay bekleyen</i><br>biri var mı?</div><svg id="plane" style="top:660px;width:340px;height:340px;margin:-170px 0 0 -170px" viewBox="0 0 24 24" fill="none" stroke="#C8161F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z" fill="#fff"/></svg><div class="lab r" id="g1" style="left:540px;top:960px;font-size:76px;padding:16px 44px 22px">Bu videoyu ona gönder</div><div class="src" style="top:1120px;font-size:38px">@ferhat.cerrahligil · Bağımsız Herbalife Distribütörü</div></div>
+<script>
+const $=id=>document.getElementById(id);
+{let h='',n=0;[[4,1000],[4,890],[3,780],[1,670]].forEach(([c,y])=>{for(let i=0;i<c;i++){n++;h+=`<div class="br" id="bk${n}" style="left:${540-c*110+i*220+6}px;top:${y}px;width:208px;height:98px">${n}. ay</div>`}});$('wall').innerHTML=h;
+let r='';for(let i=0;i<3;i++)r+=`<div id="r${i}" style="position:absolute;left:540px;top:600px;border:8px solid #FFD21F;border-radius:50%;transform:translate(-50%,-50%)"></div>`;$('w0').innerHTML=r;}
+for(const s of document.querySelectorAll('.sl')){const d=document.createElement('div');d.className='inner';while(s.firstChild)d.appendChild(s.firstChild);s.appendChild(d);}
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));const pr=(t,a,b)=>cl((t-a)/(b-a));
+const io=k=>k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;const eo=k=>1-Math.pow(1-k,3);const back=k=>{const c=1.7;return 1+(c+1)*Math.pow(k-1,3)+c*Math.pow(k-1,2);};
+const lerp=(a,b,k)=>a+(b-a)*k;
+function pop(id,t,a,base='translate(-50%,-50%)'){const k=pr(t,a,a+.25);const e=$(id);e.style.opacity=k;e.style.transform=base+` scale(${lerp(.5,1,back(k))})`;}
+function rise(id,t,a,rot=0){const k=pr(t,a,a+.35);const e=$(id);e.style.opacity=k;e.style.transform=`translateY(${lerp(90,0,io(k))}px) rotate(${lerp(rot+5,rot,k)}deg)`;}
+function fade(id,t,a){$(id).style.opacity=pr(t,a,a+.3);}
+function show(id){for(const s of document.querySelectorAll('.sl'))s.style.display=s.id===id?'block':'none';}
+
+const sc0=(id,k,b='translate(-50%,-50%)')=>$(id).style.transform=b+` scale(${k})`;
+const cen='translate(-50%,-50%)';
+function render(sc,t){ show(sc);
+ if(sc==='sonuk'){const k=pr(t,3.35,3.75);$('so1').style.filter=`grayscale(${k}) brightness(${1-.45*k})`;sc0('so1',1-.12*io(k));rise('so2',t,2.84);rise('so3',t,3.02);rise('so4',t,3.2);pop('so5',t,3.0);}
+ if(sc==='balon'){rise('ba1',t,5.7,-2);rise('ba2',t,6.56,2);rise('ba3',t,7.3,-1);}
+ if(sc==='kim'){$('k0').style.opacity=1;sc0('k0',lerp(.7,1,back(pr(t,9.74,10.0))));const k=pr(t,12.1,12.45);$('k1').style.opacity=k;$('k1').style.transform=`translateY(${lerp(60,0,io(k))+780*(1-io(pr(t,12.85,13.1)))}px)`;
+  {const g=pr(t,9.85,10.15),c=pr(t,12.8,13.05);$('kf').style.opacity=g*(1-c);$('kf').style.transform=`translateY(${lerp(120,0,io(g))-60*c}px) scale(${(1+.035*pr(t,10,12.8))*lerp(1,.8,io(c))}) rotate(${lerp(3,-1.5,io(g))}deg)`;}
+  const dv=pr(t,12.95,13.15);$('kz').style.opacity=dv;
+  const w=pr(t,13.3,15.5);for(let i=0;i<5;i++)$('d'+i).style.opacity=((w*5>i+.2)?1:.25)*dv;$('k2').style.opacity=pr(t,13.2,13.4);$('k2').style.left=lerp(150,920,w)+'px';sc0('k2',1,`translate(-50%,calc(-50% - ${28*Math.abs(Math.sin(w*Math.PI*5))}px))`);
+  fade('k3',t,13.1);$('k3n').textContent=Math.max(1,Math.min(7,Math.ceil(7*pr(t,13.1,14.0))));fade('k4',t,13.96);}
+ if(sc==='fikir'){const on=pr(t,16.62,16.8);$('f1').style.filter='grayscale(1) brightness(.6)';const out=1-pr(t,17.4,17.6);$('f1').style.opacity=(1-on)*out;$('f1b').style.opacity=on*out;sc0('f1b',1+.1*Math.sin(Math.PI*pr(t,16.62,17.0)));$('glow').style.opacity=on*out;$('f2').style.opacity=on*out;
+  rise('h1',t,17.5,-1.5);pop('h1e',t,17.7);rise('h2',t,19.0,1.5);pop('h2e',t,19.2);}
+ if(sc==='yil'){const n=12*pr(t,21.3,24.0);for(let i=0;i<12;i++){const o=n>=i+.9;$('m'+i).style.background=o?'#C8161F':'#fff';$('m'+i).style.color=o?'#fff':'#c9bda6';$('m'+i).style.transform=o?'scale(1.04)':'scale(1)';}
+  sc0('y2',lerp(1.7,1,back(pr(t,21.05,21.35))));pop('y3',t,24.5);pop('y4',t,25.32);}
+ if(sc==='neden'){const k=pr(t,28.1,28.4);$('n1').style.opacity=k;sc0('n1',lerp(.5,1,back(k))*(1+.05*Math.sin(t*7)));fade('n2',t,28.64);rise('n3',t,29.5,-1.5);$('n4').style.width=780*io(pr(t,30.2,30.6))+'px';pop('n5',t,30.85);}
+ if(sc==='soru'){const k=pr(t,32.7,33.0);$('q0').style.transform=`scale(${lerp(.8,1,back(k))})`;pop('q1',t,34.2);pop('q1b',t,34.5);rise('q2',t,36.35,-1);}
+ if(sc==='emek'){for(let i=1;i<=12;i++){const a=41.6+(i-1)*.19,k=pr(t,a,a+.16);$('bk'+i).style.opacity=k;$('bk'+i).style.transform=`translateY(${lerp(-90,0,io(k))}px)`;}pop('e1',t,43.75);}
+ if(sc==='alinti'){const k=pr(t,45.9,46.3);$('a1').style.opacity=k;$('a1').style.transform=`translateY(${lerp(50,0,io(k))}px)`;fade('a2',t,49.0);const j=pr(t,49.1,49.4);$('a3').style.opacity=j;sc0('a3',lerp(.5,1,back(j)));}
+ if(sc==='marka'){const k=pr(t,51.9,52.5);$('w1').style.opacity=1-k;sc0('w1',1+k);$('w2').style.opacity=k;sc0('w2',lerp(.35,1,back(k)));for(let i=0;i<3;i++){const u=((t-50.65)*.6+i/3)%1;const s=lerp(260,1150,u);$('r'+i).style.width=s+'px';$('r'+i).style.height=s+'px';$('r'+i).style.opacity=(1-u)*.8;}fade('w3',t,52.3);}
+ if(sc==='fatura'){$('t0').style.opacity=1-pr(t,56.0,56.2);const k=pr(t,56.1,56.5);$('t1').style.opacity=k;$('t1').style.transform=`translateY(${lerp(120,0,io(k))}px) rotate(-1.2deg)`;pop('t2',t,58.7,'');pop('t3',t,60.5,'');}
+ if(sc==='adim'){rise('s0',t,61.4);rise('s1',t,62.5);rise('s2',t,63.55);['s0','s1','s2'].forEach((s,i)=>{const n=[62.5,63.55,99][i];if(t>n)$(s).style.opacity=lerp(1,.5,pr(t,n,n+.25));});}
+ if(sc==='onay'){const k=pr(t,65.98,66.25);$('o3').style.opacity=k;$('o3').style.transform=`scale(${lerp(.6,1,back(k))})`;$('o2').style.opacity=1-.35*k;}
+ if(sc==='cevap'){const k=pr(t,67.35,67.65);$('c0').style.transform=`scale(${lerp(.75,1,back(k))})`;fade('c1',t,69.74);const j=pr(t,71.9,72.1);$('c2').style.opacity=j;$('c2').style.transform=`rotate(-5deg) scale(${lerp(2.1,1,io(j))})`;}
+ if(sc==='gonder'){const k=io(pr(t,77.0,77.7));$('plane').style.transform=`translate(${6*Math.sin(t*3)}px,${-14*Math.sin(t*4)}px) scale(${lerp(1,1.16,k)}) rotate(${lerp(0,-8,k)}deg)`;pop('g1',t,76.5);}
+}
+window.render=render;
+</script></body></html>
