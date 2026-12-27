@@ -21,7 +21,7 @@
 | — | Kendimle haftalık toplantı (kişisel · pazar 15 dk) | Senaryo hazır (~57 sn, viral 4.2), çekim bekleniyor | Hafta 2026-12-24 · gün/süre/adımlar Ferhat'ın düzenine göre düzeltilecek |
 | — | Bulaşık makinesi takan besteci (hikâye · Philip Glass) | Senaryo hazır (~60 sn, viral 4.8), çekim bekleniyor | Hafta 2026-12-24 · portre Wikimedia (CC) |
 | — | YouTube uzun video · Haftada 168 saat (yatay, ~10 dk) | Senaryo hazır: `senaryolar/2026-12-15_YT_Uzun_168_Saat.txt` | İlk yatay video · ücretsiz çizelge hazır: `teslim/168_Saat_Cizelgesi.pdf` (kaynak `projeler/yt_168_saat/`) · Drive linki açıklamadaki [LİNK] yerine |
-| — | Gün 4 · Herkesin onayını bekleme ("Çevrem ne der?") | Çekildi ve kurgulandı (2026-12-27, 72 sn, v2), paylaşım bekliyor | Hikâye v2 ile aynı; açılış 2 sn'ye indi, "Çevrem ne der?" sorusu eklendi · tek çağrı PLAN · `senaryolar/2026-12-10_Gun4_Herkesin_Onayini_Bekleme.txt` |
+| 2026-12-27 | Gün 4 · Herkesin onayını bekleme ("Çevrem ne der?") | Paylaşıldı (72 sn, v2) · 48 saat istatistiği bekleniyor (29 Aralık) | Hikâye v2 ile aynı; açılış 2 sn'ye indi, "Çevrem ne der?" sorusu eklendi · tek çağrı PLAN · `senaryolar/2026-12-10_Gun4_Herkesin_Onayini_Bekleme.txt` |
 | — | Gün 5 · "Çok geç" diye bir şey yok | Senaryo hazır (viral 4.6), çekim bekleniyor | Yorum sorusu, PLAN yok |
 | — | Gün 6 · 5.126 kez olmadı | Senaryo v2 hazır (konu odaklı, isim/marka yok, viral 4.8), çekim bekleniyor | Vazgeçmemek |
 | — | Mark Hughes ve Jim Rohn · Bir amaç ve doğru insan | Beklemede: v3 Ferhat'ın içine sinmedi, paylaşılmayabilir | Hikâye · `senaryolar/2026-12-10_Mark_Hughes_ve_Jim_Rohn.txt` |
