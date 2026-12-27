@@ -63,3 +63,8 @@ Beslenme alışkanlıkları koçu
 💬 Gününü konuşalım: “DÜZEN” yaz
 Bağımsız Herbalife Distribütörü
 ```
+
+## Sonuç kaydı: eski protein cipsi videosu (2026-12-27)
+- 1.322 görüntülenme, **müşteri 0** (Ferhat). Kaç kişinin "cips" yazdığı bilinmiyor. Kanca kilo + ürün, 5-22. sn aralıksız ürün, puan 2,6.
+- Tek örnek, kesin kanıt değil; ama izlenme tek başına müşteri getirmiyor. Öneri: arşivle, koltuk sahnesini video 3 ve 5'te kullan.
+- Yeni videolarda her biri için not edilecek: mesaj atan → cevap veren → 3. gün hâlâ konuşan → ürünü soran → müşteri (kadın/erkek).
