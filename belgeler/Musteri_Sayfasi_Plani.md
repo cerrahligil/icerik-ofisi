@@ -73,3 +73,12 @@ Bağımsız Herbalife Distribütörü
 - 9,6 bin görüntülenme, 20 beğeni, 2 yeniden paylaşım, 3 gönderme. "Tekrar Öne Çıkar" düğmesi var: gönderi daha önce ÖNE ÇIKARILMIŞ, izlenmenin ne kadarı reklam bilinmiyor.
 - İyi: "Tek başıma mı kalacağım?" itirazı, 4 adım, tek çağrı (DESTEK). Zayıf: kapak programı bilene konuşuyor, ürün şartı son karede çıkıyor, tarih geçmiş (20-29 Ekim), 5 karede 5 ayrı stil.
 - Tekrar öne çıkarılmaz (ürün/Herbalife geçiyor). Fikir havuzu: Reels 7 "Başlayınca tek başıma mı kalacağım?"
+
+### Fit Maraton reklam rakamları (12 Ekim gönderisi, ekran görüntüsü 2026-12-27)
+- Toplam 9.661 görüntüleme / 6.482 erişim. Reklam: 8.631 görüntüleme (%89) / 6.264 erişim. Reklam dışı ~1.030.
+- Harcama 643,67 TL (bütçe 1.500), 3 gün, 2 mesajlaşma, mesaj başına 321,84 TL. 15 profil ziyareti, 1 takip.
+- Beğeni: reklamdan 6 (%0,07), reklam dışı 14 (~%1,4).
+- Gören: kadın %89, erkek %10,7 · 25-34 yaş %56 · Mersin %33, Gaziantep %23, Hatay %18, Adana %16, Osmaniye %11.
+- Düzeltme: "davet gönderileri tutuyor" yorumu reklam payı bilinmeden yapılmıştı; geçerli sayılmaz. "Sadece kadınlar geldi" sonucu da konudan değil
+  reklamın kadınlara gösterilmesinden olabilir (su gönderisinin rakamları görülmedi).
+- Öneri: bu sayfada 6 video ve 10 sohbet tamamlanana kadar reklam yok.
