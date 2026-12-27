@@ -45,3 +45,21 @@ Açıklama: Su içmeyi sürekli unutanlardan mısın? 7 gün boyunca küçük ad
   - Kallaway: kurgu stili zaten kullanılıyor.
 - Uzak durulacaklar: kilo ve gelir mesajları, "3 ayda 100 bin" gibi vaatler, uzman gibi konuşma.
 - **Ferhat'ın kararı:** Odak Reels. Beslenme koçluğu ile kişisel marka; Herbalife olduğu belli, ürün ön planda değil, satıcı gibi görünmek yok. İlk 5: `senaryolar/2026-12-27_Musteri_Sayfasi_Ilk_5_Reels.txt`.
+
+## Bio (2026-12-27, Instagram sınırı 150 karakter)
+İsim: Ferhat Cerrahlıgil | Beslenme Alışkanlıkları
+
+Önerilen:
+```
+Ne yiyeceğini biliyor ama düzene sokamıyor musun?
+🍽️ Liste yok, küçük alışkanlıklar var
+💬 Mesajla “DÜZEN” yaz
+Bağımsız Herbalife Distribütörü
+```
+"Koç" ifadesine Herbalife/sponsor izin verirse:
+```
+Beslenme alışkanlıkları koçu
+🍽️ Liste yok, günlük düzen var
+💬 Gününü konuşalım: “DÜZEN” yaz
+Bağımsız Herbalife Distribütörü
+```
