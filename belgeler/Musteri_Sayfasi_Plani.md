@@ -68,3 +68,8 @@ Bağımsız Herbalife Distribütörü
 - 1.322 görüntülenme, **müşteri 0** (Ferhat). "Cips" yazan da 0: kayıp sohbette değil, video ve çağrıda. Kanca kilo + ürün, 5-22. sn aralıksız ürün, puan 2,6.
 - Tek örnek, kesin kanıt değil; ama izlenme tek başına müşteri getirmiyor. Öneri: arşivle, koltuk sahnesini video 3 ve 5'te kullan.
 - Yeni videolarda her biri için not edilecek: mesaj atan → cevap veren → 3. gün hâlâ konuşan → ürünü soran → müşteri (kadın/erkek).
+
+## Sonuç kaydı: "Fit maratonda destek nasıl işler?" kaydırmalı (2026-12-27)
+- 9,6 bin görüntülenme, 20 beğeni, 2 yeniden paylaşım, 3 gönderme. "Tekrar Öne Çıkar" düğmesi var: gönderi daha önce ÖNE ÇIKARILMIŞ, izlenmenin ne kadarı reklam bilinmiyor.
+- İyi: "Tek başıma mı kalacağım?" itirazı, 4 adım, tek çağrı (DESTEK). Zayıf: kapak programı bilene konuşuyor, ürün şartı son karede çıkıyor, tarih geçmiş (20-29 Ekim), 5 karede 5 ayrı stil.
+- Tekrar öne çıkarılmaz (ürün/Herbalife geçiyor). Fikir havuzu: Reels 7 "Başlayınca tek başıma mı kalacağım?"
