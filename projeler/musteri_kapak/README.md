@@ -1,4 +1,4 @@
 # Müşteri sayfası kapakları
-Seri "Önce Alışkanlık": koyu yeşil ve krem dönüşümlü, sarı başlık kutusu, aynı portre. Ferhat'ın fotoğrafı ve çıktılar repoya girmez (`teslim/`).
+Seri "Önce Alışkanlık". Stil Ferhat'ın standart kapağı (`../gun4/kapak.html`): yeşil çizgili fon, eğik sarı kutu, iki balon, emojili soru. Fotoğraf ve çıktılar repoya girmez (`teslim/`).
 1. `python3 kes.py foto.jpg ../../teslim/ferhat_portre.png`
 2. `node kapak.js` (yeni video: `V` listesine satır ekle)

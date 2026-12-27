@@ -6,7 +6,8 @@ description: Kurgulanan video için Reels kapağı, profil ızgarası önizlemes
 
 ## Kapak
 - 1080x1920, ana öğeler ortadaki 1080x1440 alanda. Profil ızgarasında 3:4 kırpılır, önizlemeyle kontrol et.
-- Stil: Ferhat'ın en ifadeli karesi + kalın başlık ve italik el yazısı karışık + kırmızı vurgu. Seri kapakları birbirine benzesin.
+- **Standart stil (Ferhat, 2026-12-27), iki sayfada da:** `projeler/gun4/kapak.html`. Yeşil çizgili fon, sarı çerçeveli seri etiketi, beyaz üst satır, eğik sarı kutuda siyah ana kelime, emojili soru satırı, Ferhat'ın portresi ve iki yanında birer balon. Sıfırdan yeni stil deneme.
+- Müşteri sayfası için hazır üretici: `projeler/musteri_kapak/kapak.js`.
 - Teslim:
   - `<Konu>_Reels_Kapak.png`
   - `<Konu>_Kapak_profil_onizleme.jpg` (3 sütunlu ızgara taklidi)
