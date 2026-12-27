@@ -3,6 +3,8 @@
 Ana sayfadan (@ferhat.cerrahligil) ayrı, beslenme alışkanlıkları sayfası. **Amaç: müşteri bulmak** (Ferhat, 2026-12-27).
 Kullanıcı adı ekran görüntüsündeki filigrandan okundu.
 
+> **SU GRUBU İPTAL (Ferhat, 2026-12-27).** Önceki su davetine sadece kadınlar geldi, erkeklerden pek ilgilenen olmadı. Aşağıdaki "Yol", "İlk gönderi" ve "Mesajlar" bölümleri su konusuyla KULLANILMAZ, sadece arşiv. Yeni konu seçilecek; öneri: 7 günlük kahvaltı düzeni (Ferhat onayı bekleniyor).
+
 ## Durum (2026-12-27)
 - 297 takipçi, 22 gönderi, son 30 günde 783 görüntüleme. Medyan gönderi ~790.
 - En çok görülenler: maraton daveti 22 bin, "20 kişi arıyorum" (7 günlük su) 12,9 bin, "Fit maratonda destek" 9.661. Üçü de katılım daveti.
