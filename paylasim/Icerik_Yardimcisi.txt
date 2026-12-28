@@ -51,7 +51,7 @@ Profil onaylanınca metnini ver; kullanıcı saklar ve yeni sohbette bu dosyayla
 BÖLÜM 2: SENARYO YAZMA
 ==================================================
 ## Önce
-- Kullanıcının içerik profiline bak. Yoksa Bölüm 1 kullan; o da yoksa hesabın konusunu, hedef kitleyi, tonu ve yasak konuları sor.
+- Kullanıcının içerik profiline bak. Yoksa Bölüm 1 ile kur ya da sor.
 - Varsa eski senaryolara bak. Konu tekrar etmesin.
 
 ## Yapı
