@@ -31,4 +31,4 @@ Diğer pozlar: her istekte bu kare `imageReferences` olarak verilir.
 - Kareler toplu indirilir, bekleme dolmadan istek gönderilmez.
 
 ## Kapaklar (Ferhat, 2026-12-29)
-- Kapaklar gerçek fotoğrafla hazırlanır, çizim karakterle değil. Şablon: `kapak/kapak.js`. Kıyafetteki marka logosu etiket veya şeritle kapatılır.
+- Kapaklar gerçek fotoğrafla, Ferhat'ın istediği düzende hazırlanır: kişi arka plandan ayrılır, çizgili renkli zemin, üstte küçük etiket, sarı kutuda büyük kelime, iki yanda konuşma balonu. Kişisel markanın yeşili ve sloganı kullanılmaz (turuncu, pembe vb.). Şablon: `kapak/kapak.js`. Marka logosu isim etiketi ve alt karartmayla kapatılır.
