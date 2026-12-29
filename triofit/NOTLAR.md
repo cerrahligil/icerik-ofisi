@@ -33,3 +33,7 @@
 - Ayarlar: `esra_03_kahve/` (`ses.py`, `kurgu.py`, `paylasim.txt`).
 - Giriş (v2): Esra'dan önce gerçek kahve görüntüsü (makineden fincana dökülen, sonra dumanı tüten fincan). Kaynak: Mixkit 41865 ve 43935, Stock Video Free License (ticari kullanım serbest, atıf şart değil). Dosyalar `<calisma>/kahve/` içine indirilir.
 - v3: "Kollarını yukarı uzat, güzelce esne" cümlesinde Esra'nın çekimi olmadığı için yalnız o bölümde çizim karakter kullanıldı (Ferhat istedi). Görsel: Canva `MAHfI8AOoq0`, "TrioFit24 cizimler" sayfa 6. Çalışma klasöründe `esne.png` adıyla durur.
+
+## Kapak arka planı (tüm TrioFit24 kapakları)
+- Ferhat: çizgili arka plan kişisel markanın kapaklarını çağrıştırıyor, TrioFit24'e özgü olsun; beslenme, spor ve zihni hatırlatsın. Yazı düzeni aynı kalabilir.
+- Yeni düzen (`kapak/kapak.js`): üç renk dilimi. Beslenme yeşil, spor turuncu, zihin mor; her dilimde kendi ikonları. Üstteki büyük dilim videonun konusudur (`konu`). Çizgili arka plan TrioFit'te kullanılmaz.
