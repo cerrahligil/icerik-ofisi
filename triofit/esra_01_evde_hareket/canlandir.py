@@ -47,19 +47,40 @@ def yuk(n,ad,el,ust,alt,mik):
     return [ex.submit(f,i) for i in range(N)]
 jobs+=yuk('koridor2','koridor',[(690,985,105,48,0)],900,1230,75)
 jobs+=yuk('banyo2','banyo',[(445,1048,58,38,40),(655,1022,62,36,35)],880,1360,80)
-# dans: sag kolu omuzdan ayirip dondur
-pol=np.array([[585,338],[650,352],[705,420],[770,600],[805,730],[925,790],[925,850],[765,840],[700,775],[655,752],[652,640],[646,520],[618,470],[596,400]],np.int32)
-km=np.zeros((H,Wd),np.uint8); cv2.fillPoly(km,[pol],255); arm=cv2.bitwise_and(a,km); gov=cv2.bitwise_and(a,cv2.bitwise_not(cv2.erode(km,np.ones((5,5)))))
-_c,_l,_s,_=cv2.connectedComponentsWithStats((gov>30).astype(np.uint8)); gov=np.where(_l==1+np.argmax(_s[1:,4]),gov,0).astype(np.uint8)
-D=16
+# dans: kolun omuzdan uzak kismi dondurulur; omuz ve koltuk alti her karede egriyle yeniden cizilir
+KOL=np.array([[664,515],[720,508],[765,650],[772,700],[800,770],[930,775],[930,850],[765,832],[700,790],[648,692],[664,680]],np.int32)
+GOV=np.array([[640,300],[1000,300],[1000,840],[634,840],[632,722],[645,712],[653,690],[653,600],[660,540],[660,340]],np.int32)
+def maske(p,b):
+    k=np.zeros((H,Wd),np.uint8); cv2.fillPoly(k,[p],255); return cv2.GaussianBlur(k,(0,0),b)/255. if b else k/255.
+KZ=np.array(np.median(im[560:640,560:600].reshape(-1,3),0),np.float32); CZ=np.array([38,34,34],np.float32); PV=np.array([645.,425.])
+arm=a*maske(KOL,1.2)*np.clip((Y-515)/60,0,1); gov=a*(1-maske(GOV,.8)); D=16
+_c,_l,_s,_=cv2.connectedComponentsWithStats((gov>30).astype(np.uint8)); gov=np.where(cv2.dilate((_l==1+np.argmax(_s[1:,4])).astype(np.uint8),np.ones((5,5)))>0,gov,0)
+W2=1320; Y2,X2=np.mgrid[0:H,0:W2].astype(np.float32)  # genis tuval: acilan el kesilmesin
+im,arm,gov=[cv2.copyMakeBorder(v,0,0,0,W2-Wd,cv2.BORDER_CONSTANT) for v in (im,arm,gov)]
+kat=lambda m:np.dstack([im.astype(np.float32)*(m[...,None]/255.),m.astype(np.float32)])
+ust=lambda alt,on:alt*(1-on[...,3:]/255.)+on
+def boya(m,c): return np.dstack([c*(m[...,None]/255.),m]).astype(np.float32)
+def bez(p0,p1,p2,p3,n=60):
+    t=np.linspace(0,1,n)[:,None]; return (1-t)**3*p0+3*t*(1-t)**2*p1+3*t*t*(1-t)*p2+t**3*p3
+def ciz(yol,dolu,kal=2):
+    m=np.zeros((H,W2),np.uint8); q=np.round(np.asarray(yol)*16).astype(np.int32)
+    if dolu: cv2.fillPoly(m,[q],255,cv2.LINE_AA,4)
+    else: cv2.polylines(m,[q],False,255,kal,cv2.LINE_AA,4)
+    return m.astype(np.float32)
 def dans(i):
-    f=i/D*2*np.pi; sw,bo=np.sin(f),abs(np.sin(f)); ang=62+38*np.sin(f)
-    M=cv2.getRotationMatrix2D((632,428),ang,1); q=np.dstack([im.astype(np.float32)*(arm[...,None]/255.),arm.astype(np.float32)]); kol=cv2.warpAffine(q,M,(Wd,H),flags=cv2.INTER_LINEAR)
-    g=np.dstack([im.astype(np.float32)*(gov[...,None]/255.),gov.astype(np.float32)]); p=g*(1-kol[...,3:]/255.)+kol
-    al=p[...,3].clip(0,255).astype(np.uint8); al=cv2.morphologyEx(al,cv2.MORPH_CLOSE,np.ones((5,5))); ot=cv2.GaussianBlur(cv2.dilate(al,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(9,9))),(3,3),0).astype(np.float32)
-    ot=np.dstack([ot*(40/255.),ot*(32/255.),ot*(30/255.),ot]); p=ot*(1-p[...,3:]/255.)+p
-    up=np.clip((1560-Y)/1460,0,1); hip=np.exp(-((Y-820)/300)**2)
-    dx=70*sw*up**1.3-46*sw*hip; dy=34*(1-bo)*(1-sm((Y-800)/650))
-    p=cv2.remap(p,(X-dx).astype(np.float32),(Y-dy).astype(np.float32),cv2.INTER_LINEAR,borderValue=0); yaz(f'dans_{i}',p,.56,235,420)
+    f=i/D*2*np.pi; sw,bo=np.sin(f),abs(np.sin(f)); ang=59+33*np.sin(f); r=np.deg2rad(ang)
+    M=cv2.getRotationMatrix2D(tuple(PV),ang,1); dn=lambda x,y:M@np.array([x,y,1.])
+    kol=cv2.warpAffine(kat(arm),M,(W2,H),flags=cv2.INTER_LINEAR)
+    A=np.array([636.,356.]); B=dn(733,580); yon=np.array([np.sin(r),np.cos(r)]); L=np.linalg.norm(B-A)
+    u1=bez(A,A+np.array([.97,.22])*L*.42,B-yon*L*.36,B)
+    E,F=dn(652,694),np.array([651.,650.]); G=dn(662,590); al=np.vstack([bez(E,dn(654,665),dn(661,625),G,25),bez(G,dn(663,520),np.array([659.,515.]),F)[1:]])
+    dol=np.vstack([u1,[dn(700,600)],[dn(690,680)],al,[[600,650],[600,380]]])
+    p=ust(kat(gov),boya(ciz(dol,1),KZ)); p=ust(p,kol)
+    p=ust(p,boya(cv2.GaussianBlur(ciz(al[8:-4]+np.array([-3,-5]),0,9),(0,0),3)*.35,np.array([190,205,215],np.float32)))
+    p=ust(p,boya(ciz(u1,0),CZ)); p=ust(p,boya(ciz(al,0),CZ))
+    m=p[...,3].clip(0,255).astype(np.uint8); p=ust(boya(cv2.GaussianBlur(cv2.dilate(m,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(5,5))),(3,3),0).astype(np.float32),CZ),p)
+    up=np.clip((1560-Y2)/1460,0,1); hip=np.exp(-((Y2-820)/300)**2)
+    dx=70*sw*up**1.3-46*sw*hip; dy=34*(1-bo)*(1-sm((Y2-800)/650))
+    p=cv2.remap(p,(X2-dx).astype(np.float32),(Y2-dy).astype(np.float32),cv2.INTER_LINEAR,borderValue=0); yaz(f'dans_{i}',p,.56,235,420)
 jobs+=[ex.submit(dans,i) for i in range(D)]
 for j in jobs: j.result()
