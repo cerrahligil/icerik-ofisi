@@ -31,3 +31,4 @@
 - Esra'nın kendi videosu + ayrı ses kaydı. Videonun kendi sesi kapalı, hareketler sese göre eşleştirildi.
 - Ferhat: "Yalnız video olacak, karakter hareket etmesin" ve "Logo silmeyelim". Gerçek video gelince çizim karakter eklenmez, kıyafet logosu silinmez.
 - Ayarlar: `esra_03_kahve/` (`ses.py`, `kurgu.py`, `paylasim.txt`).
+- Giriş (v2): Esra'dan önce gerçek kahve görüntüsü (makineden fincana dökülen, sonra dumanı tüten fincan). Kaynak: Mixkit 41865 ve 43935, Stock Video Free License (ticari kullanım serbest, atıf şart değil). Dosyalar `<calisma>/kahve/` içine indirilir.

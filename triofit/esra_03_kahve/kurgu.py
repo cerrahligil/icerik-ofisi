@@ -55,8 +55,28 @@ for k in say:
 def bas(im,k,dy=0):
     y0,y1,c_,a=YZ[k]; y0+=dy; y1+=dy; im[y0:y1]=(im[y0:y1]*(1-a)+c_*a).astype(np.uint8)
 R=[('r1',m(23.35)+.05,m(23.35)+3.5),('r2',m(26.4)+.05,m(26.4)+2.6)]
+# Giris: gercek kahve goruntuleri (Mixkit, Stock Video Free License). (dosya, bas, bit, klip basi, yatay merkez, parlaklik)
+KH=[('41865',0,m(5.1),1.0,.5,1.35),('43935',m(5.1),m(6.62),1.0,.62,1.5)]; KF={}
+for d_,a_,b_,k0,mx_,pr in KH:
+    c=cv2.VideoCapture(f'{W}/kahve/{d_}.mp4'); fp=c.get(5); c.set(1,int(k0*fp)); L_=[]
+    while len(L_)<(b_-a_)*fp+3:
+        ok,f=c.read()
+        if not ok: break
+        L_.append(f)
+    KF[d_]=(L_,fp)
+def kahve(t):
+    for d_,a_,b_,k0,mx_,pr in KH:
+        if a_<=t<b_:
+            L_,fp=KF[d_]; f=L_[min(int((t-a_)*fp),len(L_)-1)]; h,w=f.shape[:2]; k=1920/h*(1.02+.035*(t-a_)); k=max(k,1080/w)
+            x=min(max(mx_*w,540/k),w-540/k); g=cv2.warpAffine(f,np.float32([[k,0,540-x*k],[0,k,960-h/2*k]]),(1080,1920),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE).astype(np.float32)/255
+            return (255*(1-(1-g)**pr)).clip(0,255).astype(np.uint8)
 def kare(i):
-    t=i/30; s,z=kaynak(t); x=s*30; a=int(min(x,len(F)-1)); f=F[int(min(round(x),len(F)-1))]
+    t=i/30; g=kahve(t)
+    if g is not None:
+        for j,d in enumerate(DURUM):
+            if d[0]<=t<d[1]: bas(g,j)
+        return g
+    s,z=kaynak(t); x=s*30; a=int(min(x,len(F)-1)); f=F[int(min(round(x),len(F)-1))]
     f=renk(f); k=1.5*z; M=np.float32([[k,0,540-360*k],[0,k,(330-220*k) if z>1.03 else 0]])
     g=cv2.warpAffine(f,M,(1080,1920),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE); g=cv2.addWeighted(g,1.25,cv2.GaussianBlur(g,(0,0),1.6),-.25,0)
     for j,d in enumerate(DURUM):
