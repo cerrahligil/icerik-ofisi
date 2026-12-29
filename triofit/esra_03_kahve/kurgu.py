@@ -55,7 +55,7 @@ for k in say:
 def bas(im,k,dy=0):
     y0,y1,c_,a=YZ[k]; y0+=dy; y1+=dy; im[y0:y1]=(im[y0:y1]*(1-a)+c_*a).astype(np.uint8)
 R=[('r1',m(23.35)+.05,m(23.35)+3.5),('r2',m(26.4)+.05,m(26.4)+2.6)]
-# Giris (v4): Blender ile mutfakta ev tipi kahve makinesi. ../blender/kahve.py: SAHNE=4 KARE=69 -> <calisma>/kahve3b/g1, SAHNE=5 KARE=68 -> g2 (720 genislik, 16 ornek)
+# Giris (v4): Blender ile mutfakta ev tipi kahve makinesi. ../blender/kahve.py: SAHNE=4 KARE=69 -> <calisma>/kahve3b/g1, SAHNE=5 KARE=68 -> g2 (720 genislik, 16 ornek, HIZLI=1 ADIM=2; DOLUM=0,.5 ve .5,1; sonra birlestir.py doldur)
 # (klasor, bas, bit, duman: ilk ve son karede fincan agzinin x,y'si ve olcek, 1080x1920 icinde)
 KH=[('g1',0,2.3,((540,1235,.42),(540,1235,.46))),('g2',2.3,m(6.62),((540,1165,.95),(540,1165,1.)))]
 def duman(g,t,x0,y0,k):  # yukari kivrilarak cikan iki ince duman
@@ -71,16 +71,13 @@ def kahve(t):
             g=cv2.resize(cv2.imread(f'{W}/kahve3b/{d_}/k_{int(round((t-a_)*30))+1:04d}.png'),(1080,1920),interpolation=cv2.INTER_LANCZOS4); g=cv2.addWeighted(g,1.3,cv2.GaussianBlur(g,(0,0),1.6),-.3,0)
             if du: v_=(t-a_)/(b_-a_); duman(g,t,*[p_+(q_-p_)*v_ for p_,q_ in zip(*du)])
             return g
-# Esneme: Esra'nin videosunda bu hareket yok, yalniz burada cizim karakter var (Ferhat istedi)
-EA,EB=m(29.15),m(33.2); EZ=cv2.imread(W+'/esne.png'); XX,YY=np.meshgrid(np.arange(1080,dtype=np.float32),np.arange(1920,dtype=np.float32))
+# Esneme: Esra'nin videosunda bu hareket yok; mutfakta arkadan gorunen 3D karakter. ../blender/esneme.py: SAHNE=6 KARE=107 -> <calisma>/kahve3b/g3
+EA,EB=m(29.15),m(33.2); YY=np.arange(1920,dtype=np.float32)[:,None,None]
 def yum(x): x=np.clip(x,0,1); return x*x*(3-2*x)
-UST=yum((830-YY)/760); YAN=yum((XX-120)/200)*(1-yum((XX-700)/170))  # kalcadan yukari artar; kahve makinesine degmez
-GOLGE=(1-.62*(1-yum((YY-300)/170)))[...,None]  # yazi okunsun diye ustte koyuluk
+GOLGE=1-.5*(1-yum((YY-300)/260))  # yazi okunsun diye ustte koyuluk
 def esne(t):
     if not EA<=t<EB: return None
-    u=t-EA; uz=-34+62*yum(u/1.6); e0=m(31.56)-EA; eg=55*np.sin(np.pi*2*np.clip((u-e0+.35)/(EB-EA-e0+.35),0,1))
-    g=cv2.remap(EZ,(XX-eg*UST*YAN).astype(np.float32),(YY+uz*UST*YAN).astype(np.float32),cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE); k=.9+.006*u
-    g=cv2.warpAffine(g,np.float32([[k,0,1080-1080*k],[0,k,1812-1630*k]]),(1080,1920),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+    k=min(int(round((t-EA)*30))+1,107); g=cv2.resize(cv2.imread(f'{W}/kahve3b/g3/k_{k:04d}.png'),(1080,1920),interpolation=cv2.INTER_LANCZOS4)
     return (g*GOLGE).astype(np.uint8)
 def kare(i):
     t=i/30; g=kahve(t)

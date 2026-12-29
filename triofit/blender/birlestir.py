@@ -1,7 +1,9 @@
 # Bir atlanarak islenen kareleri (ADIM=2) optik akisla 30 kareye tamamlar, dumani ekler.
 # python3 birlestir.py <cikti.mp4> <yukseklik> <klasor1> <kare1> <klasor2> <kare2>   |  cikti .jpg ise ilk/son kareler
-import sys,cv2,glob,subprocess,numpy as np
-OUT,H=sys.argv[1],int(sys.argv[2]);W=H*9//16//2*2;SAH=[(sys.argv[3],int(sys.argv[4])),(sys.argv[5],int(sys.argv[6]))]
+# python3 birlestir.py doldur <klasor> <kare>  |  yalniz eksik ara kareleri klasore yazar (kurgu.py bunlari okur)
+import sys,os,cv2,subprocess,numpy as np
+DOL=sys.argv[1]=='doldur'
+if not DOL:OUT,H=sys.argv[1],int(sys.argv[2]);W=H*9//16//2*2;SAH=[(sys.argv[3],int(sys.argv[4])),(sys.argv[5],int(sys.argv[6]))]
 DU=[((540,1235,.42),(540,1235,.46)),((540,1165,.95),(540,1165,1.))]  # fincan agzi x,y ve olcek (1080x1920)
 def duman(g,t,x0,y0,k):
     H_,W_=560,420;y,x=np.mgrid[0:H_,0:W_].astype(np.float32);u=1-y/H_;a=0
@@ -21,7 +23,11 @@ def kare(s,i):
     d,n=SAH[s];k=i+1;g=oku(d,k)
     if g is None:g=ara(oku(d,k-1),oku(d,k+1))
     g=cv2.resize(g,(1080,1920),interpolation=cv2.INTER_CUBIC);v=i/n;duman(g,i/30+s*2.3,*[p+(q-p)*v for p,q in zip(*DU[s])]);return cv2.resize(g,(W,H),interpolation=cv2.INTER_AREA)
-if __name__=='__main__':
+if DOL:
+    d,n=sys.argv[2],int(sys.argv[3])
+    for k in range(2,n+1,2):
+        if not os.path.exists(f'{d}/k_{k:04d}.png'):cv2.imwrite(f'{d}/k_{k:04d}.png',ara(oku(d,k-1),oku(d,k+1)))
+else:
     if OUT.endswith('jpg'):cv2.imwrite(OUT,np.hstack([kare(s,i) for s,i in((0,0),(0,3),(1,0),(1,3))]));sys.exit()
     p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','17','-preset','slow','-pix_fmt','yuv420p','-movflags','+faststart',OUT],stdin=subprocess.PIPE)
     for s,(d,n) in enumerate(SAH):

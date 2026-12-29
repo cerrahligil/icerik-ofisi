@@ -7,7 +7,7 @@ SAHNE=3: bos stüdyo, solda dev fincan; Esra'nin gercek goruntusu one konur."""
 import bpy,math,os,random,sys
 from mathutils import Vector,noise
 OUT,GEN,ORN=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]);ARA=[int(x) for x in sys.argv[4:6]]
-KAPAK=os.environ.get('KAPAK');SAH=os.environ.get('SAHNE','');DN=int(os.environ.get('KARE',60));DOK=SAH in('2','4','5');STU=os.environ.get('SAHNE')=='3';random.seed(7);bpy.ops.wm.read_factory_settings(use_empty=True);S=bpy.context.scene;N=100
+KAPAK=os.environ.get('KAPAK');SAH=os.environ.get('SAHNE','');DN=int(os.environ.get('KARE',60));DOK=SAH in('2','4','5','6');D0,D1=[float(q) for q in os.environ.get('DOLUM','0,1').split(',')];STU=os.environ.get('SAHNE')=='3';random.seed(7);bpy.ops.wm.read_factory_settings(use_empty=True);S=bpy.context.scene;N=100
 def lin(h):
     c=[int(h[i:i+2],16)/255 for i in(1,3,5)];return [x/12.92 if x<=.04045 else((x+.055)/1.055)**2.4 for x in c]+[1]
 def mat(ad,renk,r,**k):
@@ -129,14 +129,14 @@ if DOK:
         n,pt=22,90;akan=nesne('akis',[(0,0,0)]*(n*(pt+1)),[(i*n+k,i*n+(k+1)%n,(i+1)*n+(k+1)%n,(i+1)*n+k) for i in range(pt) for k in range(n)],akm)
         akan.shape_key_add(name='Temel')
         for fr in range(1,DN+2):
-            kk=akan.shape_key_add(name=f'k{fr}');dip=Zc+.93+.34*fr/DN-.02
+            kk=akan.shape_key_add(name=f'k{fr}');dip=Zc+.93+.34*(D0+(D1-D0)*fr/DN)-.02
             for i in range(pt+1):
                 u=i/pt;z=H-1.12+(dip-(H-1.12))*u;R=(.075-.04*u**.6)*(1+.14*noise.noise(Vector((sx*7,z*2.3+fr*.42,0))))+(.05*max(0,(u-.96)/.04)**2)
                 ox=.018*u*noise.noise(Vector((sx*3,z*1.1+fr*.3,5)));oy=.018*u*noise.noise(Vector((sx*9,z*1.1+fr*.3,8)))
                 for q in range(n):an=2*math.pi*q/n;kk.data[i*n+q].co=(sx*.3+ox+R*math.cos(an),oy+R*math.sin(an),z)
             for f_,v_ in((fr-1,0),(fr,1),(fr+1,0)):kk.value=v_;kk.keyframe_insert('value',frame=f_)
     # yuzey yukselir, halka dalgalar yayilir
-    for fr,z,b_ in((1,.93,.968),(DN,1.27,1.)):yuzey.location.z=Zc+z;yuzey.scale=(b_,b_,1);yuzey.keyframe_insert('location',frame=fr);yuzey.keyframe_insert('scale',frame=fr)
+    for fr,z,b_ in((1,.93+.34*D0,.968+.032*D0),(DN,.93+.34*D1,.968+.032*D1)):yuzey.location.z=Zc+z;yuzey.scale=(b_,b_,1);yuzey.keyframe_insert('location',frame=fr);yuzey.keyframe_insert('scale',frame=fr)
     t=kah.node_tree;bp=[x for x in t.nodes if x.type=='BUMP'][0]
     ayr=nd(t,'ShaderNodeSeparateXYZ');co=[x for x in t.nodes if x.type=='TEX_COORD'][0];mt=nd(t,'ShaderNodeMath',operation='ABSOLUTE');t.links.new(co.outputs['Object'],ayr.inputs[0]);t.links.new(ayr.outputs['X'],mt.inputs[0])
     ck=nd(t,'ShaderNodeMath',operation='SUBTRACT',i1=.3);t.links.new(mt.outputs[0],ck.inputs[0]);bi=nd(t,'ShaderNodeCombineXYZ');t.links.new(ck.outputs[0],bi.inputs[0]);t.links.new(ayr.outputs['Y'],bi.inputs[1])
@@ -147,7 +147,9 @@ if DOK:
     cam.animation_data_clear();od.location=(0,-.2,1.45)
     for fr,loc in((1,(.9,-8.2,5.3)),(DN,(.2,-7.3,4.7))):
         cam.location=loc;cam.rotation_euler=(Vector((0,0,1.9))-Vector(loc)).to_track_quat('-Z','Y').to_euler();cam.keyframe_insert('location',frame=fr);cam.keyframe_insert('rotation_euler',frame=fr)
-if SAH in('4','5'):exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'mutfak.py')).read())
+_d=os.path.dirname(os.path.abspath(__file__))
+if SAH in('4','5','6'):exec(open(_d+'/mutfak.py').read())
+if SAH=='6':exec(open(_d+'/esneme.py').read())
 if STU:
     for q in S.objects:
         if q.type=='LIGHT':q.visible_glossy=q.location.y>-5   # on isigin zemindeki beyaz yansimasi gorunmesin
@@ -157,6 +159,9 @@ S.render.resolution_x=GEN;S.render.resolution_y=GEN*16//9;S.render.resolution_pe
 S.view_settings.view_transform='AgX'
 try:S.view_settings.look='AgX - Medium High Contrast'
 except Exception as e:print(e)
-if ARA:
+if SAH=='6':
+    for f in(range(ARA[0],ARA[1]+1,int(os.environ.get('ADIM',1))) if ARA else [int(q) for q in os.environ['KOY'].split(',')]):
+        karele(f);S.render.filepath=f'{OUT}/k_{f:04d}.png';bpy.ops.render.render(write_still=True)
+elif ARA:
     S.frame_start,S.frame_end=ARA;S.frame_step=int(os.environ.get('ADIM',1));S.render.filepath=OUT+'/k_####.png';bpy.ops.render.render(animation=True)
 else:S.frame_set(int(os.environ.get('KOY',35 if DOK else 45)));S.render.filepath=OUT;bpy.ops.render.render(write_still=True)
