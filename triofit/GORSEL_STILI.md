@@ -5,6 +5,7 @@ Spor, beslenme ve zihin videolarının hepsinde geçerli. Kaliteyi yükseltmek g
 - Karakter her videoda aynı kalır. Önce ana kare üretilir, diğer pozlar o kare referans verilerek çıkarılır.
 - Hareket: başlangıç ve bitiş pozu ayrı kare, kurguda aralarında geçilir. Doğru duruş işaretleri, süre sayacı, büyük altyazı eklenir.
 - Ferhat bir kişinin fotoğrafını atarsa o kişinin karakteri de aynı tarzda, giyinik ve logosuz çizilir. Kişinin onayı gerekir.
+- Çalışan kas grubu gösterilir (Ferhat, 2026-12-29): kıyafetin üzerine yumuşak turuncu ışık + kasın adını yazan etiket. Kas dokusu, et, ten ya da vücut hattı gösterilmez, o bölgeye yakın çekim yapılmaz. Renk yalnızca baldır, ön bacak, kol, omuz, sırt gibi bölgelerde kullanılır; kalça ve göğüs renklendirilmez, gerekiyorsa yalnızca yazıyla geçer. Vurgu kurguda eklenir, yapay zekâya çizdirilmez.
 - Görselde logo, marka, yazı olmaz. Yazılar kurguda eklenir. Üst %30 ve alt %25 boş kalır.
 - Hareketin doğruluğunu paylaşmadan önce Esra onaylar.
 - Başka sayfaların karakteri, adı ve çizimi kopyalanmaz.
