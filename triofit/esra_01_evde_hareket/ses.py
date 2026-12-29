@@ -1,17 +1,25 @@
-"""Ses: boşlukları kısaltır, temizler; özgün fon müziği + efekt üretir. python3 ses.py <kayit.m4a> <calisma_klasoru>"""
+"""Ses: boşlukları kısaltır, temizler; özgün fon müziği + efekt üretir. python3 ses.py <kayit.m4a> <calisma_klasoru> <tanitim_revize.m4a>"""
 import sys,subprocess,json,numpy as np,wave
-A,W=sys.argv[1:3]; SR=48000
-KEEP=[(1.45,4.75),(5.35,9.72),(10.12,38.75)]; TAIL=.75
+A,W,A2=sys.argv[1:4]; SR=48000
+Y0,Y1=1.0,7.5  # tanitim cumlesi (22.3-28.35) ikinci kayittan gelir; ucuncu deger = cikti suresi
+KEEP=[(1.45,4.75,3.3),(5.35,9.72,4.37),(10.12,22.3,12.18),(22.3,28.35,Y1-Y0),(28.35,38.75,10.4)]; TAIL=.75
 def m(s):
     o=0
-    for a,b in KEEP:
-        if s<=b: return o+max(0,s-a)
-        o+=b-a
+    for a,b,L in KEEP:
+        if s<=b: return o+max(0,s-a)*L/(b-a)
+        o+=L
     return o
-r=subprocess.run(['ffmpeg','-loglevel','error','-i',A,'-af','highpass=f=75,afftdn=nr=8:nf=-60,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120','-f','f32le','-ac','1','-ar',str(SR),'-'],capture_output=True,check=True).stdout
-x=np.frombuffer(r,np.float32).copy(); v=[]
-for a,b in KEEP:
-    s=x[int(a*SR):int(b*SR)].copy(); f=int(.02*SR); s[:f]*=np.linspace(0,1,f); s[-f:]*=np.linspace(1,0,f); v.append(s)
+def oku(p): return np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',p,'-af','highpass=f=75,afftdn=nr=8:nf=-60,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120','-f','f32le','-ac','1','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).copy()
+x=oku(A); y=oku(A2); v=[]
+FR=np.fft.rfftfreq(4096,1/SR)
+def tayf(z):
+    k=np.array([np.abs(np.fft.rfft(z[i:i+4096]*np.hanning(4096)))**2 for i in range(0,len(z)-4096,2048)]); e=k.sum(1); return k[e>np.percentile(e,50)].mean(0)
+BN=[90,180,350,700,1400,2800,5600,9000]; bant=lambda t:np.array([10*np.log10(t[(FR>=f/1.41)&(FR<f*1.41)].mean()) for f in BN])
+ref=x[int(10.12*SR):int(27.8*SR)]; fark=bant(tayf(ref))-bant(tayf(y[int(1.2*SR):int(7.2*SR)])); ort=fark[1:6].mean(); eq=np.clip(fark-ort,-6,6)
+print('ses farki dB',ort.round(1),'EQ',dict(zip(BN,eq.round(1))))
+F=np.fft.rfftfreq(len(y),1/SR); y=np.fft.irfft(np.fft.rfft(y)*10**((ort+np.interp(np.log(np.maximum(F,20)),np.log(BN),eq))/20),len(y)).astype(np.float32)
+for a,b,L in KEEP:
+    s=(y[int(Y0*SR):int(Y1*SR)] if a==22.3 else x[int(a*SR):int(b*SR)]).copy(); f=int(.02*SR); s[:f]*=np.linspace(0,1,f); s[-f:]*=np.linspace(1,0,f); v.append(s)
 v=np.concatenate(v+[np.zeros(int(TAIL*SR),np.float32)]); N=len(v); T=N/SR
 env=[float(np.sqrt((v[int(i*SR/30):int((i+1)*SR/30)]**2).mean())) for i in range(int(T*30))]; mx=max(env); env=[round(min(1,e/mx*1.4),3) for e in env]
 rng=np.random.default_rng(4); mus=np.zeros(N+SR*2); fx=np.zeros(N+SR*2)
@@ -44,7 +52,7 @@ while k*bt/2<T:
 mus=mus[:N]; g=np.where((np.arange(N)/SR>=d0)&(np.arange(N)/SR<d1),1.25,1.); 
 e=np.interp(np.arange(N)/SR,np.arange(len(env))/30,np.convolve(env,np.ones(9)/9,'same')); mus*=g*(1-.45*np.clip(e*2,0,1)); f=int(.7*SR); mus[-f:]*=np.linspace(1,0,f)
 for s in (5.62,7.1,8.1,10.2,15.7,22.3,28.4,34.35,35.6): put(fx,whoosh(),max(0,m(s)-.2),.16)
-for s in (11.6,12.4,13.3,14.45,14.6,14.75,23.0,24.3,25.8,29.6,30.3,31.2,32.0,34.95,37.3): put(fx,pop(),m(s),.12)
+for s in (11.6,12.4,13.3,14.45,14.6,14.75,22.95,24.3,25.75,27.15,29.6,30.3,31.2,32.0,34.95,37.3): put(fx,pop(),m(s),.12)
 v=v/np.sqrt((v[np.abs(v)>.02]**2).mean())*.17
 def w(p,s):
     with wave.open(p,'wb') as h: h.setnchannels(1);h.setsampwidth(2);h.setframerate(SR);h.writeframes((np.clip(s,-1,1)*32767).astype(np.int16).tobytes())

@@ -2,10 +2,10 @@
 
 ## Durum
 - 2026-12-29: Ekip sistem videosunu gönderdi (3 dk 39 sn, dikey, çizimli, seslendirme yok). İncelendi.
-- 2026-12-29: Esra Gökçen'in ilk kaydından video yapıldı (`esra_01_evde_hareket/`). v3 (yeni çizim tarzı, dansta kol düzeltildi) teslim edildi (`GORSEL_STILI.md`), Ferhat'ın onayı bekleniyor. Hareket ve kas adlarını Esra onaylayacak. Kayda göre ertesi günün konusu banyo ve diş fırçası.
+- 2026-12-29: Esra Gökçen'in ilk kaydından video yapıldı (`esra_01_evde_hareket/`). v4 (yeni çizim tarzı, tanıtım cümlesi yeni kayıtla) teslim edildi (`GORSEL_STILI.md`), Ferhat'ın onayı bekleniyor. Hareket ve kas adlarını Esra onaylayacak. Kayda göre ertesi günün konusu banyo ve diş fırçası.
 - Sırada: sonraki ses kayıtları.
 - Ses kaydında topluluğun adı **TrioFit24**; videolarda böyle yazılır.
-- Ekip: Esra Gökçen, spor eğitmeni ve kurucu üye.
+- Ekip: Esra Gökçen, spor eğitmeni ve beslenme koçu. ("Kurucu üye" ifadesi kullanılmaz, Ferhat 2026-12-29.)
 
 ## Sistem (videodan)
 - Meryem Soylu liderliğinde beslenme, spor ve zihin koçları topluluğu. Bütün süpervizörlere açık. Dil: "ben" değil "biz".
