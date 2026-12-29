@@ -32,3 +32,4 @@
 - Ferhat: "Yalnız video olacak, karakter hareket etmesin" ve "Logo silmeyelim". Gerçek video gelince çizim karakter eklenmez, kıyafet logosu silinmez.
 - Ayarlar: `esra_03_kahve/` (`ses.py`, `kurgu.py`, `paylasim.txt`).
 - Giriş (v2): Esra'dan önce gerçek kahve görüntüsü (makineden fincana dökülen, sonra dumanı tüten fincan). Kaynak: Mixkit 41865 ve 43935, Stock Video Free License (ticari kullanım serbest, atıf şart değil). Dosyalar `<calisma>/kahve/` içine indirilir.
+- v3: "Kollarını yukarı uzat, güzelce esne" cümlesinde Esra'nın çekimi olmadığı için yalnız o bölümde çizim karakter kullanıldı (Ferhat istedi). Görsel: Canva `MAHfI8AOoq0`, "TrioFit24 cizimler" sayfa 6. Çalışma klasöründe `esne.png` adıyla durur.

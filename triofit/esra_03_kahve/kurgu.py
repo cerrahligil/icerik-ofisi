@@ -70,8 +70,20 @@ def kahve(t):
             L_,fp=KF[d_]; f=L_[min(int((t-a_)*fp),len(L_)-1)]; h,w=f.shape[:2]; k=1920/h*(1.02+.035*(t-a_)); k=max(k,1080/w)
             x=min(max(mx_*w,540/k),w-540/k); g=cv2.warpAffine(f,np.float32([[k,0,540-x*k],[0,k,960-h/2*k]]),(1080,1920),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE).astype(np.float32)/255
             return (255*(1-(1-g)**pr)).clip(0,255).astype(np.uint8)
+# Esneme: Esra'nin videosunda bu hareket yok, yalniz burada cizim karakter var (Ferhat istedi)
+EA,EB=m(29.15),m(33.2); EZ=cv2.imread(W+'/esne.png'); XX,YY=np.meshgrid(np.arange(1080,dtype=np.float32),np.arange(1920,dtype=np.float32))
+def yum(x): x=np.clip(x,0,1); return x*x*(3-2*x)
+UST=yum((830-YY)/760); YAN=yum((XX-120)/200)*(1-yum((XX-700)/170))  # kalcadan yukari artar; kahve makinesine degmez
+GOLGE=(1-.62*(1-yum((YY-300)/170)))[...,None]  # yazi okunsun diye ustte koyuluk
+def esne(t):
+    if not EA<=t<EB: return None
+    u=t-EA; uz=-34+62*yum(u/1.6); e0=m(31.56)-EA; eg=55*np.sin(np.pi*2*np.clip((u-e0+.35)/(EB-EA-e0+.35),0,1))
+    g=cv2.remap(EZ,(XX-eg*UST*YAN).astype(np.float32),(YY+uz*UST*YAN).astype(np.float32),cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE); k=.9+.006*u
+    g=cv2.warpAffine(g,np.float32([[k,0,1080-1080*k],[0,k,1812-1630*k]]),(1080,1920),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+    return (g*GOLGE).astype(np.uint8)
 def kare(i):
     t=i/30; g=kahve(t)
+    if g is None: g=esne(t)
     if g is not None:
         for j,d in enumerate(DURUM):
             if d[0]<=t<d[1]: bas(g,j)
