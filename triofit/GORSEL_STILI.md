@@ -18,6 +18,8 @@ Diğer pozlar: her istekte bu kare `imageReferences` olarak verilir.
 |---|---|
 | Koridor, lunge (alt pozisyon) | `MAHfISrDSqQ` |
 | Banyo, diş fırçalarken yarım çömelme | `MAHfIWvDCug` |
+| Banyo, lavabodan tutunup dik duruş, pembe sweatshirt (topuk kaldırma) | `MAHfInM33ZY` |
+| Banyo, lavabodan tutunup tek ayak, pembe sweatshirt | `MAHfIl2Yvhc` |
 
 ## Üretim yolu
 - Canva `generate-image`, PORTRAIT_9_16, kareler tek tek. Art arda istekte hata verir ("jobId" eksik), birkaç dakika sonra çalışır. Bu, aylık kredinin bittiği anlamına gelmez.

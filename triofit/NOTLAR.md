@@ -23,3 +23,6 @@
 - İzleyici ekip mi, herkes mi? Ferhat kamerada mı, ses üstüne çizim mi?
 - Bütçeyi kim topluyor, sonraki aylar ne kadar, ayrılan ya da randevu alamayan ne oluyor?
 - Maraton kaç gün, ücretli mi? Gelinmeyen randevu sırayı yakıyor mu?
+
+## 2. bölüm: banyo, diş fırçalarken (2026-12-29)
+- `esra_02_banyo/`: topuk kaldırma ve tek ayak denge. İlk sürüm ve kapak teslim edildi, Ferhat'ın ve Esra'nın onayı bekleniyor. 1. bölümün ertesi günü yayınlanır ("Yarın banyodayız").
