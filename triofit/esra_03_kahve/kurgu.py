@@ -55,21 +55,22 @@ for k in say:
 def bas(im,k,dy=0):
     y0,y1,c_,a=YZ[k]; y0+=dy; y1+=dy; im[y0:y1]=(im[y0:y1]*(1-a)+c_*a).astype(np.uint8)
 R=[('r1',m(23.35)+.05,m(23.35)+3.5),('r2',m(26.4)+.05,m(26.4)+2.6)]
-# Giris: gercek kahve goruntuleri (Mixkit, Stock Video Free License). (dosya, bas, bit, klip basi, yatay merkez, parlaklik)
-KH=[('41865',0,m(5.1),1.0,.5,1.35),('43935',m(5.1),m(6.62),1.0,.62,1.5)]; KF={}
-for d_,a_,b_,k0,mx_,pr in KH:
-    c=cv2.VideoCapture(f'{W}/kahve/{d_}.mp4'); fp=c.get(5); c.set(1,int(k0*fp)); L_=[]
-    while len(L_)<(b_-a_)*fp+3:
-        ok,f=c.read()
-        if not ok: break
-        L_.append(f)
-    KF[d_]=(L_,fp)
+# Giris (v4): Blender ile 3B kahve. ../blender/kahve.py: SAHNE=2 dokme cekimi <calisma>/kahve3b/b, cekirdekli cekim <calisma>/kahve3b/a (kare kare png)
+# (klasor, bas, bit, kahve yuzeyi: ilk ve son karedeki x,y,olcek 1080x1920 icinde; None = duman yok)
+KH=[('b',0,2.0,None),('a',2.0,m(6.62),((587,1100,1.07),(595,1075,1.26)))]
+def duman(g,t,x0,y0,k):  # yukari kivrilarak cikan iki ince duman
+    H_,W_=560,420; y,x=np.mgrid[0:H_,0:W_].astype(np.float32); u=1-y/H_; a=0
+    for x1,f_,g_ in((-42,0,1),(38,2.1,.85)):
+        c_=W_/2+x1+u**1.1*(46*np.sin(5.2*u-1.7*t+f_)+22*np.sin(10.5*u-2.6*t+f_*2)); s_=9+44*u
+        a=a+g_*np.exp(-((x-c_)/s_)**2)*(.72+.28*np.sin(7*u-2.2*t+f_*3))/(1+1.6*u)
+    a=cv2.GaussianBlur((a*np.clip(u*9,0,1)*np.clip((1-u)*1.3,0,1)**1.3).astype(np.float32),(0,0),5)*.5
+    a=cv2.resize(a.clip(0,.7),None,fx=k,fy=k); h,w=a.shape; X,Y=int(x0-w/2),int(y0-h); b=g[Y:Y+h,X:X+w].astype(np.float32); g[Y:Y+h,X:X+w]=(b+(np.float32([225,238,255])-b)*a[...,None]).astype(np.uint8)
 def kahve(t):
-    for d_,a_,b_,k0,mx_,pr in KH:
+    for d_,a_,b_,du in KH:
         if a_<=t<b_:
-            L_,fp=KF[d_]; f=L_[min(int((t-a_)*fp),len(L_)-1)]; h,w=f.shape[:2]; k=1920/h*(1.02+.035*(t-a_)); k=max(k,1080/w)
-            x=min(max(mx_*w,540/k),w-540/k); g=cv2.warpAffine(f,np.float32([[k,0,540-x*k],[0,k,960-h/2*k]]),(1080,1920),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE).astype(np.float32)/255
-            return (255*(1-(1-g)**pr)).clip(0,255).astype(np.uint8)
+            g=cv2.resize(cv2.imread(f'{W}/kahve3b/{d_}/k_{int(round((t-a_)*30))+1:04d}.png'),(1080,1920),interpolation=cv2.INTER_LANCZOS4); g=cv2.resize(g,None,fx=1.07,fy=1.07,interpolation=cv2.INTER_CUBIC)[:1920,:1080] if d_=='a' else g; g=cv2.addWeighted(g,1.3,cv2.GaussianBlur(g,(0,0),1.6),-.3,0)
+            if du: v_=(t-a_)/(b_-a_); duman(g,t,*[p_+(q_-p_)*v_ for p_,q_ in zip(*du)])
+            return g
 # Esneme: Esra'nin videosunda bu hareket yok, yalniz burada cizim karakter var (Ferhat istedi)
 EA,EB=m(29.15),m(33.2); EZ=cv2.imread(W+'/esne.png'); XX,YY=np.meshgrid(np.arange(1080,dtype=np.float32),np.arange(1920,dtype=np.float32))
 def yum(x): x=np.clip(x,0,1); return x*x*(3-2*x)

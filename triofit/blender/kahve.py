@@ -1,10 +1,12 @@
 """Blender (pip bpy) ile kahve sahnesi, Cycles.
 python kahve.py <cikti> <genislik> <ornek> [ilk son]   -> kare aralığı verilmezse tek kare (45)
-KAPAK=1 ortam degiskeni: kapak on katmani (masa + fincan + cekirdek, arkasi seffaf; Esra bu katmanin arkasina konur)."""
+KAPAK=1 ortam degiskeni: kapak on katmani (masa + fincan + cekirdek, arkasi seffaf; Esra bu katmanin arkasina konur).
+SAHNE=2: yakin cekim, kahve fincana dokulur (60 kare).
+SAHNE=3: bos stüdyo, solda dev fincan; Esra'nin gercek goruntusu one konur."""
 import bpy,math,os,random,sys
 from mathutils import Vector,noise
 OUT,GEN,ORN=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]);ARA=[int(x) for x in sys.argv[4:6]]
-KAPAK=os.environ.get('KAPAK');random.seed(7);bpy.ops.wm.read_factory_settings(use_empty=True);S=bpy.context.scene;N=100
+KAPAK=os.environ.get('KAPAK');DOK=os.environ.get('SAHNE')=='2';STU=os.environ.get('SAHNE')=='3';random.seed(7);bpy.ops.wm.read_factory_settings(use_empty=True);S=bpy.context.scene;N=100
 def lin(h):
     c=[int(h[i:i+2],16)/255 for i in(1,3,5)];return [x/12.92 if x<=.04045 else((x+.055)/1.055)**2.4 for x in c]+[1]
 def mat(ad,renk,r,**k):
@@ -69,7 +71,7 @@ def boru(yol,ry,rz,m,n=20):
     return nesne('kulp',v,[(i*n+k,i*n+(k+1)%n,(i+1)*n+(k+1)%n,(i+1)*n+k) for i in range(len(P)-1) for k in range(n)],m,1)
 def bez(a,b,c,d,n=30):return [tuple((1-s)**3*a[i]+3*(1-s)**2*s*b[i]+3*(1-s)*s*s*c[i]+s**3*d[i] for i in range(3)) for s in[k/n for k in range(n+1)]]
 k=boru(bez((.95,0,1.16),(1.75,0,1.5),(1.75,0,.3),(.8,0,.42)),.12,.075,ser);k.location.z=Zc;k.rotation_euler.z=math.radians(-28)
-torna('kahve',[(.0001,0),(.3,0),(.6,0),(.93,0),(.945,.012)],kah,1).location.z=Zc+1.27
+yuzey=torna('kahve',[(.0001,0),(.3,0),(.6,0),(.93,0),(.945,.012)],kah,1);yuzey.location.z=Zc+1.27
 # --- cekirdek agi, sonra ayni ag cok kez (instancing)
 def cekirdek():
     v=[];f=[];U,V=56,36
@@ -93,7 +95,7 @@ while len(yer)<(16 if KAPAK else 46):
 bos=[]
 # kapakta cekirdekler nesnelere, yuze ve yaziya degmeyen sabit yerlerde
 SB=[(-2.3,0,2.92),(-1.55,.3,2.5),(-2.62,-.3,4.9),(-1.3,.5,4.72),(1.35,.4,4.8),(2.62,0,3.42),(1.72,.3,2.45),(2.66,-.3,2.2)]
-while len(bos)<(len(SB) if KAPAK else 34):
+while len(bos)<(0 if DOK or STU else len(SB) if KAPAK else 34):
     q=(random.uniform(-2.7,2.7),random.uniform(-2.2,3.2),random.uniform(1.4,6.6))
     if KAPAK:q=SB[len(bos)]
     if not KAPAK and ((math.hypot(q[0],q[1])<2.3 and q[2]<3.3) or any(math.dist(q,z)<.6 for z in bos)):continue
@@ -103,7 +105,7 @@ while len(bos)<(len(SB) if KAPAK else 34):
         o.rotation_euler=[e+ (s+.5)*1.7*w for e,w in zip(o.rotation_euler,(1,.6,.8))];o.keyframe_insert('rotation_euler',frame=fr)
 # --- isik: buyuk softbox + kenar isigi + dolgu
 def alan(loc,hed,w,h,guc,renk):
-    l=bpy.data.lights.new('a','AREA');l.shape='RECTANGLE';l.size=w;l.size_y=h;l.energy=guc;l.color=renk;o=bpy.data.objects.new('a',l);o.location=loc;o.rotation_euler=(Vector(hed)-Vector(loc)).to_track_quat('-Z','Y').to_euler();S.collection.objects.link(o)
+    l=bpy.data.lights.new('a','AREA');l.shape='RECTANGLE';l.size=w;l.size_y=h;l.energy=guc;l.color=renk;o=bpy.data.objects.new('a',l);o.location=loc;o.rotation_euler=(Vector(hed)-Vector(loc)).to_track_quat('-Z','Y').to_euler();S.collection.objects.link(o);o.visible_camera=False
 alan((-5,-3,6.5),(0,0,1),3.2,4.5,640,(1,.93,.84));alan((5.2,2.6,4.6),(0,0,1.1),1.2,5,560,(1,.80,.6));alan((0,1.5,9.5),(0,2.5,0),6,4,200,(1,.9,.8));alan((3,-7,2.5),(0,0,1.5),4,4,45,(1,.95,.9))
 w=bpy.data.worlds.new('d');S.world=w;w.use_nodes=True;w.node_tree.nodes['Background'].inputs[0].default_value=(1,.45,.2,1);w.node_tree.nodes['Background'].inputs[1].default_value=.12
 # --- kamera: yavasca yaklasir
@@ -114,6 +116,40 @@ for fr,loc in((1,(-1.0,-12.2,6.6)),(N,(.25,-10.0,5.9))):
 S.frame_start,S.frame_end=1,N
 if KAPAK:
     cam.animation_data_clear();cam.location=(0,-12,4.5);cam.rotation_euler=(math.pi/2,0,0);c.lens=42.7;c.shift_y=-.115;c.dof.aperture_fstop=1.1;S.render.film_transparent=True;S.render.image_settings.color_mode='RGBA'
+if DOK:
+    S.frame_end=60;metal,_,_=mat('metal','#d8d4ce',.16,Metallic=1.);H=Zc+4.2
+    akm,_,_=mat('akan','#4a1f0a',.1,Coat_Weight=.6)
+    # iki agizli metal musluk; govdesi kadrajin ustune uzanir
+    torna('govde',[(.0,-.12),(.2,-.12),(.27,-.05),(.27,.25),(.62,.42),(.66,.5),(.66,1.1),(.6,1.16),(.6,6)],metal,1).location.z=H
+    for sx in(-1,1):
+        a=boru(bez((0,0,H),(sx*.05,0,H-.35),(sx*.3,0,H-.45),(sx*.3,0,H-1.15)),.15,.15,metal,28)
+        so=a.modifiers.new('k','SOLIDIFY');so.thickness=.035
+        # akan kahve: asagi incelen, hafif dalgali serit; dalga her karede asagi iner
+        n,pt=22,90;akan=nesne('akis',[(0,0,0)]*(n*(pt+1)),[(i*n+k,i*n+(k+1)%n,(i+1)*n+(k+1)%n,(i+1)*n+k) for i in range(pt) for k in range(n)],akm)
+        akan.shape_key_add(name='Temel')
+        for fr in range(1,62):
+            kk=akan.shape_key_add(name=f'k{fr}');dip=Zc+.93+.34*fr/60-.02
+            for i in range(pt+1):
+                u=i/pt;z=H-1.12+(dip-(H-1.12))*u;R=(.075-.04*u**.6)*(1+.14*noise.noise(Vector((sx*7,z*2.3+fr*.42,0))))+(.05*max(0,(u-.96)/.04)**2)
+                ox=.018*u*noise.noise(Vector((sx*3,z*1.1+fr*.3,5)));oy=.018*u*noise.noise(Vector((sx*9,z*1.1+fr*.3,8)))
+                for q in range(n):an=2*math.pi*q/n;kk.data[i*n+q].co=(sx*.3+ox+R*math.cos(an),oy+R*math.sin(an),z)
+            for f_,v_ in((fr-1,0),(fr,1),(fr+1,0)):kk.value=v_;kk.keyframe_insert('value',frame=f_)
+    # yuzey yukselir, halka dalgalar yayilir
+    for fr,z,b_ in((1,.93,.968),(60,1.27,1.)):yuzey.location.z=Zc+z;yuzey.scale=(b_,b_,1);yuzey.keyframe_insert('location',frame=fr);yuzey.keyframe_insert('scale',frame=fr)
+    t=kah.node_tree;bp=[x for x in t.nodes if x.type=='BUMP'][0]
+    ayr=nd(t,'ShaderNodeSeparateXYZ');co=[x for x in t.nodes if x.type=='TEX_COORD'][0];mt=nd(t,'ShaderNodeMath',operation='ABSOLUTE');t.links.new(co.outputs['Object'],ayr.inputs[0]);t.links.new(ayr.outputs['X'],mt.inputs[0])
+    ck=nd(t,'ShaderNodeMath',operation='SUBTRACT',i1=.3);t.links.new(mt.outputs[0],ck.inputs[0]);bi=nd(t,'ShaderNodeCombineXYZ');t.links.new(ck.outputs[0],bi.inputs[0]);t.links.new(ayr.outputs['Y'],bi.inputs[1])
+    bo=nd(t,'ShaderNodeVectorMath',operation='LENGTH');t.links.new(bi.outputs[0],bo.inputs[0]);ca=nd(t,'ShaderNodeMath',operation='MULTIPLY_ADD',i1=52.);t.links.new(bo.outputs['Value'],ca.inputs[0])
+    for fr,v_ in((1,0),(60,-38)):ca.inputs[2].default_value=v_;ca.inputs[2].keyframe_insert('default_value',frame=fr)
+    si=nd(t,'ShaderNodeMath',operation='SINE');t.links.new(ca.outputs[0],si.inputs[0]);so_=nd(t,'ShaderNodeMapRange');t.links.new(bo.outputs['Value'],so_.inputs[0]);so_.inputs['From Max'].default_value=.65;so_.inputs['To Min'].default_value=1;so_.inputs['To Max'].default_value=.0
+    ca2=nd(t,'ShaderNodeMath',operation='MULTIPLY');t.links.new(si.outputs[0],ca2.inputs[0]);t.links.new(so_.outputs[0],ca2.inputs[1]);b2=nd(t,'ShaderNodeBump',Strength=.2,Distance=.03);t.links.new(ca2.outputs[0],b2.inputs['Height']);t.links.new(bp.outputs[0],b2.inputs['Normal']);t.links.new(b2.outputs[0],[x for x in t.nodes if x.type=='BSDF_PRINCIPLED'][0].inputs['Normal'])
+    cam.animation_data_clear();od.location=(0,-.2,1.45)
+    for fr,loc in((1,(.9,-8.2,5.3)),(60,(.2,-7.3,4.7))):
+        cam.location=loc;cam.rotation_euler=(Vector((0,0,1.9))-Vector(loc)).to_track_quat('-Z','Y').to_euler();cam.keyframe_insert('location',frame=fr);cam.keyframe_insert('rotation_euler',frame=fr)
+if STU:
+    for q in S.objects:
+        if q.type=='LIGHT':q.visible_glossy=q.location.y>-5   # on isigin zemindeki beyaz yansimasi gorunmesin
+    cam.animation_data_clear();cam.location=(1.55,-13.2,2.5);cam.rotation_euler=(math.radians(87.5),0,0);c.lens=43;c.shift_y=.03;c.dof.aperture_fstop=.9;od.location=(1.9,-1.8,1);S.frame_end=1
 S.render.engine='CYCLES';y=S.cycles;y.device='CPU';y.samples=ORN;y.use_adaptive_sampling=True;y.adaptive_threshold=.03;y.use_denoising=True;y.denoiser='OPENIMAGEDENOISE';y.max_bounces=6;y.diffuse_bounces=3;y.glossy_bounces=4;y.caustics_reflective=y.caustics_refractive=False;y.sample_clamp_indirect=6
 S.render.resolution_x=GEN;S.render.resolution_y=GEN*16//9;S.render.resolution_percentage=100;S.render.use_persistent_data=True;S.render.use_motion_blur=False
 S.view_settings.view_transform='AgX'
@@ -121,4 +157,4 @@ try:S.view_settings.look='AgX - Medium High Contrast'
 except Exception as e:print(e)
 if ARA:
     S.frame_start,S.frame_end=ARA;S.render.filepath=OUT+'/k_####.png';bpy.ops.render.render(animation=True)
-else:S.frame_set(45);S.render.filepath=OUT;bpy.ops.render.render(write_still=True)
+else:S.frame_set(35 if DOK else 45);S.render.filepath=OUT;bpy.ops.render.render(write_still=True)
