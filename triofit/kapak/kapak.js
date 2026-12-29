@@ -3,7 +3,8 @@
 const {chromium}=require('playwright'),fs=require('fs');const W=process.argv[2];
 const K=[
  {ad:'01',a:'#f0782a',b:'#8f3208',d:'#2c0d02',ust:'HER GÜN KÜÇÜK BİR HAREKET',s1:'En yakın spor salonu',buyuk:'MUTFAĞIN',s3:'Pazartesiyi <b>bekleme!</b> 🏠',l:'“Salon<br>uzak.”',r:'“Vaktim<br>yok.”'},
- {ad:'02',a:'#ee3f86',b:'#8d0f45',d:'#2b0214',ust:'HER GÜN KÜÇÜK BİR HAREKET',s1:'Diş fırçalarken',buyuk:'AYAKLARIN',s3:'<b>ne yapıyor?</b> 🤔',l:'“Hiçbir<br>şey.”',r:'10 tekrar!'}];
+ {ad:'02',a:'#ee3f86',b:'#8d0f45',d:'#2b0214',ust:'HER GÜN KÜÇÜK BİR HAREKET',s1:'Diş fırçalarken',buyuk:'AYAKLARIN',s3:'<b>ne yapıyor?</b> 🤔',l:'“Hiçbir<br>şey.”',r:'10 tekrar!'},
+ {ad:'03',a:'#1fa871',b:'#0b5c3d',d:'#03200f',ust:'HER GÜN KÜÇÜK BİR HAREKET',s1:'Kahve makinesi çalışıyor',buyuk:'SEN NEDEN',s3:'<b>duruyorsun?</b> ☕',l:'“Kahve<br>olsun da.”',r:'10 tane<br>yap!'}];
 const Z=1.85,X0=540-545*Z,Y0=748-510*Z;
 const ff=[600,800,900].map(w=>`@font-face{font-family:I;font-weight:${w};src:url(inter-latin-${w}-normal.woff2);unicode-range:U+0-FF,U+131,U+2000-206F}@font-face{font-family:I;font-weight:${w};src:url(inter-latin-ext-${w}-normal.woff2);unicode-range:U+100-130,U+132-24F}`).join('');
 (async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});
