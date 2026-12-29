@@ -26,9 +26,17 @@ Bu depo Ferhat'ın kişisel marka içerik ofisidir. Claude burada planlamacı, s
 - döngü sonu
 - viral puanı ≥ 4
 
+## TrioFit ayrı bir iştir
+Ferhat'ın ekibiyle kurduğu sistem. Kişisel markayla karıştırılmaz. Notlar: `triofit/NOTLAR.md`.
+- Komut: `OFİS: TrioFit` + video veya ses kaydı. Mesajda ya da konuşmada TrioFit için olduğu belliyse de geçerlidir. Yalın `OFİS` kişisel markadır.
+- Kişisel markanın teması, hikâyesi, kurgu stili, TV sahnesi, "PLAN" çağrısı, kapakları ve `takvim.md` TrioFit'te kullanılmaz. İşin sonunda kişisel marka senaryosu yazılmaz.
+- TrioFit içeriği de kişisel marka videolarına, senaryolarına ve takvimine girmez.
+- TrioFit dosyaları yalnızca `triofit/` klasöründe durur.
+- Kazanç/sağlık vaadi, telif ve Meta reklam kuralları TrioFit'te de geçerlidir.
+
 ## Ön onaylı reklam limiti
 Ferhat değiştirmedikçe geçerlidir.
-- Yalnızca **reklam videosu** için geçerli. Diğer videolar organik kalır.
+- Yalnızca kişisel markanın **reklam videosu** için geçerli, TrioFit'i kapsamaz. Diğer videolar organik kalır.
 - Günde en fazla **550 TL**, **5 gün** (toplam 2.750 TL). Hedef: **İskenderun +30 km**. Plan: `belgeler/Reklam_Kampanyasi_Iskenderun.txt`.
 - Daha yüksek bütçe, daha uzun süre, yeni bölge veya ikinci kampanya için **önce sor**.
 
