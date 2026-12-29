@@ -26,3 +26,8 @@
 
 ## 2. bölüm: banyo, diş fırçalarken (2026-12-29)
 - `esra_02_banyo/`: topuk kaldırma ve tek ayak denge. İlk sürüm ve kapak teslim edildi, Ferhat'ın ve Esra'nın onayı bekleniyor. 1. bölümün ertesi günü yayınlanır ("Yarın banyodayız").
+
+## Bölüm 3: Kahve (gerçek video)
+- Esra'nın kendi videosu + ayrı ses kaydı. Videonun kendi sesi kapalı, hareketler sese göre eşleştirildi.
+- Ferhat: "Yalnız video olacak, karakter hareket etmesin" ve "Logo silmeyelim". Gerçek video gelince çizim karakter eklenmez, kıyafet logosu silinmez.
+- Ayarlar: `esra_03_kahve/` (`ses.py`, `kurgu.py`, `paylasim.txt`).
