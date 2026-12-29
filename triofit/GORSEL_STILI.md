@@ -9,8 +9,14 @@ Spor, beslenme ve zihin videolarının hepsinde geçerli. Kaliteyi yükseltmek g
 - Hareketin doğruluğunu paylaşmadan önce Esra onaylar.
 - Başka sayfaların karakteri, adı ve çizimi kopyalanmaz.
 
-## Karakter: spor eğitmeni
-Canva görsel kimliği: MAHfIEaYjJo (mutfak, ayakta). İki küçük topuz, açık kahve saç, altın halka küpe, düz beyaz sweatshirt, uzun siyah tayt, turuncu-yeşil ayakkabı.
+## Karakter: spor eğitmeni (Ferhat 2026-12-29'da onayladı)
+Ana kare: Canva `MAHfIRhDyqc` (mutfak, ayakta). Esra Gökçen'e benzeyen çizim: ortadan ayrık, iki küçük topuz, belirgin kaş, altın halka küpe, düz beyaz sweatshirt, uzun siyah tayt, turuncu-yeşil ayakkabı.
+Diğer pozlar: her istekte bu kare `imageReferences` olarak verilir.
 
-## Üretim durumu
-- 2026-12-29: Canva AI kredisi yetmedi, ElevenLabs'te 21 kredi (bir kare ~190), yenilenme 7 Ocak 2027.
+| Poz | Canva kimliği |
+|---|---|
+| Koridor, lunge (alt pozisyon) | `MAHfISrDSqQ` |
+
+## Üretim yolu
+- Canva `generate-image`, PORTRAIT_9_16, kareler tek tek. Art arda istekte hata verir ("jobId" eksik), birkaç dakika sonra çalışır. Bu, aylık kredinin bittiği anlamına gelmez.
+- Tam boy alma: `DAHfII3FvyA` tasarımında 1080x1920 sayfaya `add_image`, sonra PNG dışa aktarma.
