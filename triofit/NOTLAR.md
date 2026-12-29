@@ -38,3 +38,5 @@
 - Ferhat: çizgili arka plan kişisel markanın kapaklarını çağrıştırıyor, TrioFit24'e özgü olsun; beslenme, spor ve zihni hatırlatsın. Yazı düzeni aynı kalabilir.
 - Yeni düzen (`kapak/kapak.js`): üç renk dilimi. Beslenme yeşil, spor turuncu, zihin mor; her dilimde kendi ikonları. Üstteki büyük dilim videonun konusudur (`konu`). Çizgili arka plan TrioFit'te kullanılmaz.
 - Ferhat daha kaliteli, Kallaway tarzı bir kapak istedi. İki örnek hazırlandı (`kapak/kapak_studyo.js`): A aydınlık, B koyu. Seçimi bekleniyor; seçilene göre üç bölümün kapağı yenilenir.
+- Ferhat son olarak "McFit'in Instagram kapaklarındaki kalite" istedi. McFIT sitesindeki kampanya görselleri incelendi (Instagram açılmadı): tek canlı renk, stüdyo netliği, zeminle aynı renkte aletler, az yazı. Buna göre `kapak/kapak_tekrenk.js` (+ `nesne3b.js`, `kisi_hazirla.py`) ile üç kapak v4 hazırlandı, onay bekleniyor. Logo, sarı renk ve damla rozet alınmadı.
+- Renk = konu: spor turuncu, beslenme yeşil, zihin mor (tek renk zemin).
