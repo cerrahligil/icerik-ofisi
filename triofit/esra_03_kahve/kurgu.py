@@ -55,9 +55,9 @@ for k in say:
 def bas(im,k,dy=0):
     y0,y1,c_,a=YZ[k]; y0+=dy; y1+=dy; im[y0:y1]=(im[y0:y1]*(1-a)+c_*a).astype(np.uint8)
 R=[('r1',m(23.35)+.05,m(23.35)+3.5),('r2',m(26.4)+.05,m(26.4)+2.6)]
-# Giris (v4): Blender ile 3B kahve. ../blender/kahve.py: SAHNE=2 dokme cekimi <calisma>/kahve3b/b, cekirdekli cekim <calisma>/kahve3b/a (kare kare png)
-# (klasor, bas, bit, kahve yuzeyi: ilk ve son karedeki x,y,olcek 1080x1920 icinde; None = duman yok)
-KH=[('b',0,2.0,None),('a',2.0,m(6.62),((587,1100,1.07),(595,1075,1.26)))]
+# Giris (v4): Blender ile mutfakta ev tipi kahve makinesi. ../blender/kahve.py: SAHNE=4 KARE=69 -> <calisma>/kahve3b/g1, SAHNE=5 KARE=68 -> g2 (720 genislik, 16 ornek)
+# (klasor, bas, bit, duman: ilk ve son karede fincan agzinin x,y'si ve olcek, 1080x1920 icinde)
+KH=[('g1',0,2.3,((540,1235,.42),(540,1235,.46))),('g2',2.3,m(6.62),((620,1130,1.),(620,1130,1.05)))]
 def duman(g,t,x0,y0,k):  # yukari kivrilarak cikan iki ince duman
     H_,W_=560,420; y,x=np.mgrid[0:H_,0:W_].astype(np.float32); u=1-y/H_; a=0
     for x1,f_,g_ in((-42,0,1),(38,2.1,.85)):
@@ -68,7 +68,7 @@ def duman(g,t,x0,y0,k):  # yukari kivrilarak cikan iki ince duman
 def kahve(t):
     for d_,a_,b_,du in KH:
         if a_<=t<b_:
-            g=cv2.resize(cv2.imread(f'{W}/kahve3b/{d_}/k_{int(round((t-a_)*30))+1:04d}.png'),(1080,1920),interpolation=cv2.INTER_LANCZOS4); g=cv2.resize(g,None,fx=1.07,fy=1.07,interpolation=cv2.INTER_CUBIC)[:1920,:1080] if d_=='a' else g; g=cv2.addWeighted(g,1.3,cv2.GaussianBlur(g,(0,0),1.6),-.3,0)
+            g=cv2.resize(cv2.imread(f'{W}/kahve3b/{d_}/k_{int(round((t-a_)*30))+1:04d}.png'),(1080,1920),interpolation=cv2.INTER_LANCZOS4); g=cv2.addWeighted(g,1.3,cv2.GaussianBlur(g,(0,0),1.6),-.3,0)
             if du: v_=(t-a_)/(b_-a_); duman(g,t,*[p_+(q_-p_)*v_ for p_,q_ in zip(*du)])
             return g
 # Esneme: Esra'nin videosunda bu hareket yok, yalniz burada cizim karakter var (Ferhat istedi)

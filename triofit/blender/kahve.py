@@ -2,11 +2,12 @@
 python kahve.py <cikti> <genislik> <ornek> [ilk son]   -> kare aralığı verilmezse tek kare (45)
 KAPAK=1 ortam degiskeni: kapak on katmani (masa + fincan + cekirdek, arkasi seffaf; Esra bu katmanin arkasina konur).
 SAHNE=2: yakin cekim, kahve fincana dokulur (60 kare).
+SAHNE=4/5: mutfakta ev tipi kahve makinesi, genel/yakin cekim (mutfak.py). KARE: cekim uzunlugu, KOY: tek karede hangi kare.
 SAHNE=3: bos stüdyo, solda dev fincan; Esra'nin gercek goruntusu one konur."""
 import bpy,math,os,random,sys
 from mathutils import Vector,noise
 OUT,GEN,ORN=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]);ARA=[int(x) for x in sys.argv[4:6]]
-KAPAK=os.environ.get('KAPAK');DOK=os.environ.get('SAHNE')=='2';STU=os.environ.get('SAHNE')=='3';random.seed(7);bpy.ops.wm.read_factory_settings(use_empty=True);S=bpy.context.scene;N=100
+KAPAK=os.environ.get('KAPAK');SAH=os.environ.get('SAHNE','');DN=int(os.environ.get('KARE',60));DOK=SAH in('2','4','5');STU=os.environ.get('SAHNE')=='3';random.seed(7);bpy.ops.wm.read_factory_settings(use_empty=True);S=bpy.context.scene;N=100
 def lin(h):
     c=[int(h[i:i+2],16)/255 for i in(1,3,5)];return [x/12.92 if x<=.04045 else((x+.055)/1.055)**2.4 for x in c]+[1]
 def mat(ad,renk,r,**k):
@@ -117,7 +118,7 @@ S.frame_start,S.frame_end=1,N
 if KAPAK:
     cam.animation_data_clear();cam.location=(0,-12,4.5);cam.rotation_euler=(math.pi/2,0,0);c.lens=42.7;c.shift_y=-.115;c.dof.aperture_fstop=1.1;S.render.film_transparent=True;S.render.image_settings.color_mode='RGBA'
 if DOK:
-    S.frame_end=60;metal,_,_=mat('metal','#d8d4ce',.16,Metallic=1.);H=Zc+4.2
+    S.frame_end=DN;metal,_,_=mat('metal','#d8d4ce',.16,Metallic=1.);H=Zc+4.2
     akm,_,_=mat('akan','#4a1f0a',.1,Coat_Weight=.6)
     # iki agizli metal musluk; govdesi kadrajin ustune uzanir
     torna('govde',[(.0,-.12),(.2,-.12),(.27,-.05),(.27,.25),(.62,.42),(.66,.5),(.66,1.1),(.6,1.16),(.6,6)],metal,1).location.z=H
@@ -127,25 +128,26 @@ if DOK:
         # akan kahve: asagi incelen, hafif dalgali serit; dalga her karede asagi iner
         n,pt=22,90;akan=nesne('akis',[(0,0,0)]*(n*(pt+1)),[(i*n+k,i*n+(k+1)%n,(i+1)*n+(k+1)%n,(i+1)*n+k) for i in range(pt) for k in range(n)],akm)
         akan.shape_key_add(name='Temel')
-        for fr in range(1,62):
-            kk=akan.shape_key_add(name=f'k{fr}');dip=Zc+.93+.34*fr/60-.02
+        for fr in range(1,DN+2):
+            kk=akan.shape_key_add(name=f'k{fr}');dip=Zc+.93+.34*fr/DN-.02
             for i in range(pt+1):
                 u=i/pt;z=H-1.12+(dip-(H-1.12))*u;R=(.075-.04*u**.6)*(1+.14*noise.noise(Vector((sx*7,z*2.3+fr*.42,0))))+(.05*max(0,(u-.96)/.04)**2)
                 ox=.018*u*noise.noise(Vector((sx*3,z*1.1+fr*.3,5)));oy=.018*u*noise.noise(Vector((sx*9,z*1.1+fr*.3,8)))
                 for q in range(n):an=2*math.pi*q/n;kk.data[i*n+q].co=(sx*.3+ox+R*math.cos(an),oy+R*math.sin(an),z)
             for f_,v_ in((fr-1,0),(fr,1),(fr+1,0)):kk.value=v_;kk.keyframe_insert('value',frame=f_)
     # yuzey yukselir, halka dalgalar yayilir
-    for fr,z,b_ in((1,.93,.968),(60,1.27,1.)):yuzey.location.z=Zc+z;yuzey.scale=(b_,b_,1);yuzey.keyframe_insert('location',frame=fr);yuzey.keyframe_insert('scale',frame=fr)
+    for fr,z,b_ in((1,.93,.968),(DN,1.27,1.)):yuzey.location.z=Zc+z;yuzey.scale=(b_,b_,1);yuzey.keyframe_insert('location',frame=fr);yuzey.keyframe_insert('scale',frame=fr)
     t=kah.node_tree;bp=[x for x in t.nodes if x.type=='BUMP'][0]
     ayr=nd(t,'ShaderNodeSeparateXYZ');co=[x for x in t.nodes if x.type=='TEX_COORD'][0];mt=nd(t,'ShaderNodeMath',operation='ABSOLUTE');t.links.new(co.outputs['Object'],ayr.inputs[0]);t.links.new(ayr.outputs['X'],mt.inputs[0])
     ck=nd(t,'ShaderNodeMath',operation='SUBTRACT',i1=.3);t.links.new(mt.outputs[0],ck.inputs[0]);bi=nd(t,'ShaderNodeCombineXYZ');t.links.new(ck.outputs[0],bi.inputs[0]);t.links.new(ayr.outputs['Y'],bi.inputs[1])
     bo=nd(t,'ShaderNodeVectorMath',operation='LENGTH');t.links.new(bi.outputs[0],bo.inputs[0]);ca=nd(t,'ShaderNodeMath',operation='MULTIPLY_ADD',i1=52.);t.links.new(bo.outputs['Value'],ca.inputs[0])
-    for fr,v_ in((1,0),(60,-38)):ca.inputs[2].default_value=v_;ca.inputs[2].keyframe_insert('default_value',frame=fr)
+    for fr,v_ in((1,0),(DN,-38*DN/60)):ca.inputs[2].default_value=v_;ca.inputs[2].keyframe_insert('default_value',frame=fr)
     si=nd(t,'ShaderNodeMath',operation='SINE');t.links.new(ca.outputs[0],si.inputs[0]);so_=nd(t,'ShaderNodeMapRange');t.links.new(bo.outputs['Value'],so_.inputs[0]);so_.inputs['From Max'].default_value=.65;so_.inputs['To Min'].default_value=1;so_.inputs['To Max'].default_value=.0
     ca2=nd(t,'ShaderNodeMath',operation='MULTIPLY');t.links.new(si.outputs[0],ca2.inputs[0]);t.links.new(so_.outputs[0],ca2.inputs[1]);b2=nd(t,'ShaderNodeBump',Strength=.2,Distance=.03);t.links.new(ca2.outputs[0],b2.inputs['Height']);t.links.new(bp.outputs[0],b2.inputs['Normal']);t.links.new(b2.outputs[0],[x for x in t.nodes if x.type=='BSDF_PRINCIPLED'][0].inputs['Normal'])
     cam.animation_data_clear();od.location=(0,-.2,1.45)
-    for fr,loc in((1,(.9,-8.2,5.3)),(60,(.2,-7.3,4.7))):
+    for fr,loc in((1,(.9,-8.2,5.3)),(DN,(.2,-7.3,4.7))):
         cam.location=loc;cam.rotation_euler=(Vector((0,0,1.9))-Vector(loc)).to_track_quat('-Z','Y').to_euler();cam.keyframe_insert('location',frame=fr);cam.keyframe_insert('rotation_euler',frame=fr)
+if SAH in('4','5'):exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'mutfak.py')).read())
 if STU:
     for q in S.objects:
         if q.type=='LIGHT':q.visible_glossy=q.location.y>-5   # on isigin zemindeki beyaz yansimasi gorunmesin
@@ -157,4 +159,4 @@ try:S.view_settings.look='AgX - Medium High Contrast'
 except Exception as e:print(e)
 if ARA:
     S.frame_start,S.frame_end=ARA;S.render.filepath=OUT+'/k_####.png';bpy.ops.render.render(animation=True)
-else:S.frame_set(35 if DOK else 45);S.render.filepath=OUT;bpy.ops.render.render(write_still=True)
+else:S.frame_set(int(os.environ.get('KOY',35 if DOK else 45)));S.render.filepath=OUT;bpy.ops.render.render(write_still=True)
