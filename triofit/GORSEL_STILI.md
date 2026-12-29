@@ -17,7 +17,13 @@ Diğer pozlar: her istekte bu kare `imageReferences` olarak verilir.
 | Poz | Canva kimliği |
 |---|---|
 | Koridor, lunge (alt pozisyon) | `MAHfISrDSqQ` |
+| Banyo, diş fırçalarken yarım çömelme | `MAHfIWvDCug` |
 
 ## Üretim yolu
 - Canva `generate-image`, PORTRAIT_9_16, kareler tek tek. Art arda istekte hata verir ("jobId" eksik), birkaç dakika sonra çalışır. Bu, aylık kredinin bittiği anlamına gelmez.
 - Tam boy alma: `DAHfII3FvyA` tasarımında 1080x1920 sayfaya `add_image`, sonra PNG dışa aktarma.
+
+## Az onayla çalışma (Ferhat, 2026-12-29: sürekli onay işi durduruyor)
+- Her Canva işlemi Ferhat'a onay sorabiliyor. Önce eldeki pozlar kullanılır, yeni kare yalnızca yeni hareket için istenir (hareket başına tek kare yeter).
+- Tek kareden hareket: `esra_01_evde_hareket/canlandir.py` (rembg isnet-anime ile ayırma, bölgesel esnetme, kas ışığı, dans için kol döndürme). Canva gerekmez.
+- Kareler toplu indirilir, bekleme dolmadan istek gönderilmez.
