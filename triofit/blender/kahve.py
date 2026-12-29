@@ -152,11 +152,11 @@ if STU:
     for q in S.objects:
         if q.type=='LIGHT':q.visible_glossy=q.location.y>-5   # on isigin zemindeki beyaz yansimasi gorunmesin
     cam.animation_data_clear();cam.location=(1.55,-13.2,2.5);cam.rotation_euler=(math.radians(87.5),0,0);c.lens=43;c.shift_y=.03;c.dof.aperture_fstop=.9;od.location=(1.9,-1.8,1);S.frame_end=1
-S.render.engine='CYCLES';y=S.cycles;y.device='CPU';y.samples=ORN;y.use_adaptive_sampling=True;y.adaptive_threshold=.03;y.use_denoising=True;y.denoiser='OPENIMAGEDENOISE';y.max_bounces=6;y.diffuse_bounces=3;y.glossy_bounces=4;y.caustics_reflective=y.caustics_refractive=False;y.sample_clamp_indirect=6
+HZ=os.environ.get('HIZLI');S.render.engine='CYCLES';y=S.cycles;y.device='CPU';y.samples=ORN;y.use_adaptive_sampling=True;y.adaptive_threshold=.03;y.use_denoising=True;y.denoiser='OPENIMAGEDENOISE';y.denoising_prefilter='FAST' if HZ else 'ACCURATE';y.max_bounces=4 if HZ else 6;y.diffuse_bounces=2 if HZ else 3;y.glossy_bounces=3 if HZ else 4;y.caustics_reflective=y.caustics_refractive=False;y.sample_clamp_indirect=6
 S.render.resolution_x=GEN;S.render.resolution_y=GEN*16//9;S.render.resolution_percentage=100;S.render.use_persistent_data=True;S.render.use_motion_blur=False
 S.view_settings.view_transform='AgX'
 try:S.view_settings.look='AgX - Medium High Contrast'
 except Exception as e:print(e)
 if ARA:
-    S.frame_start,S.frame_end=ARA;S.render.filepath=OUT+'/k_####.png';bpy.ops.render.render(animation=True)
+    S.frame_start,S.frame_end=ARA;S.frame_step=int(os.environ.get('ADIM',1));S.render.filepath=OUT+'/k_####.png';bpy.ops.render.render(animation=True)
 else:S.frame_set(int(os.environ.get('KOY',35 if DOK else 45)));S.render.filepath=OUT;bpy.ops.render.render(write_still=True)

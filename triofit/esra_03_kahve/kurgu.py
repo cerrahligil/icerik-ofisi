@@ -57,14 +57,14 @@ def bas(im,k,dy=0):
 R=[('r1',m(23.35)+.05,m(23.35)+3.5),('r2',m(26.4)+.05,m(26.4)+2.6)]
 # Giris (v4): Blender ile mutfakta ev tipi kahve makinesi. ../blender/kahve.py: SAHNE=4 KARE=69 -> <calisma>/kahve3b/g1, SAHNE=5 KARE=68 -> g2 (720 genislik, 16 ornek)
 # (klasor, bas, bit, duman: ilk ve son karede fincan agzinin x,y'si ve olcek, 1080x1920 icinde)
-KH=[('g1',0,2.3,((540,1235,.42),(540,1235,.46))),('g2',2.3,m(6.62),((620,1130,1.),(620,1130,1.05)))]
+KH=[('g1',0,2.3,((540,1235,.42),(540,1235,.46))),('g2',2.3,m(6.62),((540,1165,.95),(540,1165,1.)))]
 def duman(g,t,x0,y0,k):  # yukari kivrilarak cikan iki ince duman
     H_,W_=560,420; y,x=np.mgrid[0:H_,0:W_].astype(np.float32); u=1-y/H_; a=0
-    for x1,f_,g_ in((-42,0,1),(38,2.1,.85)):
-        c_=W_/2+x1+u**1.1*(46*np.sin(5.2*u-1.7*t+f_)+22*np.sin(10.5*u-2.6*t+f_*2)); s_=9+44*u
-        a=a+g_*np.exp(-((x-c_)/s_)**2)*(.72+.28*np.sin(7*u-2.2*t+f_*3))/(1+1.6*u)
-    a=cv2.GaussianBlur((a*np.clip(u*9,0,1)*np.clip((1-u)*1.3,0,1)**1.3).astype(np.float32),(0,0),5)*.5
-    a=cv2.resize(a.clip(0,.7),None,fx=k,fy=k); h,w=a.shape; X,Y=int(x0-w/2),int(y0-h); b=g[Y:Y+h,X:X+w].astype(np.float32); g[Y:Y+h,X:X+w]=(b+(np.float32([225,238,255])-b)*a[...,None]).astype(np.uint8)
+    for x1,f_,g_ in((-88,0,1),(6,4.,.6),(96,2.1,.9)):
+        c_=W_/2+x1+u**1.1*(46*np.sin(5.2*u-4*t+f_)+22*np.sin(10.5*u-6*t+f_*2)); s_=11+34*u
+        a=a+g_*np.exp(-((x-c_)/s_)**2)*(.72+.28*np.sin(7*u-5*t+f_*3))/(1+.5*u)
+    a=cv2.GaussianBlur((a*np.clip(u*9,0,1)*np.clip((1-u)*1.25,0,1)**1.1).astype(np.float32),(0,0),4)*.8
+    a=cv2.resize(a.clip(0,.8),None,fx=k,fy=k); h,w=a.shape; X,Y=int(x0-w/2),int(y0-h); b=g[Y:Y+h,X:X+w].astype(np.float32); g[Y:Y+h,X:X+w]=(b+(np.float32([246,250,255])-b)*a[...,None]).astype(np.uint8)
 def kahve(t):
     for d_,a_,b_,du in KH:
         if a_<=t<b_:
