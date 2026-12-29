@@ -31,6 +31,7 @@ Ferhat'ın ekibiyle kurduğu sistem. Kişisel markayla karıştırılmaz. Notlar
 - Komut: `OFİS: TrioFit` + video veya ses kaydı. Mesajda ya da konuşmada TrioFit için olduğu belliyse de geçerlidir. Yalın `OFİS` kişisel markadır.
 - Kişisel markanın teması, hikâyesi, kurgu stili, TV sahnesi, "PLAN" çağrısı, kapakları ve `takvim.md` TrioFit'te kullanılmaz. İşin sonunda kişisel marka senaryosu yazılmaz.
 - TrioFit içeriği de kişisel marka videolarına, senaryolarına ve takvimine girmez.
+- Spor, beslenme ve zihin videolarının hepsinde aynı detaylı çizim tarzı kullanılır: `triofit/GORSEL_STILI.md`.
 - TrioFit dosyaları yalnızca `triofit/` klasöründe durur.
 - Kazanç/sağlık vaadi, telif ve Meta reklam kuralları TrioFit'te de geçerlidir.
 

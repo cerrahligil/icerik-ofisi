@@ -2,7 +2,7 @@
 
 ## Durum
 - 2026-12-29: Ekip sistem videosunu gönderdi (3 dk 39 sn, dikey, çizimli, seslendirme yok). İncelendi.
-- 2026-12-29: Esra Gökçen'in ilk kaydından video yapıldı (`esra_01_evde_hareket/`). Ferhat'ın onayı bekleniyor. Kayda göre ertesi günün konusu banyo ve diş fırçası.
+- 2026-12-29: Esra Gökçen'in ilk kaydından video yapıldı (`esra_01_evde_hareket/`). Ferhat hareket sahnelerinin yeni çizim tarzıyla yenilenmesini istedi (`GORSEL_STILI.md`), kareler bekleniyor. Kayda göre ertesi günün konusu banyo ve diş fırçası.
 - Sırada: sonraki ses kayıtları.
 - Ses kaydında topluluğun adı **TrioFit24**; videolarda böyle yazılır.
 - Ekip: Esra Gökçen, spor eğitmeni ve kurucu üye.
