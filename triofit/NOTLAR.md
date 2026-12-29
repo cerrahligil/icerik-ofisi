@@ -37,3 +37,4 @@
 ## Kapak arka planı (tüm TrioFit24 kapakları)
 - Ferhat: çizgili arka plan kişisel markanın kapaklarını çağrıştırıyor, TrioFit24'e özgü olsun; beslenme, spor ve zihni hatırlatsın. Yazı düzeni aynı kalabilir.
 - Yeni düzen (`kapak/kapak.js`): üç renk dilimi. Beslenme yeşil, spor turuncu, zihin mor; her dilimde kendi ikonları. Üstteki büyük dilim videonun konusudur (`konu`). Çizgili arka plan TrioFit'te kullanılmaz.
+- Ferhat daha kaliteli, Kallaway tarzı bir kapak istedi. İki örnek hazırlandı (`kapak/kapak_studyo.js`): A aydınlık, B koyu. Seçimi bekleniyor; seçilene göre üç bölümün kapağı yenilenir.
