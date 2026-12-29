@@ -29,3 +29,6 @@ Diğer pozlar: her istekte bu kare `imageReferences` olarak verilir.
 - Her Canva işlemi Ferhat'a onay sorabiliyor. Önce eldeki pozlar kullanılır, yeni kare yalnızca yeni hareket için istenir (hareket başına tek kare yeter).
 - Tek kareden hareket: `esra_01_evde_hareket/canlandir.py` (rembg isnet-anime ile ayırma, bölgesel esnetme, kas ışığı, dans için kol döndürme). Canva gerekmez.
 - Kareler toplu indirilir, bekleme dolmadan istek gönderilmez.
+
+## Kapaklar (Ferhat, 2026-12-29)
+- Kapaklar gerçek fotoğrafla hazırlanır, çizim karakterle değil. Şablon: `kapak/kapak.js`. Kıyafetteki marka logosu etiket veya şeritle kapatılır.
