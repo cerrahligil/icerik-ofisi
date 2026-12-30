@@ -2,7 +2,7 @@
 import sys,os,subprocess,json,numpy as np,wave
 A,W=sys.argv[1:3]; SR=48000
 # (bas, bit, sonuna eklenen sessizlik): tekrarlar yapilirken yalniz muzik calar
-KEEP=[(1.66,2.42,.12),(2.72,4.62,.3),(5.77,6.50,.12),(6.70,8.42,.3),(9.18,10.42,.2),(10.79,12.06,.1),(12.22,13.30,.3),(13.96,15.18,.12),(15.54,16.56,.3),(17.32,18.16,.15),(18.45,19.42,.3),(19.74,21.88,.3),(22.77,24.58,.1),(24.78,25.82,.35),(26.65,28.24,.2),(28.66,29.94,.2),(30.24,30.62,0)]; TAIL=1.9; ON=.15
+KEEP=[(1.66,2.42,.12),(2.72,4.62,.3),(5.77,6.50,.12),(6.70,8.42,.3),(9.18,10.42,.2),(10.79,12.06,.1),(12.22,13.30,.3),(13.96,15.18,.12),(15.54,16.56,.3),(17.32,18.16,.15),(18.45,19.42,.3),(19.74,21.88,.3),(22.77,24.58,.1),(24.78,25.82,.35),(26.65,28.24,.2),(28.66,29.94,.2),(30.24,30.62,0)]; KAP=2.3; TAIL=1.75+KAP; ON=.15
 SON=KEEP[-1][1]
 def m(s):
     o=ON
@@ -67,9 +67,11 @@ for a_,b_ in((5.77,8.9),(17.32,18.3),(18.45,19.6),(22.77,26.3)):   # adim: 12 ka
 for q,f in((20.45,659),(21.1,784)): put(fx,kalem(),m(q),.10); put(fx,zil(f,.3,9),m(q)+.05,.06)
 for i in range(9): put(fx,tok(700),m(30.24)+.18+i*.06,.04)   # yazma
 q=m(30.24)+1.0; put(fx,pop(),q,.2); put(fx,ton(500,1300,.3),q+.02,.05); put(fx,zil(1175),q+.2,.07)
+q=T-KAP; put(fx,whoosh(.4),q-.18,.09); put(fx,pop(),q+.16,.14)   # kapanis karti
+for i,f in enumerate((587,740,880)): put(fx,zil(f,.6,6),q+.16+i*.09,.05)
 v=v/np.sqrt((v[np.abs(v)>.02]**2).mean())*.17
 def w(p,s):
     with wave.open(p,'wb') as h: h.setnchannels(1);h.setsampwidth(2);h.setframerate(SR);h.writeframes((np.clip(s,-1,1)*32767).astype(np.int16).tobytes())
 w(W+'/mix.wav',v+mus*.55+fx[:N])
 subprocess.run(['ffmpeg','-loglevel','error','-y','-i',W+'/mix.wav','-af','loudnorm=I=-15:TP=-1.5:LRA=9','-ar','48000','-ac','2',W+'/final.wav'],check=True)
-json.dump({'T':T,'on':ON,'keep':KEEP,'env':env},open(W+'/ses.json','w')); print('sure',T)
+json.dump({'T':T,'kap':KAP,'on':ON,'keep':KEEP,'env':env},open(W+'/ses.json','w')); print('sure',T)

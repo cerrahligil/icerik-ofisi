@@ -100,3 +100,8 @@
 - Ses kaydı üzerine 3D (26 sn). Sahneler: `blender/durak.py` (durak, araba, otobus, otopark, gece) + 10. günden `yan`. Kurgu: `esra_11_durak/`. Kapak: `kapak/kapak_durak.js` + `kahve.py` SAHNE=14.
 - Tekrar kullanılabilir: `otobus(renk,serit)` ve `araba(renk)` kendi modellerimiz (marka/logo yok), `gece` = ışıklı kalabalık akşam yolu, `gunluk()` = telefonda tikli liste (kurguda çizilir).
 - Kayıttaki belirsiz kelimeler yavaşlatılıp ayrıca dinlendi: baştaki ses "Hımm", son kelime "Yaz".
+
+## KURAL: her videonun sonunda Esra'nın fotoğrafı (Ferhat istedi, 11. günden itibaren)
+- Animasyon videolarında konuşanın Esra olduğu anlaşılsın diye son ~2,3 sn kapanış kartı: kapaktaki aynı fotoğraf + "ESRA GÖKÇEN" + "TrioFit24" ("Spor eğitmeni" yazılmaz).
+- Ortak parça: `ortak/kapanis.py`. Örnek kullanım: `esra_11_durak/ses.py` (KAP, TAIL) ve `kurgu.py` (KP, TK0). Çalışma klasöründe `kapak` bağlantısı gerekir (kisi_hd.png + fontlar). Fotoğraf depoya konmaz.
+- 11. gün v2 bu kartla çıktı.

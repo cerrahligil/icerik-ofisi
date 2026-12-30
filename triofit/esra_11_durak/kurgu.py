@@ -1,6 +1,7 @@
 """11. gun: bir durak once in / uzaga park et. Video yok; 3D (../blender/durak.py + mola.py yan) + Esra'nin ses kaydi. Otoparktaki yol ve isaretler burada cizilir.
 python3 kurgu.py <calisma> <kareler: durak,araba,otobus,otopark,gece,yan> <cikti.mp4> [onizleme saniyeleri, virgullu]"""
-import sys,json,glob,subprocess,cv2,numpy as np
+import sys,os,json,glob,subprocess,cv2,numpy as np
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','ortak'));from kapanis import Kapanis
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw,ImageFont
 cv2.setNumThreads(1);W,R,O=sys.argv[1:4];D=json.load(open(W+'/ses.json'));KEEP=D['keep'];T=D['T'];ON=D['on']
@@ -122,8 +123,11 @@ open(W+'/yazi.js','w').write(js);subprocess.run(['node',W+'/yazi.js',W],check=Tr
 for k in say:
     a=cv2.imread(f'{W}/y_{k}.png',-1).astype(np.float32);r=np.where(a[...,3].max(1)>0)[0];YZ[k]=(r[0],r[-1]+1,a[r[0]:r[-1]+1,:,:3],a[r[0]:r[-1]+1,:,3:]/255.)
 def bas(im,k,o=1.):y0,y1,c_,a=YZ[k];a=a*o;im[y0:y1]=(im[y0:y1]*(1-a)+c_*a).astype(np.uint8)
+KP=Kapanis(W,W+'/kapak');TK0=T-D['kap']   # kapanis: Esra'nin fotografi
 def kare(i):
-    t=i/30;g=sahne(t)
+    t=i/30
+    if t>=TK0:return KP(t-TK0)
+    g=sahne(t)
     for q,a_,b_ in(('a',3.75,5.77),('b',7.6,9.18),('c',17.32,18.45),('d',18.45,19.74),('e',24.0,26.65),('f',26.95,28.66),('g',28.75,30.24)):
         if m(a_)<=t<m(b_):bas(g,q)
     if B[0]<=t<B[1]:bas(g,'t')
