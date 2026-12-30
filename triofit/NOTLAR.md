@@ -122,3 +122,8 @@
 - Ferhat: çizgi film görünümü Zeynep Hanım'ın sakin anlatımında "biraz komik" durdu. Öneri: gerçekçi nesne sahneleri, akşam ışığı, sade yazı (kutusuz, vurgular açık sarı), zıplayan etiket ve yüzlü toplar yok.
 - Sahneler: `blender/gercek.py` (kurabiye, dolap). Modeller ve dokular Poly Haven'dan, CC0 (telifsiz, atıf gerekmez): strawberry_chocolate_cake, carrot_cake, croissant, tea_set_01, food_apple_01, lemon, food_pomegranate_01, metal_jug; wood_table_001, plastered_wall, dark_wooden_planks. Dosyalar depoya konmaz, api.polyhaven.com'dan indirilir.
 - Güncel durum: Ferhat animasyonu durdurdu, stok video istiyor (Canva sordu; Canva stok araması buradan yapılamıyor, Mixkit'e ulaşılıyor). Kararı bekleniyor. `gercek.py` içindeki yakin/kase/kirinti/cay/tabak/sabah sahneleri yarım kaldı, denenmedi.
+
+## ZİHİN: STOK VİDEO DÜZENİ (Ferhat animasyon yerine stok istedi)
+- `zihin_02_buzdolabi/` ("Buzdolabı seninle konuşabilseydi", erkek ses, seslendirenin adı bilinmiyor; o yüzden son kart yalnızca TrioFit24). Animasyon yok, sade yazı.
+- Kaynaklar: Mixkit "Stock Video Free License" (40525 adam, 40518 kadın, 41235 düşünen kadın) ve Coverr (salad-bowl-1709, tea-at-home-1182, cafe-4397, mother-daughter-7302). Ticari kullanım serbest, atıf gerekmez.
+- Mixkit'te her videonun lisansına bakılır, "Restricted" olan kullanılmaz. Site çok istekte engelliyor (429), yavaş git. Coverr'da arama `sitemap_videos.xml` üzerinden, dosya `cdn.coverr.co/videos/coverr-<ad>/1080p.mp4`; "premium" ve sponsorlu olan kullanılmaz.
