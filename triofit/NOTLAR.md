@@ -58,3 +58,4 @@
 - Hızlı 3D yöntemi: telefon tek kare çizilir (`blender/telefon.py`, SAHNE=7, ~2 dk), ekran kurguda canlandırılır. Uzun kare kare çizim yok; bundan sonra bunu tercih et.
 - 4. gün kapağı: `kapak/kapak_telefon.js` (kahve kapağı tarzı). Sıra: `kisi_hazirla.py` (Esra'nın fotoğrafı), `KAPAK=1 SAHNE=7 kahve.py` (telefon), `ekran_yerlestir.py`, `kapak_telefon.js`.
 - **KURAL (Ferhat): Esra'nın bütün kapaklarında hep aynı fotoğraf kullanılır:** beyaz sweatshirt, iki topuz, turuncu koltukta gülümsüyor (kahve kapağındaki fotoğraf). Kapak için video karesi kullanma. Fotoğraf depoda değil; oturumda yoksa Ferhat'tan iste.
+- **KURAL (Ferhat): kapaklarda "Spor eğitmeni" yazılmaz**, yalnızca "ESRA GÖKÇEN" ve "TrioFit24".
