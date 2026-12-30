@@ -1,6 +1,6 @@
 // 4. gun kapagi: turuncu zemin + Esra + on katman (KAPAK=1 SAHNE=7 blender/kahve.py). node kapak_telefon.js <klasor>  -> kapak_04.png
 const {chromium}=require('playwright'),fs=require('fs');const W=process.argv[2];
-const K={ust:'TELEFONU BİR TÜRLÜ KAPATAMIYORSAN',buyuk:['KONUŞURKEN','YÜRÜ!']},G=890,X0=-30,Y0=668;
+const K={ust:'TELEFONU BİR TÜRLÜ KAPATAMIYORSAN',buyuk:['KONUŞURKEN','YÜRÜ!']},Z=1.9,G=1086*Z,X0=385-553*Z,Y0=735-510*Z;
 const ff=[700,900].map(w=>`@font-face{font-family:M;font-weight:${w};src:url(montserrat-latin-${w}-normal.woff2);unicode-range:U+0-FF,U+131,U+2000-206F}@font-face{font-family:M;font-weight:${w};src:url(montserrat-latin-ext-${w}-normal.woff2);unicode-range:U+100-130,U+132-24F}`).join('');
 const n=(f,x,y,b,c)=>`<img src="m/${f}.png" style="position:absolute;left:${x}px;top:${y}px;width:${b}px;transform:rotate(${c}deg);filter:drop-shadow(-12px 22px 20px #6a160099)">`;
 (async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});
@@ -8,7 +8,7 @@ fs.writeFileSync(W+'/k.html',`<!doctype html><meta charset=utf-8><style>${ff}
 body{margin:0;width:1080px;height:1920px;position:relative;overflow:hidden;font-family:M;color:#fff;background:radial-gradient(1000px 1000px at 45% 48%,#ff6024,#f04a10 55%,#d93803)}
 .o{position:absolute;left:0;right:0;text-align:center;white-space:nowrap}.h{font-weight:900;letter-spacing:-.045em;line-height:.93}.h span{display:inline-block}.h+.h{margin-top:34px}</style>
 <div class=o style="top:272px;font-weight:700;font-size:44px;letter-spacing:-.5px">${K.ust}</div><div class=o style="top:334px">${K.buyuk.map(s=>`<div class=h><span>${s}</span></div>`).join('')}</div>
-${n('dambil',10,1010,190,-6)}${n('beyin',20,720,165,-8)}${n('elma',905,700,130,8)}
+${n('dambil',12,925,180,-6)}${n('beyin',20,720,165,-8)}${n('elma',905,700,130,8)}
 <div style="position:absolute;left:0;top:0;width:1080px;height:1500px;overflow:hidden"><img src=kisi_hd.png style="position:absolute;left:${X0}px;top:${Y0}px;width:${G}px;filter:drop-shadow(-18px 24px 30px #6a160080)"></div>
 <div style="position:absolute;left:0;right:0;top:1330px;height:170px;background:linear-gradient(#8a240000,#8a240066)"></div>
 <img src=on.png style="position:absolute;left:0;top:0;width:1080px">
