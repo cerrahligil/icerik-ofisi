@@ -105,3 +105,12 @@
 - Animasyon videolarında konuşanın Esra olduğu anlaşılsın diye son ~2,3 sn kapanış kartı: kapaktaki aynı fotoğraf + "ESRA GÖKÇEN" + "TrioFit24" ("Spor eğitmeni" yazılmaz).
 - Ortak parça: `ortak/kapanis.py`. Örnek kullanım: `esra_11_durak/ses.py` (KAP, TAIL) ve `kurgu.py` (KP, TK0). Çalışma klasöründe `kapak` bağlantısı gerekir (kisi_hd.png + fontlar). Fotoğraf depoya konmaz.
 - 11. gün v2 bu kartla çıktı.
+
+## ZİHİN BÖLÜMÜ: Zeynep Gökçen Düzova
+- Adı bu sırayla yazılır: **Zeynep Gökçen Düzova**. Ses ve fotoğraf ondan; fotoğraf kapakta ve kapanışta kullanılır, yüzüne ve örtüsüne dokunulmaz (yalnız arka plan ayrılır).
+- Ferhat: Zeynep için animasyon karakteri YAPILMAZ, yalnızca konuyla ilgili sahneler hazırlanır.
+- Bölüm rengi mor (kapak zemini ve etiketler), Esra'nınki turuncu. TrioFit24 etiketi yeşil kalır.
+- Zihin 1 (tanışma, "Acıktın mı?", 43 sn, v1): sahneler `blender/zihin.py`, kurgu `zeynep_01_tanisma/`, kapak `kapak/kapak_zihin_01.js` + `kahve.py` SAHNE=15, kapanış `ortak/kapanis.py` ('zeynep').
+- Tekrar kullanılabilir: `el()` (çimdik tutan el), `kurabiye()`, `kase()`, `dolap`, `buyutec` (gerçek mercek), `filiz`, `duygu` (4 yüzlü top).
+- Unvan ses kaydından "Theta Healing eğitmeni" diye duyuldu; yazımı Ferhat'a soruldu, cevap bekleniyor. Paylaşım metnine konmadı.
+- Sıradaki konu (videoda söylendi): "Yarın tabağındaki duygularınla tanışıyoruz."

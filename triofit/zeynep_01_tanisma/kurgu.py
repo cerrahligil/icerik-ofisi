@@ -100,7 +100,7 @@ def yargi(g,t):   # 'Suclama' ve 'Yasak' ustu cizilip dusuyor
         if u>0:q=min(1,u/.15);d.line([(x-w_-14,y+18),(x-w_-14+(2*w_+28)*q,y+18-36*q)],fill=(255,210,31),width=16)
     return np.array(im)[...,::-1].copy()
 def sahne(t):
-    if t<B[0]:u=t-m(2.88);f=np.clip(t/ON*5,0,5) if u<0 else 5+u/1.15*9;return dur(buyut(kr(EL,f),1.02+.05*yum(t/B[0]),.45,.45,30),t)
+    if t<B[0]:u=t-m(2.88);f=5 if u<0 else 5+u/1.15*9;return dur(buyut(kr(EL,f),1.02+.05*yum(t/B[0]),.45,.45,30),t)
     if t<B[1]:
         f=0 if t<m(8.80) else 1 if t<m(9.30) else 2;g=buyut(KU[f],1.02+.05*(t-B[0]),.5,.55,20)
         return etiketle(g,[(270,560,'Tatlı mı?',(91,50,196),t-m(8.9)),(790,470,'Çıtır mı?',(28,110,65),t-m(9.25))])
