@@ -70,3 +70,9 @@
 - Yanlış hareket anlatılırken ("belinden alma") yanlış duruş gerçekten gösterilir, kırmızı ✕ ile. Doğru duruşun üstüne ✕ konmaz.
 - Makine tamburu gibi hızlı dönen şeylerde ara kare üretilmez, her kare çizilir (yoksa görüntü iç içe geçiyor).
 - Karakter bol eşofman ve uzun kazakla gösterilir. Kapanış: telefonda "Gönder → Gönderildi" (4. bölümden).
+
+## 7. gün: Çocuğunla oyuna gir (v1)
+- Ses kaydı üzerine tamamen 3D (30 sn). Sahneler: `blender/salon.py` (cocuk, saklan, parkur, balon, egil). Kurgu: `esra_07_oyun/`. Kapak: `kapak/kapak_oyun.js` + `kahve.py` SAHNE=10.
+- **Ferhat: "Çocuk olsa daha iyi olur."** Çocuk, kendi modelimiz olan çizgi film karakteridir (`cocuk()`): sarı sweatshirt "5", bant, düdük. Gerçek bir çocuğa benzetilmez, gerçek çocuk fotoğrafı kullanılmaz.
+- Kapanış: telefonda yorum yazılıyor → "Paylaşıldı". Uydurma kullanıcı yorumu gösterilmez.
+- İç mekân hızı: 576 px, 8 örnek, 3 sekme (kare başı ~8 sn, 3 iş birlikte). 600/14 ayarı iki kat yavaştı, fark görünmüyor.
