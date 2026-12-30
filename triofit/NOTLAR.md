@@ -51,3 +51,4 @@
 - **v5 (kısa, 29 sn):** `KISA=1 python3 ses.py ...`. Hareket olmayan konuşmalar kesildi ("Peki o sırada…" ve "İşte kahven hazır…" sonrası). Video esnemeyle biter.
 - Ferhat bir bölümün çıkmasını isterse doğrudan kes, yerine yeni sahne çizme. Esra'nın isteği: videoların kendi sesi hep kapalı, ses kaydı akar, video yalnız hareketi gösterir.
 - **v6 (36 sn):** `KISA=2`. "İşte kahven hazır… Videoyu kaydet…" sesi geri geldi, üstüne hazır kahve kareleri kondu (yeni çizim yok). "kaydet" denince basılan Kaydet düğmesi var.
+- **v7:** Sol altta video boyunca "TrioFit24" etiketi var (Ferhat istedi). Bundan sonraki TrioFit videolarında da olsun.

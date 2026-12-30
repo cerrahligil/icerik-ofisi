@@ -42,8 +42,9 @@ for ws,son in Y:
 def html(ws,n):
     ic=' '.join(f'<span style="visibility:{"visible" if i<n else "hidden"}" class="{"v" if v else ""}">{w}</span>' for i,(w,_,v) in enumerate(ws)); return f'<div id=y><div id=i>{ic}</div></div>'
 say={i:html(d[2],d[3]) for i,d in enumerate(DURUM)}
-say['t']='<div id=t>Esra Gökçen · TrioFit24</div>'
+say['t']='<div id=t>Esra Gökçen</div>'
 say['r1']='<div id=r><b>10</b> tekrar</div>'; say['r2']='<div id=r>2. set · <b>10</b> tekrar</div>'
+say['m']='<div style="position:absolute;left:44px;top:1506px"><span style="display:inline-block;background:rgba(20,92,58,.92);color:#fff;font:800 50px Inter;padding:9px 30px;border-radius:40px;letter-spacing:.5px">TrioFit<b style="color:#ffd41e;font-weight:900">24</b></span></div>'  # marka: video boyunca
 json.dump(say,open(W+'/yazi.json','w'))
 open(W+'/yazi.js','w').write(r"""const {chromium}=require('playwright'),fs=require('fs');(async()=>{const W=process.argv[2],s=JSON.parse(fs.readFileSync(W+'/yazi.json')),b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});
 await p.setContent(`<style>*{box-sizing:border-box}body{margin:0;background:transparent;font-family:Inter,'Noto Color Emoji';font-weight:800;color:#fff;width:1080px;height:1920px;position:relative;overflow:hidden}#y{position:absolute;top:212px;left:30px;right:30px;height:110px;display:flex;align-items:center;justify-content:center}#i{white-space:nowrap;font-size:74px;letter-spacing:-1.5px;text-shadow:0 4px 14px #000b,0 0 4px #0008}.v{background:#ffd21f;color:#111;text-shadow:none;border-radius:14px;padding:4px 16px;display:inline-block;line-height:1.1}#t{position:absolute;left:44px;top:1215px;background:#1c6e41;border-radius:30px;padding:10px 24px;font-size:32px}#r{position:absolute;left:44px;top:1130px;background:#111d;border-radius:22px;padding:16px 28px;font-size:46px}#r b{color:#ffd21f}</style><div id=k></div>`);
@@ -86,8 +87,8 @@ DG=[dugme(0),dugme(1)]
 def kaydet(g,t):
     a,b=m(36.3),m(36.85)
     if KEEP[-1][1]<36 or t<a: return
-    u=min(1,(t-a)/.3); k=.55*(1+2.7*(u-1)**3+1.7*(u-1)**2)*(1-.13*np.exp(-((t-b)/.07)**2)); q=cv2.resize(DG[int(t>=b)],None,fx=max(k,.02),fy=max(k,.02),interpolation=cv2.INTER_AREA)
-    h,w=q.shape[:2]; X,Y=540-w//2,1470-h//2; al=q[...,3:]/255*min(1,u*2); g[Y:Y+h,X:X+w]=(g[Y:Y+h,X:X+w]*(1-al)+q[...,:3]*al).astype(np.uint8)
+    u=min(1,(t-a)/.3); k=.5*(1+2.7*(u-1)**3+1.7*(u-1)**2)*(1-.13*np.exp(-((t-b)/.07)**2)); q=cv2.resize(DG[int(t>=b)],None,fx=max(k,.02),fy=max(k,.02),interpolation=cv2.INTER_AREA)
+    h,w=q.shape[:2]; X,Y=540-w//2,1415-h//2; al=q[...,3:]/255*min(1,u*2); g[Y:Y+h,X:X+w]=(g[Y:Y+h,X:X+w]*(1-al)+q[...,:3]*al).astype(np.uint8)
 def kahve(t):
     for d_,a_,b_,du in (KH[:2] if KEEP[-1][1]<33 else KH):
         if a_-1e-6<=t<b_-1e-6:
@@ -106,6 +107,8 @@ def esne(t):
     k=min(int(round((t-EA)*30))+1,107); g=cv2.resize(cv2.imread(f'{W}/kahve3b/g3/k_{k:04d}.png'),(1080,1920),interpolation=cv2.INTER_LANCZOS4)
     return (g*GOLGE).astype(np.uint8)
 def kare(i):
+    g=kare_(i); bas(g,'m'); return g
+def kare_(i):
     t=i/30; g=kahve(t)
     if g is None: g=esne(t)
     if g is not None:
