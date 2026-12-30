@@ -148,8 +148,12 @@ if DOK:
     for fr,loc in((1,(.9,-8.2,5.3)),(DN,(.2,-7.3,4.7))):
         cam.location=loc;cam.rotation_euler=(Vector((0,0,1.9))-Vector(loc)).to_track_quat('-Z','Y').to_euler();cam.keyframe_insert('location',frame=fr);cam.keyframe_insert('rotation_euler',frame=fr)
 _d=os.path.dirname(os.path.abspath(__file__))
-if SAH in('4','5','6','7'):exec(open(_d+'/mutfak.py').read())
+if SAH in('4','5','6','7') and not KAPAK:exec(open(_d+'/mutfak.py').read())
 if SAH=='7':S.render.resolution_x,S.render.resolution_y=GEN,GEN*16//9
+if SAH=='7' and KAPAK:
+    for o in list(S.objects):   # fincan, tabak, cekirdek kalkar; masa ve isik kalir
+        if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
+    def sil(*a):pass
 if SAH=='7':exec('from mathutils import Matrix');exec(open(_d+'/telefon.py').read())
 if SAH=='6':exec(open(_d+'/esneme.py').read())
 if STU:

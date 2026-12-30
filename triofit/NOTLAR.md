@@ -56,3 +56,4 @@
 ## 4. gün: telefonla konuşurken yürü (`esra_04_telefon/`)
 - Ses kaydı akar, videonun kendi sesi kapalı. Sadece Esra'nın yürüdüğü kısımlar kullanıldı; kameraya yaklaştığı başlangıç ve son atıldı.
 - Hızlı 3D yöntemi: telefon tek kare çizilir (`blender/telefon.py`, SAHNE=7, ~2 dk), ekran kurguda canlandırılır. Uzun kare kare çizim yok; bundan sonra bunu tercih et.
+- 4. gün kapağı: `kapak/kapak_telefon.js` (kahve kapağı tarzı). Sıra: `kare_birlestir.py` (videodan fotoğraf), `KAPAK=1 SAHNE=7 kahve.py` (telefon), `ekran_yerlestir.py`, `kapak_telefon.js`. Video karesi düşük çözünürlüklü; Esra'dan telefonlu net bir fotoğraf gelirse kalite artar.
