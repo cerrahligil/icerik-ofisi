@@ -134,3 +134,4 @@
 ## KURAL: Zeynep Hanım'ın fotoğrafı kullanılmaz (Ferhat istedi)
 - Videoda, son kartta ve kapakta fotoğraf yok. Son kart: `stok.kart('Zeynep Gökçen Düzova')`. "Ben Zeynep" derken stok bir kadın gösterilmez (o sanılmasın), kişisiz görüntü konur. Esra Hanım'ın kapanış fotoğrafı kuralı aynen sürer.
 - Geçerli teslim: Zihin 1 v4 + Kapak v2 (`kapak/kapak_zihin_01_stok.py`). Ek klip: Coverr empty-room-with-a-window-8154.
+- Zeynep 2 = `zeynep_02_nefes/` (nefes molası: "Omuzların şu an kulaklarına mı yapışık?"). Nefes halkası `kurgu.py` `halka()`. Kapak aynı dosyadan (.png çıktı). Zihin 1 sonunda "yarın tabağındaki duygularınla tanışıyoruz" deniyor ama bu kayıt o konu değil; Ferhat'a söylendi. Klipler (Coverr): a-busy-worker-2893 (laptop logosu kadraj dışında), meditating-on-the-couch-3122, girl-doing-a-breathing-7361, a-lake-near-mountains-9570, a-day-by-the-ocean-3770, jogging-down-the-street-4308, man-sitting-by-the-lake-8580, a-casual-man-typing-9754.
