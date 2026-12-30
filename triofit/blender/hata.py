@@ -1,5 +1,5 @@
 """8. gun: sporu biraktiran 3 hata (kendi 3D modelimiz, logo yok). salon.py/balkon.py/yatak.py yardimcilarini kullanir. CEK:
- takvim (tek kare; bos takvimin kose noktalari kose.json) | sayi (1-2-3 sirayla duser 0-26) | fidan (buyur 0-30) | koltuk (isteksiz, coker 0-16) | yuru (yuruyus, dongu 24) | tabak (dengeli tabak dolar 0-26)
+ takvim (tek kare; bos takvimin kose noktalari kose.json) | sayi (1-2-3 sirayla duser 0-26) | fidan (buyur 0-30) | koltuk (isteksiz, coker 0-16; v1'de kullanildi, ne yaptigi anlasilmiyordu) | halter (fazla agir halteri zorlar, dongu 36) | yuru (yuruyus, dongu 24) | tabak (dengeli tabak dolar 0-26)
 KISI=<bl/kis> CEK=yuru python hata.py <cikti> <genislik> <ornek> <kareler>"""
 import bpy,math,os,random,sys,bmesh,textwrap,json,numpy as np
 from mathutils import Vector,Matrix,Quaternion,Euler,noise
@@ -81,6 +81,28 @@ elif SAH in('takvim','koltuk'):
                 r0=(rig.pose.bones['upperarm02'+L].bone.tail_local-rig.pose.bones['upperarm01'+L].bone.head_local).normalized();R=r0.rotation_difference(Vector((s*.22,-.2,-1)).normalized());[yon(rig.pose.bones[n_+L],R) for n_ in('upperarm01','upperarm02','lowerarm01','lowerarm02')]
             yon(rig.pose.bones['head'],Quaternion((0,1,0),math.radians(17*u))@Quaternion((1,0,0),math.radians(10*u)));kok.matrix_world=Matrix.Translation((.04+.03*u,BY+.33,-.30-.075*u))@Matrix.Rotation(math.radians(-5*u),4,'Y')@RZ;bpy.context.view_layer.update();ho.matrix_world=kok.matrix_world@bas.matrix@bas.bone.matrix_local.inverted()
         gunes((.72,.62,-.55),2.2);alan((-1.8,-1.6,2.5),(0,.4,.8),2,2,70,(1,.95,.88));yer,hed,lens,od,fs=(-.40,-2.35,1.38),(.02,.4,.92),46,2.75,3.
+elif SAH=='halter':   # isteksiz gunde kendini zorlamak: fazla agir halter, titrer, birakir (dongu 36 kare)
+    exec(SLN[SLN.index('duv=mat('):SLN.index('for r0,r1,k in')]);BLK=BLK.replace('.get(CEK,.94)','.get(CEK,.80)');kisi();a=BLK.index("            rig.animation_data_clear();sep=");b=BLK.index("            yer,hed,lens,od,fs=((-2.55")
+    exec(textwrap.dedent(BLK[a:b]).replace("sep=sepet((.0,.52,0),1.);","").replace("k=yum(f/36)","k=KK").replace("(38 if CEK=='egil' else 66)*k","44*k"))
+    def kol_(s,L,k):
+        for n1,n2,n_ in(('upperarm01','upperarm02',('upperarm01','upperarm02')),('lowerarm01','lowerarm02',('lowerarm01','lowerarm02'))):
+            r0=(rig.pose.bones[n2+L].bone.tail_local-rig.pose.bones[n1+L].bone.head_local).normalized();R=r0.rotation_difference(Vector((s*.20,-.30,-1)).normalized());[yon(rig.pose.bones[q+L],R) for q in n_]
+    KK=1.;_kr=karele;el=lambda:[kok.matrix_world@rig.pose.bones['finger3-1'+L].matrix.to_translation() for L in('.L','.R')]
+    _kr(0);e=el();E0=(e[0]+e[1])/2;R_=max(.17,E0.z-.018);print('EL',e,R_);BR=bos('br',E0);kr=mat('krom','#d9dad8',.2,Metallic=1.)[0];si=mat('lastik','#2c3340',.5)[0]
+    def dsk(x,r,g,m):o=torna('dsk',[(.0001,-g),(r*.93,-g),(r,-g*.6),(r,g*.6),(r*.93,g),(.0001,g)],m,2,72);o.parent=BR;o.rotation_euler=(0,math.pi/2,0);o.location=(x,0,0)
+    o=torna('bar',[(.0001,-.86),(.015,-.86),(.015,.86),(.0001,.86)],kr,1,32);o.parent=BR;o.rotation_euler=(0,math.pi/2,0)
+    for e_ in(-1,1):dsk(e_*.52,R_,.032,PL['turuncu']);dsk(e_*.52,R_*.42,.040,PL['krem']);dsk(e_*.60,R_*.90,.032,PL['sari']);dsk(e_*.68,R_*.76,.030,PL['mavi']);dsk(e_*.735,.045,.022,si)
+    tr_=mat('ter','#6cc4f0',.1,Coat_Weight=.6)[0];TER=[]
+    for i in range(6):o=torna('ter',[(.0001,-.020),(.013,-.014),(.017,-.002),(.011,.014),(.004,.028),(.0001,.034)],tr_,2,24);TER.append(o)
+    def karele(f):
+        global KK
+        f%=36;en=yum((f-3)/9)*(1-yum((f-27)/5));t_=en*(.012*math.sin(f*2.1)+.007*math.sin(f*3.7+1));KK=1-.17*en+t_;_kr(f);yon(rig.pose.bones['head'],Quaternion((1,0,0),math.radians(-14*en))@Quaternion((0,0,1),math.radians(5*en*math.sin(f*1.6))));bpy.context.view_layer.update();ho.matrix_world=kok.matrix_world@bas.matrix@bas.bone.matrix_local.inverted()
+        e=el();o_=(e[0]+e[1])/2;BR.location=(E0.x,o_.y,max(R_+.017,o_.z));BR.rotation_euler=(0,.05*en*math.sin(f*1.1),0);h_=ho.matrix_world@bas.bone.matrix_local@Vector((0,.12,0))
+        for i,o in enumerate(TER):
+            u=((f-6-i*4)%36)/13;o.hide_render=not(0<u<1 and 6<=f<=31);a_=i*2.2+.6;v_=Vector((math.cos(a_)*.30,.10*math.sin(a_),0));o.location=h_+v_*(.35+u*.9)+Vector((0,0,.10+.34*u-.62*u*u));o.scale=(1.5*min(1,(1-u)*3),)*3;o.rotation_euler=(0,.9*math.cos(a_)*(1-1.6*u),0)
+    gunes((.72,.42,-.62));alan((-2.6,-2.6,2.7),(0,0,.7),2.2,2.2,80,(1,.95,.88));alan((2.4,-2.8,2.0),(0,0,.6),1.6,1.6,30,(1,.88,.76));yer,hed,lens,od,fs=(-3.2,-.98,1.12),(-.05,.24,.70),57,3.4,3.2
+    p=saksi((1.75,-.02,0),3.0,'sari');yp=mat('yp','#4f8f55',.5)[0]
+    for i in range(14):o=yaprak(random.uniform(.20,.32),.030,yp);o.parent=p;o.location=(0,0,.13);o.rotation_euler=(math.radians(-random.uniform(40,80)),0,i*2.4)
 elif SAH=='fidan':
     tb=ahsap('tezgah',(9,1.1,1));kutu('tz',(-3,3),(-1.2,.62),(-.05,0),tb,.01);dv=mat('duvar','#e6ecdf',.85)[0];nesne('duv',[(-4,1.5,-1),(4,1.5,-1),(4,1.5,4),(-4,1.5,4)],[(0,1,2,3)],dv);kutu('cr',(.35,.95),(1.44,1.48),(.32,1.10),tah,.01);kutu('ck',(.39,.91),(1.43,1.45),(.36,1.06),KM['krem'],.003);o=torna('td',[(.0001,0),(.16,0)],KM['sari'],0,48);o.rotation_euler=(math.pi/2,0,0);o.location=(.65,1.425,.72)
     p=saksi((0,0,0),1.35);ys1=mat('yp1','#6fb84f',.45,Subsurface_Weight=.0)[0];t=ys1.node_tree;pb=t.nodes['Principled BSDF'];tr=nd(t,'ShaderNodeBsdfTranslucent');tr.inputs[0].default_value=lin('#8fd35c');mx=nd(t,'ShaderNodeMixShader');mx.inputs[0].default_value=.35;ou=[n for n in t.nodes if n.type=='OUTPUT_MATERIAL'][0];t.links.new(pb.outputs[0],mx.inputs[1]);t.links.new(tr.outputs[0],mx.inputs[2]);t.links.new(mx.outputs[0],ou.inputs[0])

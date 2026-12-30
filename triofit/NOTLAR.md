@@ -82,3 +82,5 @@
 - **Ferhat: "Dengeli beslenmede tabak görseli gerçek olabilir mi."** Beslenme anlatılırken 3D yemek yerine gerçek yemek fotoğrafı kullanılır. Buradaki: Pixel.la, CC0, Wikimedia Commons ("Food-salad-healthy-lunch (24029103260)"). Kurgu, fotoğrafı çalışma klasöründe `salata.jpg` olarak bekler.
 - Wikimedia aynı anda çok isteği engelliyor: tek tek, aralıklı ara; büyük boy için `3840px-` küçük resmi indir.
 - Takvim tikleri ve boş günler kurguda çizilir (`takvim_ui`), 3D'de yalnızca boş çerçeve var. Kapanış: takvim doluyor + "Kaydedildi" düğmesi.
+- **v2:** Koltukta arkadan görünen "kendini zorlamak" sahnesi değişti (Ferhat: "ne yaptığı belli olmuyor"). Yerine `halter` sahnesi: karakter yandan görünür, ağır halteri kaldırmaya çalışır, ter damlar. **Kural: her sahnede ne yapıldığı ilk bakışta anlaşılmalı; arkadan ve hareketsiz karakter kullanma.** Çömelme/eğilme hep yandan gösterilir.
+- Ferhat, Esra'nın neden hep sırttan göründüğünü sordu. Yüzlü karakter şimdilik yapılmıyor ("zaman alabilir"); Esra'nın onayı da gerekir.

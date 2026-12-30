@@ -1,5 +1,5 @@
 """8. gun: sporu biraktiran 3 hata. Video yok; 3D (../blender/hata.py) + Esra'nin ses kaydi. Takvim tikleri burada cizilir.
-python3 kurgu.py <calisma> <kareler: takvim,sayi,fidan,koltuk,yuru,tabak> <cikti.mp4> [onizleme saniyeleri, virgullu]"""
+python3 kurgu.py <calisma> <kareler: takvim,sayi,fidan,halter,yuru,tabak> <cikti.mp4> [onizleme saniyeleri, virgullu]"""
 import sys,json,glob,subprocess,cv2,numpy as np
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw,ImageFont
@@ -32,7 +32,7 @@ def doldur(d,don=0,ust=999,alt=0):
     with ThreadPoolExecutor(4) as ex:L=dict(q for r in ex.map(is_,c) for q in r)
     if not don:L[n[-1]]=K[n[-1]]
     return L
-TV=oku('takvim')[0];SY=oku('sayi');FI=oku('fidan');KL=oku('koltuk');YU=oku('yuru');TB=oku('tabak')
+TV=oku('takvim')[0];SY=oku('sayi');FI=oku('fidan');HL={k:q[:,::-1].copy() for k,q in oku('halter').items()};YU=oku('yuru');TB=oku('tabak')
 YY=np.arange(1920,dtype=np.float32)[:,None,None];GOL=1-.42*(1-np.clip((YY-120)/330,0,1)**1.3)
 def buyut(q,z=1.,cx=.5,cy=.5,dy=0):   # cx,cy: yakinlasmanin merkezi (0-1)
     k=1080/q.shape[1]*z;g=cv2.warpAffine(q,np.float32([[k,0,cx*1080*(1-z)],[0,k,cy*1920*(1-z)+dy]]),(1080,1920),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
@@ -73,7 +73,7 @@ def sahne(t):
     if t<B[4]:
         f=int(np.clip(5*yum((t-m(13.9))/1.4),0,5)) if t<m(16.4) else int(round(5+25*yum((t-m(16.45))/1.35)));return buyut(FI[f],1.0+.05*(t-B[3])/(B[4]-B[3]),.5,.6)
     if t<B[5]:return rakam(2,t,B[4])
-    if t<B[6]:u=(t-B[5])/(B[6]-B[5]);return buyut(KL[2*int(round(7*yum((t-B[5]-.5)/1.1)))],1.12+.06*u,.52,.42)
+    if t<B[6]:u=(t-B[5])/(B[6]-B[5]);return buyut(HL[int(round((t-B[5])*30))%36],1.0+.06*u,.5,.55)
     if t<B[7]:return buyut(YU[int(round((t-B[6])*30))%24],1.0+.04*(t-B[6]),.5,.5)
     if t<B[8]:return rakam(3,t,B[7])
     if t<m(26.58):return buyut(TB[0],1.10+.05*(t-B[8]),.45,.50)

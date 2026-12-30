@@ -56,6 +56,8 @@ for q in (11.5,18.2,24.5): put(fx,tok(140),m(q),.26); put(fx,zil(880,.3,10),m(q)
 for i in range(5): put(fx,zil(620+90*i,.2,16),m(16.45)+i*.2,.04)
 q=m(21.58)
 while q<m(24.2): put(fx,tok(95),q,.07); q+=.4   # adim
+q=m(18.87)
+while q+1.05<m(21.58): put(fx,tok(70),q+1.03,.34); put(fx,tok(120),q+1.05,.12); q+=1.2   # halter yere duser
 for z_ in (26.58,27.22,28.42): put(fx,whoosh(.3),m(z_)-.15,.09)
 put(fx,pop(),m(28.8),.14)
 for q in (33.0,33.75,34.42): put(fx,tok(),m(q),.22)
