@@ -70,7 +70,7 @@ def kahve(t):
         if a_<=t<b_:
             g=cv2.resize(cv2.imread(f'{W}/kahve3b/{d_}/k_{int(round((t-a_)*30))+1:04d}.png'),(1080,1920),interpolation=cv2.INTER_LANCZOS4); g=cv2.addWeighted(g,1.3,cv2.GaussianBlur(g,(0,0),1.6),-.3,0)
             if du: v_=(t-a_)/(b_-a_); duman(g,t,*[p_+(q_-p_)*v_ for p_,q_ in zip(*du)])
-            return g
+            return (g*(1-.42*(1-yum((YY-300)/260)))).astype(np.uint8)  # yazi okunsun
 # Esneme: Esra'nin videosunda bu hareket yok; mutfakta arkadan gorunen 3D karakter. ../blender/esneme.py: SAHNE=6 KARE=107 -> <calisma>/kahve3b/g3
 EA,EB=m(29.15),m(33.2); YY=np.arange(1920,dtype=np.float32)[:,None,None]
 def yum(x): x=np.clip(x,0,1); return x*x*(3-2*x)
