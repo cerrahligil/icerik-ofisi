@@ -197,6 +197,16 @@ if SAH=='14' and KAPAK:   # kapak masasinda minik otobus + durak tabelasi + ayak
     t_=bos('tbl',(2.28,-.62,0));t_.rotation_euler=(0,0,math.radians(-14));o=torna('dr',[(.0001,0),(.20,0),(.20,.05),(.03,.07),(.03,1.45),(.0001,1.45)],PL['krem'],1,40);o.parent=t_
     for q in(kutu('t',(-.25,.25),(-.05,.03),(1.28,1.78),PL['yesil'],.05,5),kutu('i',(-.15,.15),(-.075,-.05),(1.42,1.66),PL['krem'],.03,4),kutu('i',(-.11,.11),(-.085,-.07),(1.53,1.62),PL['yesil'],.01,3),kure('i',.034,PL['krem'],(-.09,-.06,1.40)),kure('i',.034,PL['krem'],(.09,-.06,1.40))):q.parent=t_
     _a=ayakkabi('#6fb28b',ol=3.3);_a.location=(1.30,-1.25,0);_a.rotation_euler=(0,0,math.radians(-66));od.location=(1.3,-.8,.6);c.dof.aperture_fstop=3.4
+if SAH=='15' and KAPAK:   # kapak masasinda mor zemin, isirilmis kurabiye (model: zihin.py; Zihin bolumu 1)
+    for o in list(S.objects):
+        if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
+    _y=open(_d+'/yatak.py').read();_s=open(_d+'/salon.py').read();_h=open(_d+'/hata.py').read();import numpy as np;exec(_y[_y.index('def kutu('):_y.index('# --- oda')]);exec(_s[_s.index('RK=dict('):_s.index('# --- salon')]);exec(_s[_s.index('yum=lambda'):_s.index("if SAH!='saklan'")]);exec(_h[_h.index('def bos('):_h.index('def saksi(')])
+    import bmesh,random;exec(_s[_s.index('def kure('):_s.index("kure('top'")]);_u=open(_d+'/zihin.py').read();exec(_u[_u.index('def tabak('):_u.index('def el(')])
+    zem.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=lin('#5b32c4')
+    t_=bos('tb',(1.50,-.35,0));t_.scale=(1.75,)*3;tabak(t_,.60);k_=kurabiye(None,.78,3,1);k_.location=(1.50,-.30,.93);k_.rotation_euler=(math.radians(76),0,math.radians(-10))
+    rn=random.Random(8);[kure('kr',rn.uniform(.018,.040),KUR,(1.5+rn.uniform(-.75,.75),-.35+rn.uniform(-.85,-.45),.09),(1,1,.7),1) for _ in range(12)]
+    bpy.data.textures['kt'].noise_scale=.16;[setattr(q.modifiers['d'],'strength',.045) for q in k_.children if 'd' in q.modifiers]
+    od.location=(1.4,-.8,.7);c.dof.aperture_fstop=3.4
 if SAH=='8' and KAPAK:   # kapak masasinda zilli saat (model: yatak.py)
     for o in list(S.objects):
         if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
