@@ -64,3 +64,9 @@
 - Video çekilmedi (Ferhat: "ses kaydı üzerinden ilerleyeceğiz"); tamamı 3D sahne + Esra'nın sesi. Sahneler `blender/yatak.py` (CEK=saat/ayak/ayak2/otur). Karakter yalnız arkadan görünür, kalkarken kamera belden yukarıda kalır.
 - Hız: 600 px, 14 örnek, kare başı ~15 sn (3 iş birlikte). Dönen hareket tek tur çizilir (15 kare), kurguda döngü yapılır. `MASKE=1` karakter maskesini verir, ara kareler halesiz birleşir. Kamera dönen çekimde ara kare üretme, hepsini çiz.
 - Kapak: `kapak/kapak_alarm.js` + `KAPAK=1 SAHNE=8 kahve.py`.
+
+## 6. gün: Çamaşır asarken hareket (v1)
+- Video çekilmedi; Esra'nın ses kaydı üzerine tamamen 3D (29,5 sn). Sahneler: `blender/balkon.py` (makine, ip, topuk, as, egil, yanlis). Kurgu: `esra_06_camasir/`. Kapak: `kapak/kapak_camasir.js` + `kahve.py` SAHNE=9.
+- Yanlış hareket anlatılırken ("belinden alma") yanlış duruş gerçekten gösterilir, kırmızı ✕ ile. Doğru duruşun üstüne ✕ konmaz.
+- Makine tamburu gibi hızlı dönen şeylerde ara kare üretilmez, her kare çizilir (yoksa görüntü iç içe geçiyor).
+- Karakter bol eşofman ve uzun kazakla gösterilir. Kapanış: telefonda "Gönder → Gönderildi" (4. bölümden).

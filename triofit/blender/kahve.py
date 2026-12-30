@@ -154,6 +154,11 @@ if SAH=='7' and KAPAK:
     for o in list(S.objects):   # fincan, tabak, cekirdek kalkar; masa ve isik kalir
         if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
     def sil(*a):pass
+if SAH=='9' and KAPAK:   # kapak masasinda camasir sepeti (model: balkon.py)
+    for o in list(S.objects):
+        if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
+    _y=open(_d+'/yatak.py').read();_b=open(_d+'/balkon.py').read();exec(_y[_y.index('def kutu('):_y.index('# --- oda')]);exec(_b[_b.index("RK=dict("):_b.index("sab=lambda")])
+    _s=sepet((1.52,-.5,0),4.1);_s.rotation_euler=(0,0,math.radians(-14));od.location=(1.5,-1.4,1.4);c.dof.aperture_fstop=2.
 if SAH=='8' and KAPAK:   # kapak masasinda zilli saat (model: yatak.py)
     for o in list(S.objects):
         if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
