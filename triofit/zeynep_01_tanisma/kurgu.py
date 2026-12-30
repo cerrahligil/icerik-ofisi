@@ -51,11 +51,11 @@ def ahize(d,x,y,r,renk,don):   # ahize simgesi
     im=Image.new('RGBA',(r*4,r*4));e=ImageDraw.Draw(im);q=r*2;w=int(r*.30);e.arc((q-r*.72,q-r*.45,q+r*.72,q+r*.99),200,340,fill=renk,width=w)
     for s in(-1,1):e.rounded_rectangle((q+s*r*.62-r*.2,q-r*.12,q+s*r*.62+r*.2,q+r*.3),int(r*.1),fill=renk)
     im=im.rotate(don,center=(q,q),resample=3);d._image.paste(im,(int(x-q),int(y-q)),im)
-_k=Image.open(W+'/kapak/kisi_hd.png');_b=Image.new('RGB',_k.size,(116,78,224));_b.paste(_k,(0,0),_k);PF=_b.crop((480,340,1220,1080)).resize((330,330),Image.LANCZOS);PM=Image.new('L',(1320,1320));ImageDraw.Draw(PM).ellipse((0,0,1319,1319),fill=255);PM=PM.resize((330,330),Image.LANCZOS)
 def takip_ui(u,bas,ok):
-    im=Z2.copy();d=ImageDraw.Draw(im);d.ellipse((203,203,557,557),fill=(91,50,196));im.paste(PF,(215,215),PM)
-    d.text((380,650),'Zeynep Gökçen',font=FT(72),fill=(22,40,32),anchor='mm');d.text((380,735),'Düzova',font=FT(72),fill=(22,40,32),anchor='mm');d.text((380,825),'TrioFit24',font=FT(50),fill=(28,110,65),anchor='mm')
-    s=1-.07*bas;w,h=310*s,82*s;d.rounded_rectangle((380-w,1010-h,380+w,1010+h),int(80*s),fill=(255,210,31) if ok else (91,50,196));d.text((380,1010),'Takiptesin' if ok else 'Takip et',font=FT(62),fill=(20,30,24) if ok else 'white',anchor='mm')
+    im=Z2.copy();d=ImageDraw.Draw(im);d.ellipse((190,190,570,570),fill=(255,210,31));d.ellipse((204,204,556,556),fill=(28,110,65))   # sayfa: TrioFit24 (kisi degil)
+    f=FT(62);a,b=d.textlength('TrioFit',font=f),d.textlength('24',font=f);x=380-(a+b)/2;d.text((x,380),'TrioFit',font=f,fill='white',anchor='lm');d.text((x+a,380),'24',font=f,fill=(255,210,31),anchor='lm')
+    d.text((380,680),'TrioFit24',font=FT(104),fill=(22,40,32),anchor='mm');d.text((380,800),'Spor · Beslenme · Zihin',font=FT(44,'Medium'),fill=(90,110,100),anchor='mm')
+    s=1-.07*bas;w,h=310*s,82*s;d.rounded_rectangle((380-w,1010-h,380+w,1010+h),int(80*s),fill=(255,210,31) if ok else (28,110,65));d.text((380,1010),'Takiptesin' if ok else 'Takip et',font=FT(62),fill=(20,30,24) if ok else 'white',anchor='mm')
     for i in range(6):x=52+(i%3)*224;y=1190+(i//3)*224;d.rounded_rectangle((x,y,x+208,y+208),26,fill=((222,212,250),(255,226,206),(214,236,222))[(i+i//3)%3])
     return np.array(im)[...,::-1]
 def telefon(ui,isik,tit,zoom,t):

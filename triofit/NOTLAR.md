@@ -114,3 +114,6 @@
 - Tekrar kullanılabilir: `el()` (çimdik tutan el), `kurabiye()`, `kase()`, `dolap`, `buyutec` (gerçek mercek), `filiz`, `duygu` (4 yüzlü top).
 - Unvan ses kaydından "Theta Healing eğitmeni" diye duyuldu; yazımı Ferhat'a soruldu, cevap bekleniyor. Paylaşım metnine konmadı.
 - Sıradaki konu (videoda söylendi): "Yarın tabağındaki duygularınla tanışıyoruz."
+
+## KURAL: "Takip et" ekranı her zaman TrioFit24 sayfasıdır (Ferhat istedi)
+- Telefonda kişinin fotoğrafı/adı değil, TrioFit24 yuvarlağı ve adı çıkar. Örnek: `zeynep_01_tanisma/kurgu.py` `takip_ui()`. Zihin 1 v2 böyle çıktı.
