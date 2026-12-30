@@ -1,6 +1,6 @@
 """ZIHIN 1 v3: Zeynep Gokcen Duzova, STOK GORUNTU + fon muzigi. python3 kurgu_stok.py <calisma: ses.json, final.wav, kapak, tel> <klip klasoru> <cikti.mp4> [onizleme saniyeleri]"""
 import sys,os,json,subprocess
-Bu=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,Bu+'/../ortak');from stok import *;from kapanis import Kapanis
+Bu=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,Bu+'/../ortak');from stok import *   # Ferhat: Zeynep'in fotografi KULLANILMAZ
 W,KL,O=sys.argv[1:4];D=json.load(open(W+'/ses.json'));T=D['T'];TK0=T-D['kap']
 def m(s):
     if s<0:return 0.
@@ -10,13 +10,12 @@ def m(s):
         o+=b-a+e
     return o
 YY=np.arange(1920,dtype=np.float32)[:,None,None];_s=open(Bu+'/kurgu.py').read();exec(_s[_s.index('GOL2='):_s.index('B=[m(')])   # telefon + TrioFit24 takip ekrani
-al=Klip(KL);KP=Kapanis(W,W+'/kapak','zeynep');ET=etiket();GN=m(42.35)
+al=Klip(KL);KR=kart('Zeynep Gökçen Düzova');ET=etiket();GN=m(42.35)
 # (kayit bitisi, klip, klip basi, hiz, odak x bas, son, odak y, yakinlik)
-C=[(5.64,'agiz',0,1,.50,.60,.45,1.),(10.61,'dusun',10.4,1,.5,.5,.45,1.),(11.82,'tepsi',1.,1,.40,.45,.5,1.),(14.98,'el',1.2,1.15,.45,.42,.5,1.),(18.99,'kumanda',2.,1,.66,.63,.5,1.),(23.08,'dalgin',3.0,1,.55,.60,.4,1.),(26.23,'KP',0,1,0,0,0,1),(29.04,'salata',.3,1,.52,.50,.5,1.),(31.98,'huzur',9.,1,.72,.72,.45,1.),(33.32,'yorgun',.4,1,.45,.45,.5,1.),(36.95,'adam',1.35,.85,.50,.47,.5,1.),(39.37,'cikolata',6.,1,.35,.6,.5,1.),(41.88,'agiz',11.2,1,.60,.72,.5,1.),(42.98,'TEL',0,1,0,0,0,1),(99,'dusun',2.4,1,.5,.5,.45,1.)]
+C=[(5.64,'agiz',0,1,.50,.60,.45,1.),(10.61,'dusun',10.4,1,.5,.5,.45,1.),(11.82,'tepsi',1.,1,.40,.45,.5,1.),(14.98,'el',1.2,1.15,.45,.42,.5,1.),(18.99,'kumanda',2.,1,.66,.63,.5,1.),(23.08,'dalgin',3.0,1,.55,.60,.4,1.),(26.23,'oda',.5,1,.62,.70,.5,1.),(29.04,'salata',.3,1,.52,.50,.5,1.),(31.98,'huzur',9.,1,.72,.72,.45,1.),(33.32,'yorgun',.4,1,.45,.45,.5,1.),(36.95,'adam',1.35,.85,.50,.47,.5,1.),(39.37,'cikolata',6.,1,.35,.6,.5,1.),(41.88,'agiz',11.2,1,.60,.72,.5,1.),(42.98,'TEL',0,1,0,0,0,1),(99,'dusun',2.4,1,.5,.5,.45,1.)]
 B=[0]+[m(c[0]) for c in C[:-1]]+[TK0]
 def sahne(t):
     i=max(k for k in range(len(C)) if t>=B[k]);_,ad,s,v,x0,x1,y,z=C[i];u=t-B[i];p=u/(B[i+1]-B[i])
-    if ad=='KP':return KP(u)
     if ad=='TEL':return telefon(takip_ui(t,float(np.exp(-((t-GN)/.09)**2)),t>=GN),1,0,1.0+.05*u,t)
     if i==0:   # "Dur": goruntu gercekten durur
         a,b=m(.77)+.12,m(2.84);c=1.25-(a-t)*1.6 if t<a else 1.25 if t<b else 1.25+(t-b)*1.0;g=kes(al(ad,c),x0+(x1-x0)*yum((c-1.1)/1.6),y,1.+.06*yum((t-a)/(b-a)));q=min(1,max(0,(t-a)*12))*min(1,max(0,(b-t)*5))
@@ -32,8 +31,9 @@ Y=[([('Dur,',-9,1),('bir',1.64,0),('saniye.',1.98,0)],2.84),([('Şimdi',2.88,0),
 ([('Suçlamadan,',36.97,1)],38.08),([('yasaklamadan,',38.1,1)],39.37),([('sadece',39.4,0),('merak',39.96,1),('ederek.',40.4,1)],41.88),([('Takip',41.9,1),('et.',42.3,0)],42.98),([('Yarın',43.0,1)],43.74),([('tabağındaki',43.76,0),('duygularınla',44.44,1)],45.14),([('tanışıyoruz.',45.16,0)],99)]
 YZ=Yazi(Y,m,TK0)
 def kare(t):
-    if t>=TK0:return KP(t-TK0)
-    g=sahne(t);i=max(k for k in range(len(C)) if t>=B[k]);oz=C[i][1] in('KP','TEL')
+    if t>=TK0+.35:return KR.copy()
+    if t>=TK0:q=yum((t-TK0)/.35);return cv2.addWeighted(kes(al('dusun',2.4+t-B[-2]),.5,.45,1.05),1-q,KR,q,0)
+    g=sahne(t);i=max(k for k in range(len(C)) if t>=B[k]);oz=C[i][1]=='TEL'
     if not oz:g=(g*GR).astype('u1');bas(g,ET,60,1500)
     elif C[i][1]=='TEL':g=g.copy();bas(g,ET,60,1500)
     o=YZ(t)

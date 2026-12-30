@@ -130,3 +130,7 @@
 - Ferhat stok video tarzını beğendi: Zihin bölümü böyle devam eder. Ortak araçlar: `ortak/stok.py` (kırpma, yazı, etiket), `ortak/fon.py` (özgün, telifsiz fon müziği; konuşmanın yaklaşık 13 dB altında, konuşurken kısılır). Yeni videolara fon müziği konur; Buzdolabı videosu müziksiz kalır (Ferhat istedi).
 - Zihin 1 v3 = `zeynep_01_tanisma/ses_stok.py` + `kurgu_stok.py`. Ek Coverr klipleri: eating-sweets-at-a-cafe-5445, chocolate-truffles-7889, chocolate-selection-7969, picking-up-chocolate-candy-3074, a-woman-watching-tv-3282, woman-sitting-on-a-couch-3060, a-girl-working-at-her-office-desk-feeling-tired-2989, meditating-in-the-living-room-6445.
 - Stokta kaçınılacaklar: ağza aşırı yakın çekim, domuz eti olabilecek yiyecek (jambonlu pizza), alkol, açık kıyafet, marka/logo.
+
+## KURAL: Zeynep Hanım'ın fotoğrafı kullanılmaz (Ferhat istedi)
+- Videoda, son kartta ve kapakta fotoğraf yok. Son kart: `stok.kart('Zeynep Gökçen Düzova')`. "Ben Zeynep" derken stok bir kadın gösterilmez (o sanılmasın), kişisiz görüntü konur. Esra Hanım'ın kapanış fotoğrafı kuralı aynen sürer.
+- Geçerli teslim: Zihin 1 v4 + Kapak v2 (`kapak/kapak_zihin_01_stok.py`). Ek klip: Coverr empty-room-with-a-window-8154.

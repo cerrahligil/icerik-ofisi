@@ -38,3 +38,7 @@ def bas(g,o,x,y,op=1):a=o[...,3:]/255.*op;H,B=o.shape[:2];r=g[y:y+H,x:x+B];r[:]=
 def etiket(b=42,p=(22,10)):
     f=FT(b);a,c=f.getlength('TrioFit'),f.getlength('24');g=Image.new('RGBA',(int(a+c+2*p[0]),int(b*1.2+2*p[1])));d=ImageDraw.Draw(g);d.rounded_rectangle((0,0,g.width-1,g.height-1),g.height//2,fill=(28,110,65,245));d.text((p[0],g.height/2),'TrioFit',font=f,fill='white',anchor='lm');d.text((p[0]+a,g.height/2),'24',font=f,fill=(255,210,31),anchor='lm');return np.array(g)
 GR=np.ones((h,1,1),'f4');GR[1050:1700,0,0]=1-.34*np.sin(np.pi*np.arange(650)/650)   # yazi arkasina hafif golge
+def kart(ad=None):   # son kart: fotografsiz, TrioFit24 (+ istege bagli isim)
+    g=Image.new('RGB',(w,h),(20,86,50));d=ImageDraw.Draw(g);f=FT(168);a,b=f.getlength('TrioFit'),f.getlength('24');x=540-(a+b)/2;d.text((x,860),'TrioFit',font=f,fill='white',anchor='lm');d.text((x+a,860),'24',font=f,fill=(255,210,31),anchor='lm');d.rounded_rectangle((430,980,650,988),4,fill=(255,210,31));d.text((540,1060),'Spor · Beslenme · Zihin',font=FT(56,'Medium'),fill=(222,238,228),anchor='mm')
+    if ad:d.text((540,1180),ad,font=FT(58),fill='white',anchor='mm')
+    return np.array(g)[...,::-1].copy()
