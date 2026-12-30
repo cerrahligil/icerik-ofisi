@@ -154,6 +154,12 @@ if SAH=='7' and KAPAK:
     for o in list(S.objects):   # fincan, tabak, cekirdek kalkar; masa ve isik kalir
         if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
     def sil(*a):pass
+if SAH=='8' and KAPAK:   # kapak masasinda zilli saat (model: yatak.py)
+    for o in list(S.objects):
+        if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
+    import textwrap
+    _y=open(_d+'/yatak.py').read();exec(_y[_y.index('def kutu('):_y.index('def alan(')]);exec(textwrap.dedent(_y[_y.index("    grn=mat("):_y.index("    SY=Vector((KX")]))
+    kok.scale=(15.2,)*3;kok.location=(1.5,-.7,-.045-.0125*15.2);kok.rotation_euler=(0,math.radians(1),math.radians(-9));kdr.node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value=lin('#fff6e8');kdr.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value=.35;tok.rotation_euler=(0,math.radians(9),0);od.location=(1.5,-1.1,1.6);c.dof.aperture_fstop=1.6
 if SAH=='7':exec('from mathutils import Matrix');exec(open(_d+'/telefon.py').read())
 if SAH=='6':exec(open(_d+'/esneme.py').read())
 if STU:

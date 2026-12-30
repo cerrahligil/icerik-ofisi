@@ -59,3 +59,8 @@
 - 4. gün kapağı: `kapak/kapak_telefon.js` (kahve kapağı tarzı). Sıra: `kisi_hazirla.py` (Esra'nın fotoğrafı), `KAPAK=1 SAHNE=7 kahve.py` (telefon), `ekran_yerlestir.py`, `kapak_telefon.js`.
 - **KURAL (Ferhat): Esra'nın bütün kapaklarında hep aynı fotoğraf kullanılır:** beyaz sweatshirt, iki topuz, turuncu koltukta gülümsüyor (kahve kapağındaki fotoğraf). Kapak için video karesi kullanma. Fotoğraf depoda değil; oturumda yoksa Ferhat'tan iste.
 - **KURAL (Ferhat): kapaklarda "Spor eğitmeni" yazılmaz**, yalnızca "ESRA GÖKÇEN" ve "TrioFit24".
+
+## 5. gün: alarm çalınca ayak bilekleri (`esra_05_alarm/`)
+- Video çekilmedi (Ferhat: "ses kaydı üzerinden ilerleyeceğiz"); tamamı 3D sahne + Esra'nın sesi. Sahneler `blender/yatak.py` (CEK=saat/ayak/ayak2/otur). Karakter yalnız arkadan görünür, kalkarken kamera belden yukarıda kalır.
+- Hız: 600 px, 14 örnek, kare başı ~15 sn (3 iş birlikte). Dönen hareket tek tur çizilir (15 kare), kurguda döngü yapılır. `MASKE=1` karakter maskesini verir, ara kareler halesiz birleşir. Kamera dönen çekimde ara kare üretme, hepsini çiz.
+- Kapak: `kapak/kapak_alarm.js` + `KAPAK=1 SAHNE=8 kahve.py`.
