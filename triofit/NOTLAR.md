@@ -52,3 +52,7 @@
 - Ferhat bir bölümün çıkmasını isterse doğrudan kes, yerine yeni sahne çizme. Esra'nın isteği: videoların kendi sesi hep kapalı, ses kaydı akar, video yalnız hareketi gösterir.
 - **v6 (36 sn):** `KISA=2`. "İşte kahven hazır… Videoyu kaydet…" sesi geri geldi, üstüne hazır kahve kareleri kondu (yeni çizim yok). "kaydet" denince basılan Kaydet düğmesi var.
 - **v7:** Sol altta video boyunca "TrioFit24" etiketi var (Ferhat istedi). Bundan sonraki TrioFit videolarında da olsun.
+
+## 4. gün: telefonla konuşurken yürü (`esra_04_telefon/`)
+- Ses kaydı akar, videonun kendi sesi kapalı. Sadece Esra'nın yürüdüğü kısımlar kullanıldı; kameraya yaklaştığı başlangıç ve son atıldı.
+- Hızlı 3D yöntemi: telefon tek kare çizilir (`blender/telefon.py`, SAHNE=7, ~2 dk), ekran kurguda canlandırılır. Uzun kare kare çizim yok; bundan sonra bunu tercih et.
