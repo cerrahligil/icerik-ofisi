@@ -189,6 +189,14 @@ if SAH=='13' and KAPAK:   # kapak masasinda masa saati: 10 dakikalik yesil dilim
     sk(torna('gb',[(.0001,.21),(.06,.21),(.075,.19),(.075,.10)],PL['sari'],1,40))
     for e in(-1,1):o=torna('ay',[(.0001,-.02),(.07,.0),(.10,.30),(.0001,.34)],PL['krem'],1,32);o.location=(1.50+e*.58,-.10-e*.17,-.0)
     _a=ayakkabi('#6fb28b',ol=3.3);_a.location=(.95,-.98,0);_a.rotation_euler=(0,0,math.radians(-66));od.location=(1.5,-.8,.9);c.dof.aperture_fstop=3.4
+if SAH=='14' and KAPAK:   # kapak masasinda minik otobus + durak tabelasi + ayakkabi (model: durak.py; 11. gun)
+    for o in list(S.objects):
+        if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
+    _y=open(_d+'/yatak.py').read();_s=open(_d+'/salon.py').read();_h=open(_d+'/hata.py').read();import numpy as np;exec(_y[_y.index('def kutu('):_y.index('# --- oda')]);exec(_s[_s.index('RK=dict('):_s.index('# --- salon')]);exec(_s[_s.index('yum=lambda'):_s.index("if SAH!='saklan'")]);exec(_h[_h.index('def bos('):_h.index('def saksi(')])
+    import bmesh;exec(_s[_s.index('def kure('):_s.index("kure('top'")]);_u=open(_d+'/durak.py').read();CAMM=None;exec(_u[_u.index('def tekerlek('):_u.index('def disari(')]);k_,_=otobus('krem','yesil');k_.scale=(.55,)*3;k_.location=(1.62,.25,0);k_.rotation_euler=(0,0,math.radians(141))
+    t_=bos('tbl',(2.28,-.62,0));t_.rotation_euler=(0,0,math.radians(-14));o=torna('dr',[(.0001,0),(.20,0),(.20,.05),(.03,.07),(.03,1.45),(.0001,1.45)],PL['krem'],1,40);o.parent=t_
+    for q in(kutu('t',(-.25,.25),(-.05,.03),(1.28,1.78),PL['yesil'],.05,5),kutu('i',(-.15,.15),(-.075,-.05),(1.42,1.66),PL['krem'],.03,4),kutu('i',(-.11,.11),(-.085,-.07),(1.53,1.62),PL['yesil'],.01,3),kure('i',.034,PL['krem'],(-.09,-.06,1.40)),kure('i',.034,PL['krem'],(.09,-.06,1.40))):q.parent=t_
+    _a=ayakkabi('#6fb28b',ol=3.3);_a.location=(1.30,-1.25,0);_a.rotation_euler=(0,0,math.radians(-66));od.location=(1.3,-.8,.6);c.dof.aperture_fstop=3.4
 if SAH=='8' and KAPAK:   # kapak masasinda zilli saat (model: yatak.py)
     for o in list(S.objects):
         if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
