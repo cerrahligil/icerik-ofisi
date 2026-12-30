@@ -90,3 +90,8 @@
 - Merdiven çıkma, bacak ve kol için IK ile hesaplanır: ayak basamakta kaymaz, el trabzanda durur. 32 karede döngü (2 basamak). Kurguda aynalanır, etiketler solda kalır.
 - Adım atan bacaklarda ara kare üretilmez (bulanıklaşıyor), her kare çizilir. En hızlısı aynı anda 3 iş; 4 iş yavaşlatıyor.
 - Yanan katların ışığı kurguda boyanır (`isik`). Apartman (`bina`) kat anlatımı için tekrar kullanılabilir.
+
+## 10. gün: Öğle molasında 10 dakika (v1)
+- Ses kaydı üzerine 3D (26 sn). Sahneler: `blender/mola.py` (saat, harita, masa, yemek, sandalye, yan, iki). Kurgu: `esra_10_mola/`. Kapak: `kapak/kapak_mola.js` + `kahve.py` SAHNE=13.
+- Tekrar kullanılabilir: `yan` = yandan yürüyüş (aynalanınca dönüş), `iki` = iki arkadaş yan yana, `otur()` = oturma/kalkma, `saat()` = ibre ve boyalı dakika dilimi (kurguda çizilir).
+- Kapakta "İ" veya "Ö" gibi noktalı harf varsa üst yazı 296 px'e alınır, yoksa nokta üst yazıya değer.

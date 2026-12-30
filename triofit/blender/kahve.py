@@ -176,6 +176,19 @@ if SAH=='12' and KAPAK:   # kapak masasinda kucuk merdiven + tirmanan ayakkabi (
     _y=open(_d+'/yatak.py').read();_s=open(_d+'/salon.py').read();_h=open(_d+'/hata.py').read();import numpy as np;exec(_y[_y.index('def kutu('):_y.index('# --- oda')]);exec(_s[_s.index('RK=dict('):_s.index('# --- salon')]);exec(_s[_s.index('yum=lambda'):_s.index("if SAH!='saklan'")]);exec(_h[_h.index('def bos('):_h.index('def saksi(')])
     for i in range(4):kutu('bs',(.62+.42*i,2.55),(-1.05,.35),(.0 if i==0 else .36*i,.36*(i+1)-.05),PL['yesil'],.02);kutu('bt',(.58+.42*i,2.55),(-1.10,.40),(.36*(i+1)-.07,.36*(i+1)),PL['krem'],.03);kutu('sr',(.60+.42*i,.66+.42*i),(-1.04,.34),(.36*(i+1)-.002,.36*(i+1)+.006),PL['turuncu'],.003)
     _a=ayakkabi('#f7f2e6',ol=3.0);_a.location=(.42,-1.02,.0);_a.rotation_euler=(0,0,math.radians(78));_a=ayakkabi('#f7f2e6',ol=3.0);_a.location=(1.20,-.62,.74);_a.rotation_euler=(0,0,math.radians(84));od.location=(1.3,-.8,.7);c.dof.aperture_fstop=3.2
+if SAH=='13' and KAPAK:   # kapak masasinda masa saati: 10 dakikalik yesil dilim + ayakkabi (10. gun)
+    for o in list(S.objects):
+        if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
+    _y=open(_d+'/yatak.py').read();_s=open(_d+'/salon.py').read();_h=open(_d+'/hata.py').read();import numpy as np;exec(_y[_y.index('def kutu('):_y.index('# --- oda')]);exec(_s[_s.index('RK=dict('):_s.index('# --- salon')]);exec(_s[_s.index('yum=lambda'):_s.index("if SAH!='saklan'")]);exec(_h[_h.index('def bos('):_h.index('def saksi(')])
+    k_=bos('saat',(1.50,-.10,1.22));k_.rotation_euler=(math.radians(-6),0,math.radians(-16));R_=.95
+    def sk(o,y=0.,r=0.):o.parent=k_;o.location=(0,y,0);o.rotation_euler=(math.pi/2,0,0);return o
+    sk(torna('kas',[(.0001,-.22),(R_+.10,-.22),(R_+.17,-.14),(R_+.17,.14),(R_+.10,.22),(R_,.20),(R_-.02,.10),(.0001,.10)],PL['krem'],1,128));sk(torna('yz',[(.0001,.115),(R_,.115)],mat('yz','#fffaf0',.6)[0],0,96))
+    v=[(0,-.125,0)]+[(R_*.93*math.sin(a),-.125,R_*.93*math.cos(a)) for a in np.linspace(0,math.pi/3,24)];o=nesne('dlm',v,[(0,q+1,q) for q in range(1,24)],PL['yesil']);o.parent=k_
+    for i in range(12):a=i*math.pi/6;L=.17 if i%3==0 else .10;o=kutu('cz',(-.024,.024),(-.012,.0),(-L,0),mat('cz','#2c3340',.5)[0],.004);o.parent=k_;o.location=(R_*.92*math.sin(a),-.128,R_*.92*math.cos(a));o.rotation_euler=(0,a,0)
+    for a,L,w_ in((0,.52,.045),(math.pi/3,.80,.034)):o=kutu('ib',(-w_,w_),(-.03,0),(-.10,L),mat('ibr','#2c3340',.4)[0],.02);o.parent=k_;o.location=(0,-.145-.02*(L>.6),0);o.rotation_euler=(0,a,0)
+    sk(torna('gb',[(.0001,.21),(.06,.21),(.075,.19),(.075,.10)],PL['sari'],1,40))
+    for e in(-1,1):o=torna('ay',[(.0001,-.02),(.07,.0),(.10,.30),(.0001,.34)],PL['krem'],1,32);o.location=(1.50+e*.58,-.10-e*.17,-.0)
+    _a=ayakkabi('#6fb28b',ol=3.3);_a.location=(.95,-.98,0);_a.rotation_euler=(0,0,math.radians(-66));od.location=(1.5,-.8,.9);c.dof.aperture_fstop=3.4
 if SAH=='8' and KAPAK:   # kapak masasinda zilli saat (model: yatak.py)
     for o in list(S.objects):
         if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
