@@ -1,8 +1,8 @@
 # karakter: poz + bol sweatshirt (kumas simulasyonu). Birim metre, yuzu -Y.  k2.py -> kis/giysi.blend
-import bpy,bmesh,math,numpy as np,time,sys
+import os,bpy,bmesh,math,numpy as np,time,sys
 from mathutils import Vector,Matrix,Quaternion
 B='/tmp/claude-0/s/294400358625/scratchpad/bl/kis/';bpy.ops.wm.open_mainfile(filepath=B+'insan.blend')
-S=bpy.context.scene;S.render.fps=30;ON=36;N=ON+107;S.frame_start=1;S.frame_end=N
+S=bpy.context.scene;S.render.fps=30;ON=36;BEK=os.environ.get('BEKLE');N=ON+(114 if BEK else 107);S.frame_start=1;S.frame_end=N
 b=[o for o in S.objects if o.type=='MESH'][0];rig=[o for o in S.objects if o.type=='ARMATURE'][0]
 # sekil anahtarlarini uygula
 if b.data.shape_keys:
@@ -74,9 +74,10 @@ def poz(f):
     bpy.context.view_layer.update();t=(f-ON)/30
     acik=18+24*yum((f-1)/(ON-1))+125*yum((t-.05)/1.5)   # kol acikligi (derece; 180 = tam yukari)
     acik+=4*yum((t-1.6)/1.);eg=11*math.sin(math.pi*2*Z((t-1.75)/2.1)*.5)*yum((t-1.6)/.6);ger=yum((t-.6)/1.4)
+    if BEK:acik=18+12*yum((f-1)/(ON-1))+1.2*math.sin(t*1.7);eg=2.6*math.sin(t*1.5);ger=.25*math.sin(t*1.9)   # tezgaha yaslanip bekler, hafifce salinir
     ek=Vector((0,1,0))
     for i,n in enumerate(('spine04','spine03','spine02','spine01')):yon(rig.pose.bones[n],Quaternion(ek,math.radians(eg*(i+1)/4))@Quaternion((1,0,0),math.radians(4*ger*(i+1)/4)))
-    govde=Quaternion(ek,math.radians(eg))@Quaternion((1,0,0),math.radians(4*ger));yon(rig.pose.bones['neck01'],govde);yon(rig.pose.bones['head'],Quaternion(ek,math.radians(eg*.7))@Quaternion((1,0,0),math.radians(-6*ger)))
+    govde=Quaternion(ek,math.radians(eg))@Quaternion((1,0,0),math.radians(4*ger));yon(rig.pose.bones['neck01'],govde);yon(rig.pose.bones['head'],Quaternion(ek,math.radians(eg*.7+(7*math.sin(t*1.5-.5) if BEK else 0)))@Quaternion((1,0,0),math.radians(-6*ger)))
     for s,L in((1,'.L'),(-1,'.R')):
         kl=24*yum((acik-60)/110);yon(rig.pose.bones['clavicle'+L],govde@Quaternion(ek,math.radians(-s*kl)));yon(rig.pose.bones['shoulder01'+L],govde@Quaternion(ek,math.radians(-s*kl*1.6)))
         a=math.radians(acik);hed=govde@Vector((s*math.sin(a)*.62,-.08-.78*math.sin(a),-math.cos(a))).normalized()
@@ -102,5 +103,5 @@ for f in range(1,N+1):
         dg=bpy.context.evaluated_depsgraph_get();e=sw.evaluated_get(dg).data;print('  z',min(v.co.z for v in e.vertices),max(v.co.z for v in e.vertices))
     e=sw.evaluated_get(bpy.context.evaluated_depsgraph_get()).data;a=np.empty(len(e.vertices)*3,'f');e.vertices.foreach_get('co',a)
     if f>=ON:globals().setdefault('K',[]).append(a)
-np.save(B+'kumas.npy',np.stack(K));b.hide_render=b.hide_viewport=True
-bpy.ops.wm.save_as_mainfile(filepath=B+'giysi.blend')
+np.save(B+('kumas_b.npy' if BEK else 'kumas.npy'),np.stack(K));b.hide_render=b.hide_viewport=True
+bpy.ops.wm.save_as_mainfile(filepath=B+('giysi_b.blend' if BEK else 'giysi.blend'))

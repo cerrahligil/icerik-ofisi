@@ -74,6 +74,9 @@ w.node_tree.nodes['Background'].inputs[0].default_value=(1,.86,.7,1);w.node_tree
 cam.animation_data_clear();c.shift_y=0
 if SAH=='4':od.location=(0,-1.6,4.5);c.lens=52;c.dof.aperture_fstop=.55;YOL=((-7.2,-23.5,8.2),(0,0,4.2)),((-5.2,-20.5,7.2),(0,0,4.0))
 else:od.location=(0,-.85,1.6);c.lens=50;c.dof.aperture_fstop=.45;YOL=((3.4,-9.6,4.6),(0,0,2.55)),((2.2,-8.6,4.3),(0,0,2.35))
+if os.environ.get('DURGUN'):   # kahve hazir: akis yok, yuzey durgun
+    sil('akis');[setattr(x.inputs['Strength'],'default_value',.02) for x in kah.node_tree.nodes if x.type=='BUMP' and abs(x.inputs['Strength'].default_value-.2)<1e-3]
+    YOL=YOL[::-1] if SAH=='4' else (((-3.9,-9.4,5.4),(.1,0,2.5)),((-2.7,-8.5,4.9),(.1,0,2.4)))   # genel cekim videonun ilk karesinde biter (dongu)
 for fr,(loc,hed) in zip((1,DN),YOL):
     cam.location=loc;cam.rotation_euler=(Vector(hed)-Vector(loc)).to_track_quat('-Z','Y').to_euler();cam.keyframe_insert('location',frame=fr);cam.keyframe_insert('rotation_euler',frame=fr)
 S.frame_end=DN

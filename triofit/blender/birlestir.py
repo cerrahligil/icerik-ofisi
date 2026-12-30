@@ -15,18 +15,19 @@ def duman(g,t,x0,y0,k):
     g[Y:Y+h,X:X+w]=(b+(np.float32([246,250,255])-b)*a[...,None]).astype(np.uint8)
 dis=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
 def oku(d,n):return cv2.imread(f'{d}/k_{n:04d}.png')
-def ara(a,b):
+def ara(a,b,w=.5):
     ga,gb=[cv2.cvtColor(q,cv2.COLOR_BGR2GRAY) for q in(a,b)];h,w=ga.shape;x,y=np.meshgrid(np.arange(w,dtype=np.float32),np.arange(h,dtype=np.float32))
-    f,r=dis.calc(ga,gb,None),dis.calc(gb,ga,None);w1,w2=[cv2.remap(q,x-.5*z[...,0],y-.5*z[...,1],cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE) for q,z in((a,f),(b,r))]
-    return cv2.addWeighted(w1,.5,w2,.5,0)
+    f,r=dis.calc(ga,gb,None),dis.calc(gb,ga,None);w1,w2=[cv2.remap(q,x-e*z[...,0],y-e*z[...,1],cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE) for q,z,e in((a,f,w),(b,r,1-w))]
+    return cv2.addWeighted(w1,1-w,w2,w,0)
 def kare(s,i):
     d,n=SAH[s];k=i+1;g=oku(d,k)
     if g is None:g=ara(oku(d,k-1),oku(d,k+1))
     g=cv2.resize(g,(1080,1920),interpolation=cv2.INTER_CUBIC);v=i/n;duman(g,i/30+s*2.3,*[p+(q-p)*v for p,q in zip(*DU[s])]);return cv2.resize(g,(W,H),interpolation=cv2.INTER_AREA)
 if DOL:
     d,n=sys.argv[2],int(sys.argv[3])
-    for k in range(2,n+1,2):
-        if not os.path.exists(f'{d}/k_{k:04d}.png'):cv2.imwrite(f'{d}/k_{k:04d}.png',ara(oku(d,k-1),oku(d,k+1)))
+    V=sorted(int(q[2:6]) for q in os.listdir(d) if q[:2]=='k_')
+    for a,b in zip(V,V[1:]):
+        for k in range(a+1,b):cv2.imwrite(f'{d}/k_{k:04d}.png',ara(oku(d,a),oku(d,b),(k-a)/(b-a)))
 else:
     if OUT.endswith('jpg'):cv2.imwrite(OUT,np.hstack([kare(s,i) for s,i in((0,0),(0,3),(1,0),(1,3))]));sys.exit()
     p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','17','-preset','slow','-pix_fmt','yuv420p','-movflags','+faststart',OUT],stdin=subprocess.PIPE)

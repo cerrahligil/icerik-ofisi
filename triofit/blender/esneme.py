@@ -2,13 +2,13 @@
 KISI=<klasor>: insan_poz.py ve insan_sac.py ciktilari (giysi.blend, kumas.npy, sac.npz). Karakter kendi modelimiz: MPFB (CC0) govde, kumas simulasyonu, tel tel sac."""
 import numpy as np
 from mathutils import Matrix,Quaternion
-KI=os.environ['KISI'];ON=36;OLC=25.
-sil('akis','uc_')
-with bpy.data.libraries.load(KI+'/giysi.blend') as (a,b_):b_.objects=[x for x in a.objects if x in('vucut','sweat') or 'rig' in x.lower() or x.startswith('Human')]
+KI=os.environ['KISI'];BEK=os.environ.get('BEKLE');EKL='_b' if BEK else '';ON=36;OLC=25.
+if not BEK:sil('akis')
+with bpy.data.libraries.load(KI+f'/giysi{EKL}.blend') as (a,b_):b_.objects=[x for x in a.objects if x in('vucut','sweat') or 'rig' in x.lower() or x.startswith('Human')]
 ob={o.name:o for o in b_.objects if o};rig=[o for o in ob.values() if o.type=='ARMATURE'][0];vu,sw=ob['vucut'],ob['sweat']
 for o in(rig,vu,sw):S.collection.objects.link(o)
-rig.hide_render=True;KUM=np.load(KI+'/kumas.npy')
-YER=Matrix.Translation((-7.6,-10.2,-23.9))@Matrix.Rotation(math.radians(180-14),4,'Z')@Matrix.Scale(OLC,4)
+rig.hide_render=True;KUM=np.load(KI+f'/kumas{EKL}.npy')
+YER=Matrix.Translation((-9.4 if BEK else -7.6,-10.2,-23.9))@Matrix.Rotation(math.radians(180-14),4,'Z')@Matrix.Scale(OLC,4)
 kok=bpy.data.objects.new('kok',None);S.collection.objects.link(kok);kok.matrix_world=YER
 for o in(rig,vu,sw):
     o.parent=kok;o.matrix_parent_inverse=Matrix()
@@ -67,5 +67,5 @@ for o in S.objects:
 alan((-17,-22,24),(-7,-10,8),12,14,3000,(1,.95,.88));alan((9,-25,12),(-6,-10,5),8,8,1300,(1,.9,.8))
 for q in [o for o in S.objects if o.type=='LIGHT'][-2:]:q.visible_glossy=False;q.data.specular_factor=.6
 cam.animation_data_clear();c.shift_y=0;c.lens=50;od.location=(-7.6,-10.2,8);c.dof.aperture_fstop=1.6
-for fr,(loc,hed) in zip((1,107),(((-4.4,-62,15.5),(-5.6,0,15.2)),((-4.9,-57,15.),(-5.9,0,14.4)))):
+for fr,(loc,hed) in zip((1,114),(((-5.6,-60,14.),(-6.3,0,13.6)),((-5.3,-55.5,13.),(-6.1,0,12.8)))) if BEK else zip((1,107),(((-4.4,-62,15.5),(-5.6,0,15.2)),((-4.9,-57,15.),(-5.9,0,14.4)))):
     cam.location=loc;cam.rotation_euler=(Vector(hed)-Vector(loc)).to_track_quat('-Z','Y').to_euler();cam.keyframe_insert('location',frame=fr);cam.keyframe_insert('rotation_euler',frame=fr)
