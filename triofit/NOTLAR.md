@@ -121,3 +121,4 @@
 ## Zihin bölümü için gerçekçi görünüm (örnek hazırlandı, Ferhat'ın onayı bekleniyor)
 - Ferhat: çizgi film görünümü Zeynep Hanım'ın sakin anlatımında "biraz komik" durdu. Öneri: gerçekçi nesne sahneleri, akşam ışığı, sade yazı (kutusuz, vurgular açık sarı), zıplayan etiket ve yüzlü toplar yok.
 - Sahneler: `blender/gercek.py` (kurabiye, dolap). Modeller ve dokular Poly Haven'dan, CC0 (telifsiz, atıf gerekmez): strawberry_chocolate_cake, carrot_cake, croissant, tea_set_01, food_apple_01, lemon, food_pomegranate_01, metal_jug; wood_table_001, plastered_wall, dark_wooden_planks. Dosyalar depoya konmaz, api.polyhaven.com'dan indirilir.
+- Güncel durum: Ferhat animasyonu durdurdu, stok video istiyor (Canva sordu; Canva stok araması buradan yapılamıyor, Mixkit'e ulaşılıyor). Kararı bekleniyor. `gercek.py` içindeki yakin/kase/kirinti/cay/tabak/sabah sahneleri yarım kaldı, denenmedi.

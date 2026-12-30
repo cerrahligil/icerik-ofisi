@@ -1,5 +1,5 @@
 """GERCEKCI gorunum (Zihin bolumu): fotografla taranmis CC0 modeller ve dokular (Poly Haven), gercek olcek, aksam isigi, alan derinligi.
-PH=<indirilen klasor: m/<model>/<model>.gltf, t/<doku>_{d,r,n}.jpg> CEK=kurabiye|dolap python gercek.py <cikti> <genislik> <ornek> <kareler>"""
+PH=<indirilen klasor: m/<model>/<model>.gltf, t/<doku>_{d,r,n}.jpg> CEK=kurabiye|dolap|yakin|kase (0-5: azalir)|kirinti|cay|tabak|sabah python gercek.py <cikti> <genislik> <ornek> <kareler>"""
 import bpy,bmesh,sys,os,math,random,glob
 from mathutils import Vector,Matrix,noise
 OUT,GEN,ORN=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]);KL=[int(q) for q in sys.argv[4].split(',')];SAH=os.environ['CEK'];PH=os.environ['PH'];os.makedirs(OUT,exist_ok=True)
@@ -72,7 +72,7 @@ def kurabiye(sd=0,lokma=(),r=.044,h=.0125,cip=15):   # gercekci: catlak, kizarmi
         c=bpy.data.meshes.new('c');bm.to_mesh(c);bm.free();c.materials.append(cm);[setattr(p,'use_smooth',True) for p in c.polygons];c=koy(c);c.parent=k;c.location=(x,y,ust(x,y,0,0)-.0006);c.rotation_euler=(0,0,rn.uniform(0,6))
     return k
 def kirinti(n,x,y,z,sd=3):
-    rn=random.Random(sd);m=bpy.data.materials['kurab']
+    rn=random.Random(sd);m=bpy.data.materials.get('kurab') or kurabiye().children[0].data.materials[0]
     for _ in range(n):
         g=rn.uniform(.0006,.0021);bm=bmesh.new();bmesh.ops.create_icosphere(bm,subdivisions=2,radius=g);s=rn.uniform(0,99);[setattr(v,'co',v.co*(1+.7*noise.noise(v.co/g*1.4+Vector((s,0,0))))) for v in bm.verts];d=bpy.data.meshes.new('kt');bm.to_mesh(d);bm.free();d.materials.append(m);o=koy(d);o.location=(rn.gauss(*x),rn.gauss(*y),z+g*.6)
 W=S.world or bpy.data.worlds.new('w');S.world=W;W.use_nodes=True;bg=W.node_tree.nodes['Background'];SON=lambda f:None
@@ -85,6 +85,34 @@ if SAH=='kurabiye':
     for x,y,z,g in((-.34,1.25,.16,.045),(.34,1.3,.10,.028),(.20,1.32,.22,.020),(-.08,1.35,.27,.022),(.05,1.33,.05,.018),(-.20,1.3,.02,.02)):   # arkada bulanik sicak isiklar
         bpy.ops.mesh.primitive_uv_sphere_add(radius=g,location=(x,y,z));o=bpy.context.object;o.data.materials.append(mat('bk','#ffb060',.5,Emission_Color=lin('#ff9a45'),Emission_Strength=9))
     bg.inputs[0].default_value=(.10,.12,.2,1);bg.inputs[1].default_value=.35;yer,hed,lens,od,fs=(.02,-.47,.185),(.006,.02,.046),60,(.004,-.02,.04),2.8
+elif SAH in('yakin','kase','kirinti','cay','tabak','sabah'):
+    GUN=SAH=='sabah';kutu((-1.2,1.2),(-.5,.42 if not GUN else .6),(-.04,0),doku('wood_table_001',1.1,1.05 if not GUN else 1.5,.95),.004);kutu((-3,3),(1.5,1.6),(-1,2.5),doku('plastered_wall',1.5,.34 if not GUN else 1.1),0)
+    buyuk=lambda x,y,z=0,a=.3,o=1.02:model('tea_set_01',(x,y,z),a,o,{'tea_set_01_plate_large_circular_03':0})
+    def fincan(x,y,a=-.7,dol=True):
+        model('tea_set_01',(x,y,0),a,1.,{'tea_set_01_saucer_circular_03':0,'tea_set_01_cup_small_02':.006})
+        if dol:bpy.ops.mesh.primitive_circle_add(vertices=48,radius=.040,fill_type='NGON',location=(x,y,.056));bpy.context.object.data.materials.append(bpy.data.materials.get('cay') or mat('cay','#5a1c06',.05))
+    if not GUN:
+        isik('AREA',(-.55,.35,.62),(0,0,.02),15,(1,.74,.48),.26);isik('AREA',(.7,-.5,.8),(0,0,.02),5.5,(.72,.80,1),.8);isik('POINT',(-.62,1.2,.55),(0,0,0),9,(1,.62,.32),.06);bg.inputs[0].default_value=(.10,.12,.2,1);bg.inputs[1].default_value=.35
+        for x,y,z,g in((-.34,1.25,.16,.045),(.34,1.3,.10,.028),(.20,1.32,.22,.020),(-.08,1.35,.27,.022),(-.20,1.3,.02,.02)):
+            bpy.ops.mesh.primitive_uv_sphere_add(radius=g,location=(x,y,z));bpy.context.object.data.materials.append(bpy.data.materials.get('bk') or mat('bk','#ffb060',.5,Emission_Color=lin('#ff9a45'),Emission_Strength=9))
+    if SAH=='yakin':
+        buyuk(0,0);c=kurabiye(5,((.30,.98,.46),(.86,.66,.44)),cip=15);c.location=(-.002,-.010,.010);c.rotation_euler=(.10,.03,.05);b=kurabiye(2,cip=15);b.location=(-.055,.052,.0085);kirinti(34,(.034,.014),(.030,.012),.0065);yer,hed,lens,od,fs=(.10,-.21,.135),(.004,.004,.012),62,(.016,.014,.018),4.
+    elif SAH=='kase':
+        model('wooden_bowl_01',(0,.02,0),.4,.62);L=[]
+        for i,(x,y,z,rx,ry,rz) in enumerate(((-.030,.040,.030,.10,.25,0),(.034,.034,.031,.15,-.25,1),(.002,-.018,.034,-.20,.0,2),(-.024,.016,.046,.35,.22,3),(.030,.008,.048,.30,-.28,4),(.0,.040,.062,.50,.0,5))):k=kurabiye(i+1,cip=15);k.location=(x,y,z);k.rotation_euler=(rx,ry,rz);L.append(k)
+        kirinti(30,(.0,.075),(-.125,.022),0,8);fincan(.20,.22)
+        def SON(f):
+            for i,k in enumerate(L):[setattr(q,'hide_render',i>=len(L)-f) for q in k.children]
+        yer,hed,lens,od,fs=(.02,-.44,.34),(.004,.012,.035),58,(0,-.02,.05),3.2
+    elif SAH=='kirinti':
+        kurabiye(1).location=(9,9,0);buyuk(0,0);kirinti(60,(0,.034),(-.004,.026),.0065);kirinti(26,(.07,.05),(-.135,.02),0,8);fincan(.155,.185,dol=False);yer,hed,lens,od,fs=(.02,-.46,.23),(.006,.012,.025),58,(0,-.01,.008),2.8
+    elif SAH=='cay':
+        fincan(-.01,.0,.5);kurabiye(4,cip=15).location=(.135,.075,.0);kirinti(12,(.11,.03),(.0,.02),0,4);yer,hed,lens,od,fs=(-.06,-.42,.17),(.012,.02,.045),58,(-.01,-.03,.06),2.6
+    elif SAH=='tabak':
+        buyuk(0,0,0,.3,1.15);fincan(.18,.20);yer,hed,lens,od,fs=(.0,-.44,.30),(.006,.012,.055),54,(0,-.02,.01),3.5
+    else:
+        model('wooden_bowl_01',(-.02,.05,0),.4,.80);[model('food_apple_01',(x,y,z),a,.95) for x,y,z,a in((-.07,.03,.022,0),(.015,.0,.022,2),(-.03,.09,.026,4))];[model('lemon',(x,y,z),a) for x,y,z,a in((.045,.075,.072,1),(-.015,.045,.112,2.4))];model('food_pomegranate_01',(.165,-.045,0),.5);model('metal_jug',(-.20,.24,0),.6,.9);buyuk(.19,.20,0,.3,1.);model('croissant',(.19,.20,.030),.4)
+        g=bpy.data.lights.new('g','SUN');g.energy=4.6;g.angle=.02;g.color=(1,.90,.74);o=koy(g);o.rotation_euler=Vector((.75,.28,-.52)).to_track_quat('-Z','Y').to_euler();isik('AREA',(.7,-.8,.9),(0,0,.05),6,(.80,.88,1),1.);bg.inputs[0].default_value=(.75,.86,1,1);bg.inputs[1].default_value=.75;yer,hed,lens,od,fs=(.03,-.72,.34),(.0,.05,.09),56,(0,0,.06),3.2
 elif SAH=='dolap':
     kutu((-4,4),(.75,.85),(-.1,3.2),doku('plastered_wall',2.2,.5),0);kutu((-4,4),(-6,.8),(-.1,0),doku('dark_wooden_planks',2.4,.6,.7),0)
     g=mat('gv','#d5d7d8',.32,Metallic=.55,Coat_Weight=.2);b=mat('ic','#f1f3f2',.35);cam=mat('cam','#dff0ee',.04,Transmission_Weight=.92,IOR=1.45);cer=mat('mt','#b9bcc0',.22,Metallic=1.);H,Wd=1.82,.33
