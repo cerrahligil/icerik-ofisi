@@ -95,3 +95,8 @@
 - Ses kaydı üzerine 3D (26 sn). Sahneler: `blender/mola.py` (saat, harita, masa, yemek, sandalye, yan, iki). Kurgu: `esra_10_mola/`. Kapak: `kapak/kapak_mola.js` + `kahve.py` SAHNE=13.
 - Tekrar kullanılabilir: `yan` = yandan yürüyüş (aynalanınca dönüş), `iki` = iki arkadaş yan yana, `otur()` = oturma/kalkma, `saat()` = ibre ve boyalı dakika dilimi (kurguda çizilir).
 - Kapakta "İ" veya "Ö" gibi noktalı harf varsa üst yazı 296 px'e alınır, yoksa nokta üst yazıya değer.
+
+## 11. gün: Bilerek yanlış durak (v1)
+- Ses kaydı üzerine 3D (26 sn). Sahneler: `blender/durak.py` (durak, araba, otobus, otopark, gece) + 10. günden `yan`. Kurgu: `esra_11_durak/`. Kapak: `kapak/kapak_durak.js` + `kahve.py` SAHNE=14.
+- Tekrar kullanılabilir: `otobus(renk,serit)` ve `araba(renk)` kendi modellerimiz (marka/logo yok), `gece` = ışıklı kalabalık akşam yolu, `gunluk()` = telefonda tikli liste (kurguda çizilir).
+- Kayıttaki belirsiz kelimeler yavaşlatılıp ayrıca dinlendi: baştaki ses "Hımm", son kelime "Yaz".
