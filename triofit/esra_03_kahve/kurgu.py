@@ -68,8 +68,8 @@ def duman(g,t,x0,y0,k):  # yukari kivrilarak cikan iki ince duman
     a=cv2.GaussianBlur((a*np.clip(u*9,0,1)*np.clip((1-u)*1.25,0,1)**1.1).astype(np.float32),(0,0),4)*.8
     a=cv2.resize(a.clip(0,.8),None,fx=k,fy=k); h,w=a.shape; X,Y=int(x0-w/2),int(y0-h); b=g[Y:Y+h,X:X+w].astype(np.float32); g[Y:Y+h,X:X+w]=(b+(np.float32([246,250,255])-b)*a[...,None]).astype(np.uint8)
 def oku3(d,k): return cv2.imread(f'{W}/kahve3b/{d}/k_{k:04d}.png')
-dis=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
 def ara(a,b,w):  # iki kare arasi (yavas cekim)
+    dis=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)  # is parcacigi basina ayri; ortak kullanilirsa coker
     ga,gb=[cv2.cvtColor(q,cv2.COLOR_BGR2GRAY) for q in(a,b)]; h,l=ga.shape; x,y=np.meshgrid(np.arange(l,dtype=np.float32),np.arange(h,dtype=np.float32))
     p,q=[cv2.remap(u,x-e*z[...,0],y-e*z[...,1],cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE) for u,z,e in((a,dis.calc(ga,gb,None),w),(b,dis.calc(gb,ga,None),1-w))]; return cv2.addWeighted(p,1-w,q,w,0)
 # Kaydet dugmesi: kendi cizimimiz, "kaydet" denince basilir ve dolar
