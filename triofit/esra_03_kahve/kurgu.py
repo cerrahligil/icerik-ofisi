@@ -57,9 +57,9 @@ def bas(im,k,dy=0):
 R=[('r1',m(23.35)+.05,m(23.35)+3.5),('r2',m(26.4)+.05,m(26.4)+2.6)]
 # Giris (v4): Blender ile mutfakta ev tipi kahve makinesi. ../blender/kahve.py: SAHNE=4 KARE=69 -> <calisma>/kahve3b/g1, SAHNE=5 KARE=68 -> g2 (720 genislik, 16 ornek, HIZLI=1 ADIM=2; DOLUM=0,.5 ve .5,1; sonra birlestir.py doldur)
 # (klasor, bas, bit, duman: ilk ve son karede fincan agzinin x,y'si ve olcek, 1080x1920 icinde)
-KH=[('g1',0,2.3,((540,1235,.42),(540,1235,.46))),('g2',2.3,m(10.35 if KEEP[-1][1]<33 else 6.62),((540,1165,.95),(540,1165,1.))),
- # v5: Esra'nin konusup hareket yapmadigi yerler yerine (Ferhat istedi). g4: karakter makineyi bekler, g5: hazir kahve, g6: makine (ilk kareye doner)
- ('g4',m(6.62),m(10.35),None),('g5',m(33.2),m(36.2),((565,1165,.8),(555,1150,.88))),('g6',m(36.2),99,((540,1235,.46),(540,1235,.42)))]
+KH=[('g1',0,2.3,((540,1235,.42),(540,1235,.46))),('g2',2.3,m(10.35 if KEEP[1][1]<7 else 6.62),((540,1165,.95),(540,1165,1.))),
+ # kapanis: ayni kahve goruntuleri yeniden (yeni cizim yok), son cekim yavas
+ ('g2',m(33.2),m(36.2),((540,1165,.95),(540,1165,1.))),('g1',m(36.2),99,((540,1235,.42),(540,1235,.46)))]
 def duman(g,t,x0,y0,k):  # yukari kivrilarak cikan iki ince duman
     H_,W_=560,420; y,x=np.mgrid[0:H_,0:W_].astype(np.float32); u=1-y/H_; a=0
     for x1,f_,g_ in((-88,0,1),(6,4.,.6),(96,2.1,.9)):
@@ -67,10 +67,33 @@ def duman(g,t,x0,y0,k):  # yukari kivrilarak cikan iki ince duman
         a=a+g_*np.exp(-((x-c_)/s_)**2)*(.72+.28*np.sin(7*u-5*t+f_*3))/(1+.5*u)
     a=cv2.GaussianBlur((a*np.clip(u*9,0,1)*np.clip((1-u)*1.25,0,1)**1.1).astype(np.float32),(0,0),4)*.8
     a=cv2.resize(a.clip(0,.8),None,fx=k,fy=k); h,w=a.shape; X,Y=int(x0-w/2),int(y0-h); b=g[Y:Y+h,X:X+w].astype(np.float32); g[Y:Y+h,X:X+w]=(b+(np.float32([246,250,255])-b)*a[...,None]).astype(np.uint8)
+def oku3(d,k): return cv2.imread(f'{W}/kahve3b/{d}/k_{k:04d}.png')
+dis=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
+def ara(a,b,w):  # iki kare arasi (yavas cekim)
+    ga,gb=[cv2.cvtColor(q,cv2.COLOR_BGR2GRAY) for q in(a,b)]; h,l=ga.shape; x,y=np.meshgrid(np.arange(l,dtype=np.float32),np.arange(h,dtype=np.float32))
+    p,q=[cv2.remap(u,x-e*z[...,0],y-e*z[...,1],cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE) for u,z,e in((a,dis.calc(ga,gb,None),w),(b,dis.calc(gb,ga,None),1-w))]; return cv2.addWeighted(p,1-w,q,w,0)
+# Kaydet dugmesi: kendi cizimimiz, "kaydet" denince basilir ve dolar
+from PIL import Image,ImageDraw,ImageFont
+def dugme(dolu):
+    im=Image.new('RGBA',(1040,400)); d=ImageDraw.Draw(im); d.rounded_rectangle((20,20,1020,380),110,fill=(18,18,18,235))
+    p=[(150,90),(330,90),(330,310),(240,232),(150,310)]
+    if dolu: d.polygon(p,fill=(255,212,30,255))
+    d.line(p+[p[0],p[1]],fill=(255,212,30,255) if dolu else (255,255,255,255),width=22,joint='curve')
+    d.text((400,200),'Kaydedildi' if dolu else 'Kaydet',font=ImageFont.truetype(YTF,98),fill=(255,255,255,255),anchor='lm'); return np.array(im).astype(np.float32)[...,[2,1,0,3]]
+import glob as _g
+YTF=[q for q in _g.glob('/usr/share/fonts/**/*Bold*.ttf',recursive=True)+_g.glob('/usr/share/fonts/**/*Bold*.otf',recursive=True) if 'Italic' not in q and 'Oblique' not in q]; YTF=([q for q in YTF if 'Inter' in q] or [q for q in YTF if 'LiberationSans-' in q] or [q for q in YTF if 'DejaVuSans-' in q] or YTF)[0]
+DG=[dugme(0),dugme(1)]
+def kaydet(g,t):
+    a,b=m(36.3),m(36.85)
+    if KEEP[-1][1]<36 or t<a: return
+    u=min(1,(t-a)/.3); k=.55*(1+2.7*(u-1)**3+1.7*(u-1)**2)*(1-.13*np.exp(-((t-b)/.07)**2)); q=cv2.resize(DG[int(t>=b)],None,fx=max(k,.02),fy=max(k,.02),interpolation=cv2.INTER_AREA)
+    h,w=q.shape[:2]; X,Y=540-w//2,1470-h//2; al=q[...,3:]/255*min(1,u*2); g[Y:Y+h,X:X+w]=(g[Y:Y+h,X:X+w]*(1-al)+q[...,:3]*al).astype(np.uint8)
 def kahve(t):
     for d_,a_,b_,du in (KH[:2] if KEEP[-1][1]<33 else KH):
         if a_-1e-6<=t<b_-1e-6:
-            g=cv2.resize(cv2.imread(f'{W}/kahve3b/{d_}/k_{min(int(round((t-a_)*30))+1,130 if d_=='g6' else 113 if d_=='g4' else 76 if d_=='g5' else 69):04d}.png'),(1080,1920),interpolation=cv2.INTER_LANCZOS4); g=cv2.addWeighted(g,1.3,cv2.GaussianBlur(g,(0,0),1.6),-.3,0)
+            n_=(t-a_)/(min(b_,T)-a_)*68 if a_>10 else min((t-a_)*30,68); k_=int(n_); g=oku3(d_,k_+1)
+            if n_-k_>.05 and a_>10: g=ara(g,oku3(d_,min(k_+2,69)),n_-k_)
+            g=cv2.resize(g,(1080,1920),interpolation=cv2.INTER_LANCZOS4); g=cv2.addWeighted(g,1.3,cv2.GaussianBlur(g,(0,0),1.6),-.3,0)
             if du: v_=(t-a_)/(min(b_,T)-a_); duman(g,t,*[p_+(q_-p_)*v_ for p_,q_ in zip(*du)])
             return (g*(1-.42*(1-yum((YY-300)/260)))).astype(np.uint8)  # yazi okunsun
 # Esneme: Esra'nin videosunda bu hareket yok; mutfakta arkadan gorunen 3D karakter. ../blender/esneme.py: SAHNE=6 KARE=107 -> <calisma>/kahve3b/g3
@@ -86,6 +109,7 @@ def kare(i):
     t=i/30; g=kahve(t)
     if g is None: g=esne(t)
     if g is not None:
+        kaydet(g,t)
         for j,d in enumerate(DURUM):
                 if d[0]<=t<d[1] and not(KISA and d[2][0][1]>33): bas(g,j)
         return g
