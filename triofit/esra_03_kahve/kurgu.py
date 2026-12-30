@@ -57,7 +57,7 @@ def bas(im,k,dy=0):
 R=[('r1',m(23.35)+.05,m(23.35)+3.5),('r2',m(26.4)+.05,m(26.4)+2.6)]
 # Giris (v4): Blender ile mutfakta ev tipi kahve makinesi. ../blender/kahve.py: SAHNE=4 KARE=69 -> <calisma>/kahve3b/g1, SAHNE=5 KARE=68 -> g2 (720 genislik, 16 ornek, HIZLI=1 ADIM=2; DOLUM=0,.5 ve .5,1; sonra birlestir.py doldur)
 # (klasor, bas, bit, duman: ilk ve son karede fincan agzinin x,y'si ve olcek, 1080x1920 icinde)
-KH=[('g1',0,2.3,((540,1235,.42),(540,1235,.46))),('g2',2.3,m(6.62),((540,1165,.95),(540,1165,1.))),
+KH=[('g1',0,2.3,((540,1235,.42),(540,1235,.46))),('g2',2.3,m(10.35 if KEEP[-1][1]<33 else 6.62),((540,1165,.95),(540,1165,1.))),
  # v5: Esra'nin konusup hareket yapmadigi yerler yerine (Ferhat istedi). g4: karakter makineyi bekler, g5: hazir kahve, g6: makine (ilk kareye doner)
  ('g4',m(6.62),m(10.35),None),('g5',m(33.2),m(36.2),((565,1165,.8),(555,1150,.88))),('g6',m(36.2),99,((540,1235,.46),(540,1235,.42)))]
 def duman(g,t,x0,y0,k):  # yukari kivrilarak cikan iki ince duman
@@ -68,13 +68,14 @@ def duman(g,t,x0,y0,k):  # yukari kivrilarak cikan iki ince duman
     a=cv2.GaussianBlur((a*np.clip(u*9,0,1)*np.clip((1-u)*1.25,0,1)**1.1).astype(np.float32),(0,0),4)*.8
     a=cv2.resize(a.clip(0,.8),None,fx=k,fy=k); h,w=a.shape; X,Y=int(x0-w/2),int(y0-h); b=g[Y:Y+h,X:X+w].astype(np.float32); g[Y:Y+h,X:X+w]=(b+(np.float32([246,250,255])-b)*a[...,None]).astype(np.uint8)
 def kahve(t):
-    for d_,a_,b_,du in KH:
+    for d_,a_,b_,du in (KH[:2] if KEEP[-1][1]<33 else KH):
         if a_-1e-6<=t<b_-1e-6:
-            g=cv2.resize(cv2.imread(f'{W}/kahve3b/{d_}/k_{int(round((t-a_)*30))+1:04d}.png'),(1080,1920),interpolation=cv2.INTER_LANCZOS4); g=cv2.addWeighted(g,1.3,cv2.GaussianBlur(g,(0,0),1.6),-.3,0)
+            g=cv2.resize(cv2.imread(f'{W}/kahve3b/{d_}/k_{min(int(round((t-a_)*30))+1,130 if d_=='g6' else 113 if d_=='g4' else 76 if d_=='g5' else 69):04d}.png'),(1080,1920),interpolation=cv2.INTER_LANCZOS4); g=cv2.addWeighted(g,1.3,cv2.GaussianBlur(g,(0,0),1.6),-.3,0)
             if du: v_=(t-a_)/(min(b_,T)-a_); duman(g,t,*[p_+(q_-p_)*v_ for p_,q_ in zip(*du)])
             return (g*(1-.42*(1-yum((YY-300)/260)))).astype(np.uint8)  # yazi okunsun
 # Esneme: Esra'nin videosunda bu hareket yok; mutfakta arkadan gorunen 3D karakter. ../blender/esneme.py: SAHNE=6 KARE=107 -> <calisma>/kahve3b/g3
-EA,EB=m(29.15),m(33.2); YY=np.arange(1920,dtype=np.float32)[:,None,None]
+KISA=KEEP[-1][1]<33  # kisa surum: esneme ile biter, g4-g6 kullanilmaz
+EA,EB=m(29.15),(T+1 if KISA else m(33.2)); YY=np.arange(1920,dtype=np.float32)[:,None,None]
 def yum(x): x=np.clip(x,0,1); return x*x*(3-2*x)
 GOLGE=1-.5*(1-yum((YY-300)/260))  # yazi okunsun diye ustte koyuluk
 def esne(t):
@@ -86,7 +87,7 @@ def kare(i):
     if g is None: g=esne(t)
     if g is not None:
         for j,d in enumerate(DURUM):
-            if d[0]<=t<d[1]: bas(g,j)
+                if d[0]<=t<d[1] and not(KISA and d[2][0][1]>33): bas(g,j)
         return g
     s,z=kaynak(t); x=s*30; a=int(min(x,len(F)-1)); f=F[int(min(round(x),len(F)-1))]
     f=renk(f); k=1.5*z; M=np.float32([[k,0,540-360*k],[0,k,(330-220*k) if z>1.03 else 0]])

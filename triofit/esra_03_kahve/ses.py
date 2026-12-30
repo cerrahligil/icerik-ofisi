@@ -1,8 +1,11 @@
 """Ses: boşlukları kısaltır, temizler; özgün fon müziği + efekt üretir. python3 ses.py <kayit.m4a> <calisma_klasoru>"""
-import sys,subprocess,json,numpy as np,wave
+import sys,os,subprocess,json,numpy as np,wave
 A,W=sys.argv[1:3]; SR=48000
 # (bas, bit, sonuna eklenen sessizlik): tekrarlar yapilirken yalniz muzik calar
 KEEP=[(1.55,4.6,0),(5.1,10.35,0),(11.2,14.0,0),(14.1,18.2,0),(18.45,21.5,0),(22.2,23.35,3.5),(23.8,24.85,0),(25.3,26.4,2.6),(27.25,28.85,0),(29.15,32.65,0),(33.2,35.65,0),(36.2,39.85,0)]; TAIL=.6
+if os.environ.get('KISA'):  # Ferhat: hareket olmayan konusmalar cikar ("Peki o sirada..." ve "Iste kahven hazir" sonrasi)
+    KEEP=[(1.55,4.6,0),(5.1,6.68,0)]+KEEP[2:-2]; TAIL=.2
+SON=KEEP[-1][1]
 def m(s):
     o=0
     for a,b,e in KEEP:
@@ -44,8 +47,10 @@ while k*bt/2<T:
     k+=1
 mus=mus[:N]; g=np.where((np.arange(N)/SR>=d0)&(np.arange(N)/SR<d1),1.25,1.); 
 e=np.interp(np.arange(N)/SR,np.arange(len(env))/30,np.convolve(env,np.ones(9)/9,'same')); mus*=g*(1-.45*np.clip(e*2,0,1)); f=int(.7*SR); mus[-f:]*=np.linspace(1,0,f)
-for s in (5.1,11.2,14.1,18.45,22.2,23.8,25.3,27.25,29.15,33.2,36.2): put(fx,whoosh(),max(0,m(s)-.2),.16)
-for s in (18.8,20.1,22.4,25.5,33.6,36.6): put(fx,pop(),m(s),.12)
+for s in (5.1,11.2,14.1,18.45,22.2,23.8,25.3,27.25,29.15,33.2,36.2):
+    if s<SON: put(fx,whoosh(),max(0,m(s)-.2),.16)
+for s in (18.8,20.1,22.4,25.5,33.6,36.6):
+    if s<SON: put(fx,pop(),m(s),.12)
 v=v/np.sqrt((v[np.abs(v)>.02]**2).mean())*.17
 def ton(a,b,L):  # yuksel / in sesi
     n=int(L*SR); t=np.arange(n)/SR; return np.sin(2*np.pi*np.cumsum(np.linspace(a,b,n))/SR)*np.sin(np.linspace(0,np.pi,n))

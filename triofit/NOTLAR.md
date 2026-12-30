@@ -48,3 +48,5 @@
 - Sıra: `blender/insan_kur.py` → `insan_poz.py` → `insan_sac.py` (karakter), `blender/kahve.py` SAHNE=4/5/6 (kareler), `esra_03_kahve/kurgu.py` (birleştirme).
 - Hız: `HIZLI=1 ADIM=2` ile karelerin yarısı çizilir, `birlestir.py doldur` ara kareleri tamamlar. Yalnız yavaş kamera hareketinde kullan. Kol gibi hızlı hareketlerde hale yapıyor, orada bütün kareler çizilir.
 - Önce 480p kısa demo gönder, Ferhat onaylayınca yüksek kaliteye geç.
+- **v5 (kısa, 29 sn):** `KISA=1 python3 ses.py ...`. Hareket olmayan konuşmalar kesildi ("Peki o sırada…" ve "İşte kahven hazır…" sonrası). Video esnemeyle biter.
+- Ferhat bir bölümün çıkmasını isterse doğrudan kes, yerine yeni sahne çizme. Esra'nın isteği: videoların kendi sesi hep kapalı, ses kaydı akar, video yalnız hareketi gösterir.
