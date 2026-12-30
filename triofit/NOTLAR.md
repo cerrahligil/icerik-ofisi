@@ -42,3 +42,9 @@
 - Renk = konu: spor turuncu, beslenme yeşil, zihin mor (tek renk zemin).
 - Ferhat: kahve videosunda yalnız GİRİŞ 3B olsun; mutfakta ev tipi kahve makinesi kahve yapsın (`blender/mutfak.py`). Egzersiz bölümünde Esra'nın evdeki gerçek görüntüsü olduğu gibi kalır (turuncu stüdyo denendi, kullanılmadı). 3B Esra karakteri ilk iki videoda denenecek (araç: Blender MPFB, CC0).
 - Ferhat, 3B kalite için YouTube Shorts NbRF62DNNMw karelerini gönderdi (3D model, procedural texture, normal map, PBR, gece ışığı, reflection, particle system, volumetric fog, 9 görülmedi, Blender). Buna göre `blender/kahve.py` (Blender: `pip install bpy==5.3.1`, Python 3.13, Cycles) ve `kapak/kapak_blender.js` hazırlandı. Kahve kapağı v5 teslim edildi, onay bekleniyor; onaylanırsa banyo ve mutfak kapağı da böyle yapılır.
+
+## Kahve videosu v4 (3D giriş ve esneme)
+- Giriş (0–4,57 sn): mutfakta ev tipi kahve makinesi. Esneme (3,5 sn): aynı mutfakta arkadan görünen 3D karakter. Kalan kısımlar Esra'nın gerçek görüntüsü.
+- Sıra: `blender/insan_kur.py` → `insan_poz.py` → `insan_sac.py` (karakter), `blender/kahve.py` SAHNE=4/5/6 (kareler), `esra_03_kahve/kurgu.py` (birleştirme).
+- Hız: `HIZLI=1 ADIM=2` ile karelerin yarısı çizilir, `birlestir.py doldur` ara kareleri tamamlar. Yalnız yavaş kamera hareketinde kullan. Kol gibi hızlı hareketlerde hale yapıyor, orada bütün kareler çizilir.
+- Önce 480p kısa demo gönder, Ferhat onaylayınca yüksek kaliteye geç.
