@@ -84,3 +84,9 @@
 - Takvim tikleri ve boş günler kurguda çizilir (`takvim_ui`), 3D'de yalnızca boş çerçeve var. Kapanış: takvim doluyor + "Kaydedildi" düğmesi.
 - **v2:** Koltukta arkadan görünen "kendini zorlamak" sahnesi değişti (Ferhat: "ne yaptığı belli olmuyor"). Yerine `halter` sahnesi: karakter yandan görünür, ağır halteri kaldırmaya çalışır, ter damlar. **Kural: her sahnede ne yapıldığı ilk bakışta anlaşılmalı; arkadan ve hareketsiz karakter kullanma.** Çömelme/eğilme hep yandan gösterilir.
 - Ferhat, Esra'nın neden hep sırttan göründüğünü sordu. Yüzlü karakter şimdilik yapılmıyor ("zaman alabilir"); Esra'nın onayı da gerekir.
+
+## 9. gün: Asansörü bekleme, merdiveni seç (v1)
+- Ses kaydı üzerine 3D (27 sn). Sahneler: `blender/merdiven.py` (asansor, cik, ayak, trabzan, yuruyen, bina). Kurgu: `esra_09_merdiven/`. Kapak: `kapak/kapak_merdiven.js` + `kahve.py` SAHNE=12.
+- Merdiven çıkma, bacak ve kol için IK ile hesaplanır: ayak basamakta kaymaz, el trabzanda durur. 32 karede döngü (2 basamak). Kurguda aynalanır, etiketler solda kalır.
+- Adım atan bacaklarda ara kare üretilmez (bulanıklaşıyor), her kare çizilir. En hızlısı aynı anda 3 iş; 4 iş yavaşlatıyor.
+- Yanan katların ışığı kurguda boyanır (`isik`). Apartman (`bina`) kat anlatımı için tekrar kullanılabilir.
