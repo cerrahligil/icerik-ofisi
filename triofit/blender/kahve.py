@@ -164,6 +164,12 @@ if SAH=='10' and KAPAK:   # kapak masasinda cizgi film cocugu + balon (model: sa
         if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
     _y=open(_d+'/yatak.py').read();_s=open(_d+'/salon.py').read();import bmesh;from mathutils import Matrix,Quaternion;import numpy as np;exec(_y[_y.index('def kutu('):_y.index('# --- oda')]);exec(_s[_s.index('RK=dict('):_s.index('# --- salon')]);cer=mat('cerceve','#fbf8f0',.4)[0];exec(_s[_s.index("def kure("):_s.index("kure('top'")]);exec(_s[_s.index('def kapsul('):_s.index('yum=lambda')])
     _c,_p=cocuk((1.62,-.5,0),math.radians(-10),3.0);_p(0,0,(150,30),(-4,-7),0);od.location=(1.6,-1.0,1.8);c.dof.aperture_fstop=2.8
+if SAH=='11' and KAPAK:   # kapak masasinda dev '3' + spor ayakkabi + dambil (model: hata.py)
+    for o in list(S.objects):
+        if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)
+    _y=open(_d+'/yatak.py').read();_s=open(_d+'/salon.py').read();_h=open(_d+'/hata.py').read();import numpy as np;exec(_y[_y.index('def kutu('):_y.index('# --- oda')]);exec(_s[_s.index('RK=dict('):_s.index('# --- salon')]);exec(_s[_s.index('yum=lambda'):_s.index("if SAH!='saklan'")]);exec(_h[_h.index('def bos('):_h.index('def saksi(')])
+    f_=bpy.data.curves.new('3','FONT');f_.body='3';f_.size=3.7;f_.align_x='CENTER';f_.extrude=.26;f_.bevel_depth=.09;f_.bevel_resolution=6;f_.font=bpy.data.fonts.load('/usr/share/fonts/opentype/inter/Inter-Black.otf');f_.materials.append(PL['krem']);_o=bpy.data.objects.new('3',f_);S.collection.objects.link(_o);_o.location=(1.60,-.25,.12);_o.rotation_euler=(math.pi/2,0,math.radians(-14))
+    _a=ayakkabi('#6fb28b',ol=4.4);_a.location=(1.12,-.95,0);_a.rotation_euler=(0,0,math.radians(-62));od.location=(1.5,-1.1,1.);c.dof.aperture_fstop=3.
 if SAH=='8' and KAPAK:   # kapak masasinda zilli saat (model: yatak.py)
     for o in list(S.objects):
         if o.type=='MESH' and not(o.data.materials and o.data.materials[0].name=='zemin'):bpy.data.objects.remove(o,do_unlink=True)

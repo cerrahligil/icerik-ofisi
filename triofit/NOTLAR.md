@@ -76,3 +76,9 @@
 - **Ferhat: "Çocuk olsa daha iyi olur."** Çocuk, kendi modelimiz olan çizgi film karakteridir (`cocuk()`): sarı sweatshirt "5", bant, düdük. Gerçek bir çocuğa benzetilmez, gerçek çocuk fotoğrafı kullanılmaz.
 - Kapanış: telefonda yorum yazılıyor → "Paylaşıldı". Uydurma kullanıcı yorumu gösterilmez.
 - İç mekân hızı: 576 px, 8 örnek, 3 sekme (kare başı ~8 sn, 3 iş birlikte). 600/14 ayarı iki kat yavaştı, fark görünmüyor.
+
+## 8. gün: Sporu bıraktıran 3 hata (v1)
+- Ses kaydı üzerine 3D (35 sn). Sahneler: `blender/hata.py` (takvim, sayi, fidan, koltuk, yuru, tabak). Kurgu: `esra_08_hata/`. Kapak: `kapak/kapak_hata.js` + `kahve.py` SAHNE=11.
+- **Ferhat: "Dengeli beslenmede tabak görseli gerçek olabilir mi."** Beslenme anlatılırken 3D yemek yerine gerçek yemek fotoğrafı kullanılır. Buradaki: Pixel.la, CC0, Wikimedia Commons ("Food-salad-healthy-lunch (24029103260)"). Kurgu, fotoğrafı çalışma klasöründe `salata.jpg` olarak bekler.
+- Wikimedia aynı anda çok isteği engelliyor: tek tek, aralıklı ara; büyük boy için `3840px-` küçük resmi indir.
+- Takvim tikleri ve boş günler kurguda çizilir (`takvim_ui`), 3D'de yalnızca boş çerçeve var. Kapanış: takvim doluyor + "Kaydedildi" düğmesi.
