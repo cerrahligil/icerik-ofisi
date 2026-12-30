@@ -24,7 +24,7 @@ def esra(t):
     for a,b,s0,s1,z in P:
         if a-1e-6<=t<b-1e-6:
             u=(t-a)/(b-a);f=cv2.LUT(F[int(min(round((s0+(s1-s0)*u)*30),len(F)-1))],lut).astype(np.float32)*np.float32([1.05,.985,1.]);k=1.875*z*(1+.02*u)
-            g=cv2.warpAffine(f.clip(0,255).astype(np.uint8),np.float32([[k,0,540-288*k],[0,k,(420-224*k)if z>1.01 else 78-8*u if s0 in(10.0,26.1) else -8*u]]),(1080,1920),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+            g=cv2.warpAffine(f.clip(0,255).astype(np.uint8),np.float32([[k,0,540-288*k],[0,k,(420-224*k)if z>1.01 else 78*(1-yum(u/.34)) if s0==10.0 else 78-8*u if s0==26.1 else -8*u]]),(1080,1920),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
             g=cv2.addWeighted(g,1.3,cv2.GaussianBlur(g,(0,0),1.8),-.3,0);return (g*GOL).astype(np.uint8)
 YY=np.arange(1920,dtype=np.float32)[:,None,None];GOL=1-.22*(1-yum((YY-300)/260));GOL2=1-.42*(1-yum((YY-290)/240))
 # --- telefon
