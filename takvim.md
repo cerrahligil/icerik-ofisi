@@ -20,6 +20,11 @@
 | — | İşler neden hep uzun sürer? (zaman · planlama yanılgısı, Buehler 1994) | Senaryo hazır (~62 sn, viral 4.6), çekim bekleniyor | Hafta 2026-12-24 |
 | — | Kendimle haftalık toplantı (kişisel · pazar 15 dk) | Senaryo hazır (~57 sn, viral 4.2), çekim bekleniyor | Hafta 2026-12-24 · gün/süre/adımlar Ferhat'ın düzenine göre düzeltilecek |
 | — | Bulaşık makinesi takan besteci (hikâye · Philip Glass) | Senaryo hazır (~60 sn, viral 4.8), çekim bekleniyor | Hafta 2026-12-24 · portre Wikimedia (CC) |
+| — | Yeni yıl kararını yanlış yazıyorsun (soru-cevap · Oscarsson 2020) | Senaryo hazır (~53 sn, viral 4.8), çekim bekleniyor | Hafta 2026-12-31 · çekim sırası 1 · **yılın ilk haftasında paylaşılmalı** · `senaryolar/2026-12-31_Yeni_Yil_Kararini_Yanlis_Yaziyorsun.txt` |
+| — | Kazan dairesinde yazılan roman (hikâye · William Faulkner) | Senaryo hazır (~57 sn, viral 4.6), çekim bekleniyor | Hafta 2026-12-31 · "kendi anlattığına göre" kalmalı · Glass/Trollope ile arka arkaya koyma · `senaryolar/2026-12-31_Kazan_Dairesinde_Yazilan_Roman.txt` |
+| — | Başarıyı hayal etmek yetmiyor (ders · Pham & Taylor 1999) | Senaryo hazır (~51 sn, viral 4.8), çekim bekleniyor | Hafta 2026-12-31 · Gün 3 ile araya iki video koy · `senaryolar/2026-12-31_Hayal_Kurmak_Yetmiyor.txt` |
+| — | Yorgun listesi (kişisel) | Senaryo hazır (~62 sn, viral 4.8), çekim bekleniyor | Hafta 2026-12-31 · iki kişisel cümleyi Ferhat onaylar · `senaryolar/2026-12-31_Yorgun_Listesi.txt` |
+| — | Üç dakikalık iş neden bütün gün sürüyor? (zaman · Parkinson 1955) | Senaryo hazır (~57 sn, viral 4.6), çekim bekleniyor | Hafta 2026-12-31 · "İşler neden hep uzun sürer?" ile arka arkaya koyma · `senaryolar/2026-12-31_Uc_Dakikalik_Kartpostal.txt` |
 | — | YouTube uzun video · Haftada 168 saat (yatay, ~10 dk) | Senaryo hazır: `senaryolar/2026-12-15_YT_Uzun_168_Saat.txt` | İlk yatay video · ücretsiz çizelge hazır: `teslim/168_Saat_Cizelgesi.pdf` (kaynak `projeler/yt_168_saat/`) · Drive linki açıklamadaki [LİNK] yerine |
 | 2026-12-27 | Gün 4 · Herkesin onayını bekleme ("Çevrem ne der?") | Paylaşıldı (72 sn, v2) · 48 saat istatistiği bekleniyor (29 Aralık) | Hikâye v2 ile aynı; açılış 2 sn'ye indi, "Çevrem ne der?" sorusu eklendi · tek çağrı PLAN · `senaryolar/2026-12-10_Gun4_Herkesin_Onayini_Bekleme.txt` |
 | — | Gün 5 · "Çok geç" diye bir şey yok | Senaryo hazır (viral 4.6), çekim bekleniyor | Yorum sorusu, PLAN yok |
@@ -37,7 +42,7 @@
 - Sonraki çekimlerde TV'de oynatıcı çubuğunu gizle (Nike'ta görüntüden temizlendi).
 - Bilgisayar kurulumu: Claude masaüstü + Claude in Chrome + Remote Control klasörü "Icerik_Ofisi".
 - ManyChat PLAN kurulumu: bilgisayar bağlanınca.
-- Haftalık senaryo görevi: her perşembe ~12:00 (İstanbul), 5 senaryo. İlk teslim 2026-12-10. İkinci teslim 2026-12-17: `senaryolar/Hafta_2026-12-17.txt`. Üçüncü teslim 2026-12-24: `senaryolar/Hafta_2026-12-24.txt`.
+- Haftalık senaryo görevi: her perşembe ~12:00 (İstanbul), 5 senaryo. İlk teslim 2026-12-10. İkinci teslim 2026-12-17: `senaryolar/Hafta_2026-12-17.txt`. Üçüncü teslim 2026-12-24: `senaryolar/Hafta_2026-12-24.txt`. Dördüncü teslim 2026-12-31: `senaryolar/Hafta_2026-12-31.txt`.
 - **Birikme uyarısı (2026-12-24):** ~20 senaryo çekim bekliyor. Öncelik: ~~Gün 3 v3~~ (çekildi) → 168 saat (reklam + organik PLAN) → İşini yarım bırak → Üç vardiya.
 - **Hatırlatma:** Reklam videosu (Haftada 168 saat, v3) hâlâ çekim bekliyor. Çekince `OFİS: reklam` + video.
 - Gün 7 "Benim hikâyem": Ferhat'ın kendi anlatımıyla yazılacak (kişisel cümleler ondan gelecek).

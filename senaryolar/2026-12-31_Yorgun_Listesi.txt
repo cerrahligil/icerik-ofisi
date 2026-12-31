@@ -1,0 +1,88 @@
+YORGUN LİSTESİ  (Kişisel, yaklaşık 62 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-31
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · içindeki ses → çözüm merakı]
+  İlk 2 sn:   "'Bugün çok yorgunum, yarın yaparım.'"
+  Kişisel:    "Dokuz yıldır vardiyalı çalışıyorum, bu cümleyi iyi bilirim."
+  Merak:      "Buna karşı irade değil, bir liste gerekiyor."
+[B · ters köşe] "Yorgun günün planı, yorgunken yapılmaz."
+[C · sahne] "Saat gece bir. Vardiyadan yeni gelmişsin. Şimdi kendi işin için ne yapabilirsin?"
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+OKUNACAK METİN  (~137 kelime · ~62 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan oku, ekranda tam grafik olacak, sen görünmeyeceksin.
+
+(5 saniye sus)
+
+1 [KAMERA] "Bugün çok yorgunum, yarın yaparım."
+           Dokuz yıldır vardiyalı çalışıyorum, bu cümleyi iyi bilirim.
+           Buna karşı irade değil, bir liste gerekiyor.
+
+2 [SES]    Bazı geceler eve saat birde giriyorum.
+           O saatte zor bir işin başına oturmak gerçekçi değil.
+
+3 [SES]    Ama yorgunken yapılabilecek işler de var.
+           Sorun şu: Yorgun kafa, hangisini yapacağını seçemiyor.
+           Seçemeyince de telefonu eline alıyor.
+
+4 [SES]    O yüzden listeyi dinlenmiş bir günde yaz.
+           Bir kâğıdı ikiye böl.
+
+5 [SES]    Sol tarafa dinç işleri yaz. Düşünmek, yazmak, plan yapmak.
+           Sağ tarafa yorgun işleri yaz. Bir mesaja cevap vermek, masayı toplamak, yarının ilk işini not etmek.
+
+6 [SES]    Sağ taraftaki her iş on dakikada bitmeli.
+           Ve en alta şunu ekle: Bazen doğru iş, uyumaktır.
+
+7 [SES]    Eve yorgun geldiğinde karar vermiyorsun.
+           Sadece sağ taraftan bir satır seçiyorsun.
+
+8 [SES]    "Bugün çok yorgunum" artık bir bahane değil.
+           Sadece hangi tarafa bakacağını söylüyor.
+           Senin yorgun listende ilk sırada ne olurdu? Yoruma yaz.
+
+(3 saniye sus)
+
+YouTube sürümü "...hangi tarafa bakacağını söylüyor." cümlesinde biter. PLAN yok; kapanış yorum sorusu.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- FERHAT'IN ONAYLAYACAĞI KİŞİSEL CÜMLELER: "Dokuz yıldır vardiyalı çalışıyorum" (kayıtlı bilgi) ve "Bazı geceler eve saat
+  birde giriyorum" (16.00-00.00 vardiyası için bize yazdığın bilgi). Sana uymayan varsa çekimde değiştir.
+- "Ben bu listeyi kullanıyorum" DENMİYOR, çünkü öyle bir şey söylemedin. Gerçekten kullanırsan bir cümle ekleyebilirsin.
+- Araştırma iddiası yok; pratik bir yöntem. "Yorgun kafa seçemiyor" günlük gözlem olarak söyleniyor.
+- Uyku ve yorgunluk hakkında sağlık iddiası yok. İşyeri adı yok.
+
+VİRAL PUAN
+Kanca 5 (izleyenin her akşam kurduğu cümle)
+Merak / açık döngü 4 (nasıl bir liste?)
+Özdeşleşme 5 (vardiyadan eve dönüş)
+Kaydetme / paylaşma 5 (kâğıda çizilecek hazır bir şablon)
+Döngü sonu 5 (ilk cümle son blokta geri geliyor)
+ORTALAMA 4.8
+
+GÖRSEL PLAN (logo yok; güvenli alanlar boş)
+- Kanca (yüz): İLK KAREDEN itibaren büyük yazı "BUGÜN ÇOK YORGUNUM" (sarı kutu).
+- 2: saat 01.00, kapı ve anahtar çizimi.
+- 3: üç iş kutusu dönüp durur, sonra telefon ekranı hepsini kapatır.
+- 4: kâğıt ortadan ikiye bölünür: "DİNÇ" ve "YORGUN".
+- 5: işler iki sütuna tek tek yazılır. Tamamı 3 sn ekranda kalır (ekran görüntüsü alınacak an).
+- 6: "10 dk" etiketi; en alta "uyku ✓" satırı eklenir.
+- 7: parmak sağ sütundan bir satır seçer, onay gelir.
+- 8: baştaki cümle geri gelir, altına ok: "→ sağ taraf" (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Gece yarısı sakin bir ev içi; sağda askıda bir mont, küçük bir lamba, masada katlanmış bir kâğıt.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Calm apartment interior past midnight, a work jacket on a hook, small warm lamp, folded paper on a side table. All key objects clustered large in the RIGHT 40%, presenter
+stands in front of the left and center. Shallow depth of field, subtle film grain. No text, no logos, no people."
+
+ÇEKİM
+- Vardiyadan geldiğin bir gece 01.00'de çekersen en gerçek hâli olur. İlk cümleyi gerçekten yorgunmuş gibi, alçak sesle söyle.
+- "Üç vardiya, üç plan" ile arka arkaya koyma. O, saatleri anlatıyor; bu, enerjiyi.
+- Dikey, 1080p 30 fps, ışık önden, mikrofon 15-20 cm, başta 5 sn sessizlik, gürültülü cihazlar kapalı.
+- Işık, videoyu paylaşacağın saate uysun: gündüz paylaşımı gündüz ışığı, akşam paylaşımı akşam ışığı.
+- Takılırsan dur, 2 saniye bekle, cümleyi baştan söyle. Tekrarları kurguda ben temizlerim.

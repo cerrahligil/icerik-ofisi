@@ -1,0 +1,88 @@
+BAŞARIYI HAYAL ETMEK YETMİYOR  (Ders, yaklaşık 51 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-31
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · yaygın inanç → "ama" → ters köşe]
+  İlk 2 sn:   "Başardığını hayal etmek, seni çalıştırmıyor."
+  Kanıt:      "Bunu sınava girecek öğrencilerle denediler."
+  Merak:      "Ve asıl fark, neyi hayal ettiklerinde çıktı."
+[B · doğrudan sen] "Hedefini gözünde canlandırıyorsan, muhtemelen yanlış sahneyi izliyorsun."
+[C · soru] "İki grup öğrenci, iki farklı hayal. Biri sınavda daha yüksek not aldı. Peki ne hayal etmişlerdi?"
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+OKUNACAK METİN  (~112 kelime · ~51 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan oku, ekranda tam grafik olacak, sen görünmeyeceksin.
+
+(5 saniye sus)
+
+1 [KAMERA] Başardığını hayal etmek, seni çalıştırmıyor.
+           Bunu sınava girecek öğrencilerle denediler.
+           Ve asıl fark, neyi hayal ettiklerinde çıktı.
+
+2 [SES]    Öğrencilerin bir kısmı her gün birkaç dakika sonucu hayal etti.
+           Notunu görüyor, seviniyor, gurur duyuyordu.
+
+3 [SES]    Diğer kısmı ise çalışmayı hayal etti.
+           Masaya oturuyor, kitabı açıyor, notlarını okuyordu.
+
+4 [SES]    Sonucu hayal edenler kendini daha istekli hissetti.
+           Ama çalıştıkları süre neredeyse hiç değişmedi.
+
+5 [SES]    Çalışmayı hayal edenler ise daha erken başladı, daha uzun çalıştı.
+           Sınavdan da daha yüksek not aldı.
+
+6 [SES]    Hedefin olsun, hayalin de olsun.
+           Ama her akşam gözünde canlandıracağın sahne, bitiş çizgisi değil. İlk on dakika.
+
+7 [SES]    Nereye oturuyorsun? Önce neyi açıyorsun? Telefon nerede duruyor?
+           Bu akşam gözlerini kapat ve sadece bunu izle.
+
+8 [SES]    Hayal kurmayı bırakma. Sadece sahneyi değiştir.
+
+(3 saniye sus)
+
+İki sürüm de aynı cümleyle biter. PLAN yok, çağrı yok: son cümle tek başına güçlü. İstersen açıklamaya soru konur.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Pham, L. B. & Taylor, S. E. (1999), "From Thought to Action", Personality and Social Psychology Bulletin 25(2), 250-260.
+  Ayrıntılar Shelley Taylor'ın 2011 tarihli kendi özetinden okundu (UCLA, "Envisioning the Future and Self-Regulation"):
+  sınavdan önce 5-7 gün, günde 5-7 dakika; süreç grubu daha erken başladı, daha çok çalıştı, notu yükseldi; sonuç grubu
+  en istekli gruptu ama çalışma süresine etkisi "ihmal edilebilir" düzeydeydi.
+- Aynı özette bir proje çalışmasında sonucu hayal edenler de kontrol grubundan biraz iyiydi. Yani "hayal kurmak zararlı"
+  DENMEZ. Kapanış bu yüzden "hayal kurmayı bırakma" diyor.
+- Araştırma öğrencilerle ve sınavla yapıldı; iş hayatına uyarlama bizim yorumumuz. Üniversite ve ülke adı geçmiyor.
+- Kazanç ya da başarı sözü yok.
+
+VİRAL PUAN
+Kanca 5 (çok yaygın bir inancın tersi)
+Merak / açık döngü 5 (neyi hayal etmek gerekiyor?)
+Özdeşleşme 4 (hedefini gözünde canlandıran herkes)
+Kaydetme / paylaşma 5 (bu akşam denenecek üç soru)
+Döngü sonu 5 ("sahneyi değiştir" ilk cümleyi tamamlıyor)
+ORTALAMA 4.8
+
+GÖRSEL PLAN (logo yok; güvenli alanlar boş)
+- Kanca (yüz): İLK KAREDEN itibaren büyük yazı "HAYAL ETMEK YETMİYOR" (sarı kutu).
+- 2: sinema perdesi çizimi: perdede kupa ve yıldızlı not kâğıdı. Etiket "SONUÇ".
+- 3: perde değişir: masa, lamba, açık kitap. Etiket "ÇALIŞMAK".
+- 4: iki gösterge: "istek" yükselir, "çalışma süresi" yerinde kalır. Rakam yazılmaz (kaynakta kesin sayı yok).
+- 5: ikinci perdenin altında üç onay: erken başladı ✓ uzun çalıştı ✓ notu yükseldi ✓. Kaynak: Pham ve Taylor, 1999.
+- 6: bitiş çizgisi silikleşir, "İLK 10 DAKİKA" büyür (kaydetme anı).
+- 7: üç soru tek tek gelir: nereye oturuyorum · neyi açıyorum · telefon nerede.
+- 8: perde yeniden açılır, "sahne 1: masa" yazar (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Karanlık küçük bir sinema salonu; perdede sade bir çalışma masası görüntüsü.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Small dark empty cinema, the glowing screen shows a simple desk with a lamp, soft projector beam. All key objects clustered large in the RIGHT 40%, presenter
+stands in front of the left and center. Shallow depth of field, subtle film grain. No text, no logos, no people."
+
+ÇEKİM
+- Gün 3 (Motivasyonu bekleme) ile akraba bir konu. İkisinin arasına en az iki video koy.
+- "Neyi hayal ettiklerinde çıktı" kısmını yavaş söyle, merak orada açılıyor.
+- Dikey, 1080p 30 fps, ışık önden, mikrofon 15-20 cm, başta 5 sn sessizlik, gürültülü cihazlar kapalı.
+- Işık, videoyu paylaşacağın saate uysun: gündüz paylaşımı gündüz ışığı, akşam paylaşımı akşam ışığı.
+- Takılırsan dur, 2 saniye bekle, cümleyi baştan söyle. Tekrarları kurguda ben temizlerim.

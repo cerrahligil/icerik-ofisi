@@ -1,0 +1,90 @@
+KAZAN DAİRESİNDE YAZILAN ROMAN  (Hikâye, yaklaşık 57 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-31
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · çelişki → merak]
+  İlk 2 sn:   "Bu roman, gece vardiyasında yazıldı."
+  Çelişki:    "Yazarı o sırada bir santralde kömür taşıyordu."
+  Merak:      "Ve çalışacak bir masası bile yoktu."
+[B · nesne] "Bir el arabası. Dünyaca tanınan bir roman, ters çevrilmiş bir el arabasının üstünde yazıldı."
+[C · doğrudan sen] "'Önce düzgün bir masam olsun, sonra başlarım' diyorsan, bu hikâye senin için."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+OKUNACAK METİN  (~125 kelime · ~57 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan oku, ekranda tam grafik olacak, sen görünmeyeceksin.
+
+(5 saniye sus)
+
+1 [KAMERA] Bu roman, gece vardiyasında yazıldı.
+           Yazarı o sırada bir santralde kömür taşıyordu.
+           Ve çalışacak bir masası bile yoktu.
+
+2 [SES]    Adı William Faulkner. Yeni evliydi, evini geçindirmesi gerekiyordu.
+           Bir santralin gece vardiyasında işe girdi.
+
+3 [SES]    Kendi anlattığına göre, işi kömürü el arabasına doldurup kazanın önüne taşımaktı.
+
+4 [SES]    Gece yarısından sonra elektriğe ihtiyaç azalıyor, iş hafifliyordu.
+           Dinlenme vakti geliyordu.
+
+5 [SES]    Faulkner o saatlerde el arabasını masa yaptı.
+           On iki ile dört arasında, jeneratörün uğultusunda yazdı.
+
+6 [SES]    Yaklaşık altı hafta sonra roman bitmişti.
+           Yıllar sonra Nobel Edebiyat Ödülü'nü de aldı.
+
+7 [SES]    Ben mesaide kendi işini yap demiyorum.
+           Başka bir şey diyorum: O, şartların düzelmesini beklemedi.
+
+8 [SES]    Sen neyi bekliyorsun? Daha iyi bir masa mı, daha uygun bir zaman mı?
+           Belki masan hazırdır. Sadece şu an adı el arabasıdır.
+           Bunu, hâlâ doğru zamanı bekleyen birine gönder.
+
+(3 saniye sus)
+
+İki sürüm de aynı: "...birine gönder." ile biter. PLAN yok.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- William Faulkner, "Döşeğimde Ölürken" (As I Lay Dying, 1930). Kaynak: The Conversation, "Under the spell of a generator's
+  thrum, a Faulkner masterpiece was born" (2016): gece vardiyasında kömür taşıyıcısı, el arabası masa, "12 ile 4 arası",
+  altı hafta; el yazmasının ilk sayfasında 25 Ekim 1929 tarihi var.
+- DİKKAT: Ayrıntıların çoğu Faulkner'ın kendi anlatımı ve anılarını süslediği biliniyor (Mental Floss). Bu yüzden
+  "kendi anlattığına göre" kalmalı. Süre kaynaklarda altı ile yedi hafta arasında: "yaklaşık altı hafta" deniyor.
+  "Tek kelimesini değiştirmedi" iddiası kullanılmadı.
+- Daha önce üç romanı yayımlanmıştı; "ilk romanı" ya da "hiç kimse tanımıyordu" denmez.
+- Nobel Edebiyat Ödülü: 1949 yılının ödülü.
+- "Mesaide kendi işini yap demiyorum" cümlesi seni korur, çıkarma. Ülke ve kurum adı yok.
+
+VİRAL PUAN
+Kanca 5 (roman ile gece vardiyası çelişkisi)
+Merak / açık döngü 4 (masası yoksa neyin üstünde yazdı?)
+Özdeşleşme 5 (gece vardiyası, uğultu, dinlenme saati)
+Kaydetme / paylaşma 5 (doğru zamanı bekleyen arkadaşa gönderilir)
+Döngü sonu 4 (el arabası masaya bağlanıyor)
+ORTALAMA 4.6
+
+GÖRSEL PLAN (logo yok; güvenli alanlar boş)
+- Kanca (yüz): İLK KAREDEN itibaren büyük yazı "GECE VARDİYASINDA YAZILDI" (sarı kutu).
+- 2: Faulkner portresi kartı. Fotoğraf Wikimedia Commons'tan aranacak; lisansı kurguda doğrulanır, uygun değilse siluet.
+- 3: el arabası ve kömür çizimi, ok kazana gider.
+- 4: saat 00.00'a gelir, elektrik çizgisi aşağı iner.
+- 5: el arabası ters döner ve masaya dönüşür, üstüne kâğıt gelir (en güçlü an). "00.00 → 04.00" etiketi.
+- 6: altı haftalık şerit dolar, kitap kapanır. Kitap kapağı kullanılmaz, düz kitap çizimi.
+- 7: iki satır: "mesaide değil" küçük, "BEKLEMEDEN" büyük.
+- 8: boş masa ile el arabası yan yana, el arabasında ışık yanar (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Eski bir santralin gece hâli: sıcak kazan ışığı, sağda duran bir el arabası, üstünde kâğıtlar.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Vintage 1920s boiler room at night, an old wheelbarrow with sheets of paper on it, warm orange furnace glow, brick walls. All key objects clustered large in the RIGHT 40%, presenter
+stands in front of the left and center. Shallow depth of field, subtle film grain. No text, no logos, no people."
+
+ÇEKİM
+- İsim telaffuzu: "Vilyım Folknır".
+- Philip Glass ve Trollope videolarıyla aynı türde. Arka arkaya paylaşma, araya başka bir konu koy.
+- Dikey, 1080p 30 fps, ışık önden, mikrofon 15-20 cm, başta 5 sn sessizlik, gürültülü cihazlar kapalı.
+- Işık, videoyu paylaşacağın saate uysun: gündüz paylaşımı gündüz ışığı, akşam paylaşımı akşam ışığı.
+- Takılırsan dur, 2 saniye bekle, cümleyi baştan söyle. Tekrarları kurguda ben temizlerim.

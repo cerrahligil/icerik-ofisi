@@ -1,0 +1,87 @@
+YENİ YIL KARARINI YANLIŞ YAZIYORSUN  (Soru-cevap, yaklaşık 53 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-31
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · doğrudan sen → "ama" → merak]
+  İlk 2 sn:   "Yeni yıl kararını yanlış yazıyor olabilirsin."
+  Kırılma:    "Sorun iraden değil. Sorun, cümlenin kendisi olabilir."
+  Merak:      "Ve düzeltmesi bir dakika sürüyor."
+[B · içindeki ses] "'Bu yıl bırakacağım.' Yeni yıl kararın böyle başlıyorsa, bir araştırma sana kötü haber veriyor."
+[C · rakam + açıklama] "Binden fazla kişinin yeni yıl kararı bir yıl boyunca izlendi. Farkı yaratanlardan biri, cümlenin yönüydü."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+OKUNACAK METİN  (~116 kelime · ~53 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan oku, ekranda tam grafik olacak, sen görünmeyeceksin.
+
+(5 saniye sus)
+
+1 [KAMERA] Yeni yıl kararını yanlış yazıyor olabilirsin.
+           Sorun iraden değil. Sorun, cümlenin kendisi olabilir.
+           Ve düzeltmesi bir dakika sürüyor.
+
+2 [SES]    Araştırmacılar binden fazla kişinin yeni yıl kararını bir yıl boyunca takip etti.
+           Kararların çoğu iki türlüydü.
+
+3 [SES]    Birinci tür, bir şeyi bırakmak üzerineydi.
+           "Akşamlarımı boşa harcamayacağım" gibi.
+
+4 [SES]    İkinci tür, bir şeye başlamak üzerineydi.
+           "Akşam dokuzda masama oturacağım" gibi.
+
+5 [SES]    Bir yılın sonunda, bırakmak isteyenlerin yüzde kırk yedisi kendini başarılı buldu.
+           Başlamak isteyenlerde bu oran yüzde elli dokuzdu.
+
+6 [SES]    Bence sebebi basit. "Yapmayacağım" dediğinde, o saat boş kalıyor.
+           "Yapacağım" dediğinde, o saatin bir sahibi oluyor.
+
+7 [SES]    Şimdi kararına bak. İçinde "bırakacağım" ya da "yapmayacağım" geçiyorsa, üstünü çiz.
+           Yerine o saatte ne yapacağını yaz.
+
+8 [SES]    Belki kararın doğruydu. Sadece cümlesi yanlıştı.
+           Yeni cümleni yoruma yaz.
+
+(3 saniye sus)
+
+YouTube sürümü son bloğun ilk satırında ("...cümlesi yanlıştı.") biter. PLAN yok; kapanış yorum çağrısı.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Oscarsson, Carlbring, Andersson & Rozental (2020), "A large-scale experiment on New Year's resolutions", PLOS ONE 15(12):
+  e0234097. 1.066 katılımcı. Bir yıl sonra kendini başarılı bulanlar: başlama (yaklaşma) hedefi %58,9, bırakma (kaçınma)
+  hedefi %47,1. Makaleden okundu.
+- Fark anlamlı ama etkisi KÜÇÜK (V = 0,11). Bu yüzden "olabilir" ve "farkı yaratanlardan biri" deniyor; "garantili" denmez.
+- Başarı, katılımcıların kendi beyanı. Metinde "kendini başarılı buldu" bu yüzden var, değiştirme. Örnek cümleler bizim, araştırmadan alıntı değil.
+- Araştırmadaki kararların çoğu sağlık ve kilo üzerine. Videoda bu hiç geçmiyor; örnekler akşam saati üzerine.
+- "Bence sebebi basit" bloğu araştırmanın bulgusu değil, yorum. "Bence" kelimesi kalmalı.
+
+VİRAL PUAN
+Kanca 5 (herkesin yeni yazdığı şeye dokunuyor)
+Merak / açık döngü 4 (cümlenin nesi yanlış?)
+Özdeşleşme 5 (yılın ilk günlerinde herkesin elinde bir karar var)
+Kaydetme / paylaşma 5 (bir dakikada uygulanıyor; karar yazan arkadaşa gönderilir)
+Döngü sonu 5 ("cümlesi yanlıştı" ilk cümleye bağlanıyor)
+ORTALAMA 4.8
+
+GÖRSEL PLAN (logo yok; güvenli alanlar boş)
+- Kanca (yüz): İLK KAREDEN itibaren büyük yazı "KARARIN YANLIŞ YAZILMIŞ" (sarı kutu).
+- 2: "1.066 kişi · 1 yıl" kartı, altta küçük kaynak: Oscarsson ve ark., 2020.
+- 3-4: defter sayfası ikiye bölünür: solda "BIRAKACAĞIM", sağda "BAŞLAYACAĞIM", örnek cümleler elle yazılır gibi gelir.
+- 5: iki çubuk yükselir: %47 ve %59. Altına "kendini başarılı bulanlar" yazısı.
+- 6: akşam 21.00 kutusu: önce boş, sonra "masa" yazısıyla dolar.
+- 7: "yapmayacağım" kırmızı çizilir, yerine "21.00 · masa" yazılır (kaydetme anı).
+- 8: baştaki başlık geri gelir, "YANLIŞ" kelimesi çizilir, "DÜZELDİ ✓" damgası (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Kış akşamı, sıcak lambalı bir masa; üstünde yeni açılmış boş bir defter.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Quiet winter evening room, a wooden desk with a warm lamp and an open blank notebook, soft snow light in the window. All key objects clustered large in the RIGHT 40%, presenter
+stands in front of the left and center. Shallow depth of field, subtle film grain. No text, no logos, no people."
+
+ÇEKİM
+- EN ACELESİ BU: yılın ilk haftasında paylaşılırsa en güçlü hâlinde olur. Ocak ortasından sonra kanca zayıflar.
+- Ton: suçlayan değil, yardım eden. "Yanlış" kelimesini yumuşak söyle.
+- Dikey, 1080p 30 fps, ışık önden, mikrofon 15-20 cm, başta 5 sn sessizlik, gürültülü cihazlar kapalı.
+- Işık, videoyu paylaşacağın saate uysun: gündüz paylaşımı gündüz ışığı, akşam paylaşımı akşam ışığı.
+- Takılırsan dur, 2 saniye bekle, cümleyi baştan söyle. Tekrarları kurguda ben temizlerim.

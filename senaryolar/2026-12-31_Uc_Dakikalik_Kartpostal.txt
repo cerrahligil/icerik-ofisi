@@ -1,0 +1,86 @@
+ÜÇ DAKİKALIK İŞ NEDEN BÜTÜN GÜN SÜRÜYOR?  (Zaman yönetimi, yaklaşık 57 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-31
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · çelişki → merak]
+  İlk 2 sn:   "Bir kartpostal yazmak, bütün gün sürebilir."
+  Kırılma:    "Aynı işi meşgul biri üç dakikada bitirir."
+  Merak:      "Farkı yaratan şey, işin kendisi değil."
+[B · doğrudan sen] "Boş günün olduğunda neden hiçbir iş bitmiyor, hiç düşündün mü?"
+[C · ters köşe] "Daha çok zaman, işini bitirmene yardım etmeyebilir. Bazen tam tersi olur."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+OKUNACAK METİN  (~125 kelime · ~57 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan oku, ekranda tam grafik olacak, sen görünmeyeceksin.
+
+(5 saniye sus)
+
+1 [KAMERA] Bir kartpostal yazmak, bütün gün sürebilir.
+           Aynı işi meşgul biri üç dakikada bitirir.
+           Farkı yaratan şey, işin kendisi değil.
+
+2 [SES]    Yazar Northcote Parkinson bunu yıllar önce mizahi bir örnekle anlattı.
+           Bütün günü boş olan yaşlı bir hanım, yeğenine kartpostal yollayacak.
+
+3 [SES]    Bir saat kartı arıyor. Bir saat gözlüğünü.
+           Yarım saat adresi. Bir saat on beş dakika ne yazacağını düşünüyor.
+
+4 [SES]    Yirmi dakika da, postaneye giderken şemsiye alsam mı, diye.
+
+5 [SES]    Parkinson'ın cümlesi şu:
+           "İş, ona ayrılan süreyi dolduracak kadar genişler."
+
+6 [SES]    İzin gününde de böyle oluyor. "Bugün boşum, hallederim" diyorsun.
+           Akşam oluyor, iş hâlâ duruyor.
+
+7 [SES]    O yüzden işine boş bir gün verme. Bir bitiş saati ver.
+           Tek iş seç. Kırk dakika kur. Süre bitince, elindeki hâliyle kapat.
+
+8 [SES]    Belki daha çok zamana ihtiyacın yok.
+           Belki o kartpostalı üç dakikada yazman gerekiyor.
+
+(3 saniye sus)
+
+İki sürüm de aynı cümleyle biter. PLAN yok. Açıklamaya soru: "Senin kartpostalın hangi iş?"
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- C. Northcote Parkinson, "Parkinson Yasası" (ilk yazı 19 Kasım 1955, kitap 1957). Kartpostal bölümü kitabın metninden okundu:
+  kart 1 saat, gözlük 1 saat, adres yarım saat, yazmak 1 saat 15 dk, şemsiye kararı 20 dk; meşgul birine toplam 3 dk.
+- Metindeki yer adı videoda geçmiyor. "Postane" uyarlama: asıl metinde yan sokaktaki posta kutusu.
+- Bu bir araştırma değil, mizahi bir gözlem. Metinde "mizahi bir örnekle" sözü kalmalı, "bilim kanıtladı" denmez.
+- Yazının devamı devlet dairelerini hicvediyor. Siyasete çekilmesin diye o kısım hiç anılmıyor.
+- "Kırk dakika" bizim önerimiz, kaynakta yok.
+
+VİRAL PUAN
+Kanca 5 (küçücük iş ile bütün gün çelişkisi)
+Merak / açık döngü 4 (fark neymiş?)
+Özdeşleşme 5 (izin gününde bitmeyen iş)
+Kaydetme / paylaşma 4 (tek cümlelik yasa ve 40 dakika kuralı)
+Döngü sonu 5 (kartpostal ilk cümleye dönüyor)
+ORTALAMA 4.6
+
+GÖRSEL PLAN (logo yok; güvenli alanlar boş)
+- Kanca (yüz): İLK KAREDEN itibaren büyük yazı "3 DAKİKALIK İŞ = 1 GÜN" (sarı kutu).
+- 2: masada boş bir kartpostal, yanında bütün gün boş bir takvim.
+- 3: saat döner, liste birikir: kart 1 sa · gözlük 1 sa · adres 30 dk · yazmak 1 sa 15 dk.
+- 4: şemsiye açılır kapanır, "20 dk" (gülümseten an).
+- 5: tam ekran söz: "İş, ona ayrılan süreyi dolduracak kadar genişler." · C. N. Parkinson (kaydetme anı).
+- 6: "boş gün" kutusunun içinde küçük iş şişip kutuyu doldurur.
+- 7: üç satır: tek iş · 40 dk · süre bitince kapat.
+- 8: kartpostal damgalanır, sayaç "03:00" gösterir (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Gündüz ışığında eski bir yazı masası; üstünde kartpostal, gözlük ve kapalı bir şemsiye.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Vintage writing desk in soft daylight, a blank postcard, reading glasses and a closed umbrella, nostalgic mood. All key objects clustered large in the RIGHT 40%, presenter
+stands in front of the left and center. Shallow depth of field, subtle film grain. No text, no logos, no people."
+
+ÇEKİM
+- Şemsiye cümlesini hafif gülümseyerek oku, ses olsa da duyulur.
+- "İşler neden hep uzun sürer?" ile arka arkaya koyma: o, süreyi eksik tahmin etmeyi anlatıyor; bu, fazla süre vermeyi.
+- Dikey, 1080p 30 fps, ışık önden, mikrofon 15-20 cm, başta 5 sn sessizlik, gürültülü cihazlar kapalı.
+- Işık, videoyu paylaşacağın saate uysun: gündüz paylaşımı gündüz ışığı, akşam paylaşımı akşam ışığı.
+- Takılırsan dur, 2 saniye bekle, cümleyi baştan söyle. Tekrarları kurguda ben temizlerim.

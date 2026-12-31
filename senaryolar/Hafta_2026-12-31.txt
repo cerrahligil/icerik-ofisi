@@ -1,0 +1,480 @@
+HAFTANIN SENARYOLARI · 2026-12-31
+Seri: "İşini Bırakmadan Başla"
+===============================================================
+Bu hafta 5 yeni konu: soru-cevap, hikâye, ders, kişisel, zaman yönetimi.
+Hepsi istediğin düzende: ilk 3 cümle kamerada, kalanı sadece sesin.
+Her senaryoda önce 3 kanca seçeneği, sonra okuyacağın metin var.
+Altındaki notlar benim için, okuman gerekmiyor.
+
+ÖNERİLEN ÇEKİM SIRASI
+1. YENİ YIL KARARINI YANLIŞ YAZIYORSUN  (soru-cevap · viral 4.8 · ~53 sn)
+2. KAZAN DAİRESİNDE YAZILAN ROMAN  (hikâye · viral 4.6 · ~57 sn)
+3. BAŞARIYI HAYAL ETMEK YETMİYOR  (ders · viral 4.8 · ~51 sn)
+4. YORGUN LİSTESİ  (kişisel · viral 4.8 · ~62 sn)
+5. ÜÇ DAKİKALIK İŞ NEDEN BÜTÜN GÜN SÜRÜYOR?  (zaman yönetimi · viral 4.6 · ~57 sn)
+Birincisini yılın ilk haftasında paylaşmak iyi olur, konusu yeni yıl kararları.
+
+HATIRLATMA (bekleyenler)
+- Haftada 168 saat (reklam + organik) ve "Üç vardiya, üç plan": metinleri hazır, çekim bekliyor.
+- Gün 3 ile Kaplumbağa ve Tavşan: kurguları hazır. Paylaşmadıysan yeni çekim gerekmeden paylaşabilirsin.
+- Fikrini hemen anlatma: istatistik ekranını gönderirsen İki Ses ile karşılaştırırım.
+- Nike videosu silindi, tekrar çekilmeyecek.
+
+
+###############################################################
+
+YENİ YIL KARARINI YANLIŞ YAZIYORSUN  (Soru-cevap, yaklaşık 53 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-31
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · doğrudan sen → "ama" → merak]
+  İlk 2 sn:   "Yeni yıl kararını yanlış yazıyor olabilirsin."
+  Kırılma:    "Sorun iraden değil. Sorun, cümlenin kendisi olabilir."
+  Merak:      "Ve düzeltmesi bir dakika sürüyor."
+[B · içindeki ses] "'Bu yıl bırakacağım.' Yeni yıl kararın böyle başlıyorsa, bir araştırma sana kötü haber veriyor."
+[C · rakam + açıklama] "Binden fazla kişinin yeni yıl kararı bir yıl boyunca izlendi. Farkı yaratanlardan biri, cümlenin yönüydü."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+OKUNACAK METİN  (~116 kelime · ~53 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan oku, ekranda tam grafik olacak, sen görünmeyeceksin.
+
+(5 saniye sus)
+
+1 [KAMERA] Yeni yıl kararını yanlış yazıyor olabilirsin.
+           Sorun iraden değil. Sorun, cümlenin kendisi olabilir.
+           Ve düzeltmesi bir dakika sürüyor.
+
+2 [SES]    Araştırmacılar binden fazla kişinin yeni yıl kararını bir yıl boyunca takip etti.
+           Kararların çoğu iki türlüydü.
+
+3 [SES]    Birinci tür, bir şeyi bırakmak üzerineydi.
+           "Akşamlarımı boşa harcamayacağım" gibi.
+
+4 [SES]    İkinci tür, bir şeye başlamak üzerineydi.
+           "Akşam dokuzda masama oturacağım" gibi.
+
+5 [SES]    Bir yılın sonunda, bırakmak isteyenlerin yüzde kırk yedisi kendini başarılı buldu.
+           Başlamak isteyenlerde bu oran yüzde elli dokuzdu.
+
+6 [SES]    Bence sebebi basit. "Yapmayacağım" dediğinde, o saat boş kalıyor.
+           "Yapacağım" dediğinde, o saatin bir sahibi oluyor.
+
+7 [SES]    Şimdi kararına bak. İçinde "bırakacağım" ya da "yapmayacağım" geçiyorsa, üstünü çiz.
+           Yerine o saatte ne yapacağını yaz.
+
+8 [SES]    Belki kararın doğruydu. Sadece cümlesi yanlıştı.
+           Yeni cümleni yoruma yaz.
+
+(3 saniye sus)
+
+YouTube sürümü son bloğun ilk satırında ("...cümlesi yanlıştı.") biter. PLAN yok; kapanış yorum çağrısı.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Oscarsson, Carlbring, Andersson & Rozental (2020), "A large-scale experiment on New Year's resolutions", PLOS ONE 15(12):
+  e0234097. 1.066 katılımcı. Bir yıl sonra kendini başarılı bulanlar: başlama (yaklaşma) hedefi %58,9, bırakma (kaçınma)
+  hedefi %47,1. Makaleden okundu.
+- Fark anlamlı ama etkisi KÜÇÜK (V = 0,11). Bu yüzden "olabilir" ve "farkı yaratanlardan biri" deniyor; "garantili" denmez.
+- Başarı, katılımcıların kendi beyanı. Metinde "kendini başarılı buldu" bu yüzden var, değiştirme. Örnek cümleler bizim, araştırmadan alıntı değil.
+- Araştırmadaki kararların çoğu sağlık ve kilo üzerine. Videoda bu hiç geçmiyor; örnekler akşam saati üzerine.
+- "Bence sebebi basit" bloğu araştırmanın bulgusu değil, yorum. "Bence" kelimesi kalmalı.
+
+VİRAL PUAN
+Kanca 5 (herkesin yeni yazdığı şeye dokunuyor)
+Merak / açık döngü 4 (cümlenin nesi yanlış?)
+Özdeşleşme 5 (yılın ilk günlerinde herkesin elinde bir karar var)
+Kaydetme / paylaşma 5 (bir dakikada uygulanıyor; karar yazan arkadaşa gönderilir)
+Döngü sonu 5 ("cümlesi yanlıştı" ilk cümleye bağlanıyor)
+ORTALAMA 4.8
+
+GÖRSEL PLAN (logo yok; güvenli alanlar boş)
+- Kanca (yüz): İLK KAREDEN itibaren büyük yazı "KARARIN YANLIŞ YAZILMIŞ" (sarı kutu).
+- 2: "1.066 kişi · 1 yıl" kartı, altta küçük kaynak: Oscarsson ve ark., 2020.
+- 3-4: defter sayfası ikiye bölünür: solda "BIRAKACAĞIM", sağda "BAŞLAYACAĞIM", örnek cümleler elle yazılır gibi gelir.
+- 5: iki çubuk yükselir: %47 ve %59. Altına "kendini başarılı bulanlar" yazısı.
+- 6: akşam 21.00 kutusu: önce boş, sonra "masa" yazısıyla dolar.
+- 7: "yapmayacağım" kırmızı çizilir, yerine "21.00 · masa" yazılır (kaydetme anı).
+- 8: baştaki başlık geri gelir, "YANLIŞ" kelimesi çizilir, "DÜZELDİ ✓" damgası (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Kış akşamı, sıcak lambalı bir masa; üstünde yeni açılmış boş bir defter.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Quiet winter evening room, a wooden desk with a warm lamp and an open blank notebook, soft snow light in the window. All key objects clustered large in the RIGHT 40%, presenter
+stands in front of the left and center. Shallow depth of field, subtle film grain. No text, no logos, no people."
+
+ÇEKİM
+- EN ACELESİ BU: yılın ilk haftasında paylaşılırsa en güçlü hâlinde olur. Ocak ortasından sonra kanca zayıflar.
+- Ton: suçlayan değil, yardım eden. "Yanlış" kelimesini yumuşak söyle.
+- Dikey, 1080p 30 fps, ışık önden, mikrofon 15-20 cm, başta 5 sn sessizlik, gürültülü cihazlar kapalı.
+- Işık, videoyu paylaşacağın saate uysun: gündüz paylaşımı gündüz ışığı, akşam paylaşımı akşam ışığı.
+- Takılırsan dur, 2 saniye bekle, cümleyi baştan söyle. Tekrarları kurguda ben temizlerim.
+
+
+###############################################################
+
+KAZAN DAİRESİNDE YAZILAN ROMAN  (Hikâye, yaklaşık 57 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-31
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · çelişki → merak]
+  İlk 2 sn:   "Bu roman, gece vardiyasında yazıldı."
+  Çelişki:    "Yazarı o sırada bir santralde kömür taşıyordu."
+  Merak:      "Ve çalışacak bir masası bile yoktu."
+[B · nesne] "Bir el arabası. Dünyaca tanınan bir roman, ters çevrilmiş bir el arabasının üstünde yazıldı."
+[C · doğrudan sen] "'Önce düzgün bir masam olsun, sonra başlarım' diyorsan, bu hikâye senin için."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+OKUNACAK METİN  (~125 kelime · ~57 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan oku, ekranda tam grafik olacak, sen görünmeyeceksin.
+
+(5 saniye sus)
+
+1 [KAMERA] Bu roman, gece vardiyasında yazıldı.
+           Yazarı o sırada bir santralde kömür taşıyordu.
+           Ve çalışacak bir masası bile yoktu.
+
+2 [SES]    Adı William Faulkner. Yeni evliydi, evini geçindirmesi gerekiyordu.
+           Bir santralin gece vardiyasında işe girdi.
+
+3 [SES]    Kendi anlattığına göre, işi kömürü el arabasına doldurup kazanın önüne taşımaktı.
+
+4 [SES]    Gece yarısından sonra elektriğe ihtiyaç azalıyor, iş hafifliyordu.
+           Dinlenme vakti geliyordu.
+
+5 [SES]    Faulkner o saatlerde el arabasını masa yaptı.
+           On iki ile dört arasında, jeneratörün uğultusunda yazdı.
+
+6 [SES]    Yaklaşık altı hafta sonra roman bitmişti.
+           Yıllar sonra Nobel Edebiyat Ödülü'nü de aldı.
+
+7 [SES]    Ben mesaide kendi işini yap demiyorum.
+           Başka bir şey diyorum: O, şartların düzelmesini beklemedi.
+
+8 [SES]    Sen neyi bekliyorsun? Daha iyi bir masa mı, daha uygun bir zaman mı?
+           Belki masan hazırdır. Sadece şu an adı el arabasıdır.
+           Bunu, hâlâ doğru zamanı bekleyen birine gönder.
+
+(3 saniye sus)
+
+İki sürüm de aynı: "...birine gönder." ile biter. PLAN yok.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- William Faulkner, "Döşeğimde Ölürken" (As I Lay Dying, 1930). Kaynak: The Conversation, "Under the spell of a generator's
+  thrum, a Faulkner masterpiece was born" (2016): gece vardiyasında kömür taşıyıcısı, el arabası masa, "12 ile 4 arası",
+  altı hafta; el yazmasının ilk sayfasında 25 Ekim 1929 tarihi var.
+- DİKKAT: Ayrıntıların çoğu Faulkner'ın kendi anlatımı ve anılarını süslediği biliniyor (Mental Floss). Bu yüzden
+  "kendi anlattığına göre" kalmalı. Süre kaynaklarda altı ile yedi hafta arasında: "yaklaşık altı hafta" deniyor.
+  "Tek kelimesini değiştirmedi" iddiası kullanılmadı.
+- Daha önce üç romanı yayımlanmıştı; "ilk romanı" ya da "hiç kimse tanımıyordu" denmez.
+- Nobel Edebiyat Ödülü: 1949 yılının ödülü.
+- "Mesaide kendi işini yap demiyorum" cümlesi seni korur, çıkarma. Ülke ve kurum adı yok.
+
+VİRAL PUAN
+Kanca 5 (roman ile gece vardiyası çelişkisi)
+Merak / açık döngü 4 (masası yoksa neyin üstünde yazdı?)
+Özdeşleşme 5 (gece vardiyası, uğultu, dinlenme saati)
+Kaydetme / paylaşma 5 (doğru zamanı bekleyen arkadaşa gönderilir)
+Döngü sonu 4 (el arabası masaya bağlanıyor)
+ORTALAMA 4.6
+
+GÖRSEL PLAN (logo yok; güvenli alanlar boş)
+- Kanca (yüz): İLK KAREDEN itibaren büyük yazı "GECE VARDİYASINDA YAZILDI" (sarı kutu).
+- 2: Faulkner portresi kartı. Fotoğraf Wikimedia Commons'tan aranacak; lisansı kurguda doğrulanır, uygun değilse siluet.
+- 3: el arabası ve kömür çizimi, ok kazana gider.
+- 4: saat 00.00'a gelir, elektrik çizgisi aşağı iner.
+- 5: el arabası ters döner ve masaya dönüşür, üstüne kâğıt gelir (en güçlü an). "00.00 → 04.00" etiketi.
+- 6: altı haftalık şerit dolar, kitap kapanır. Kitap kapağı kullanılmaz, düz kitap çizimi.
+- 7: iki satır: "mesaide değil" küçük, "BEKLEMEDEN" büyük.
+- 8: boş masa ile el arabası yan yana, el arabasında ışık yanar (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Eski bir santralin gece hâli: sıcak kazan ışığı, sağda duran bir el arabası, üstünde kâğıtlar.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Vintage 1920s boiler room at night, an old wheelbarrow with sheets of paper on it, warm orange furnace glow, brick walls. All key objects clustered large in the RIGHT 40%, presenter
+stands in front of the left and center. Shallow depth of field, subtle film grain. No text, no logos, no people."
+
+ÇEKİM
+- İsim telaffuzu: "Vilyım Folknır".
+- Philip Glass ve Trollope videolarıyla aynı türde. Arka arkaya paylaşma, araya başka bir konu koy.
+- Dikey, 1080p 30 fps, ışık önden, mikrofon 15-20 cm, başta 5 sn sessizlik, gürültülü cihazlar kapalı.
+- Işık, videoyu paylaşacağın saate uysun: gündüz paylaşımı gündüz ışığı, akşam paylaşımı akşam ışığı.
+- Takılırsan dur, 2 saniye bekle, cümleyi baştan söyle. Tekrarları kurguda ben temizlerim.
+
+
+###############################################################
+
+BAŞARIYI HAYAL ETMEK YETMİYOR  (Ders, yaklaşık 51 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-31
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · yaygın inanç → "ama" → ters köşe]
+  İlk 2 sn:   "Başardığını hayal etmek, seni çalıştırmıyor."
+  Kanıt:      "Bunu sınava girecek öğrencilerle denediler."
+  Merak:      "Ve asıl fark, neyi hayal ettiklerinde çıktı."
+[B · doğrudan sen] "Hedefini gözünde canlandırıyorsan, muhtemelen yanlış sahneyi izliyorsun."
+[C · soru] "İki grup öğrenci, iki farklı hayal. Biri sınavda daha yüksek not aldı. Peki ne hayal etmişlerdi?"
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+OKUNACAK METİN  (~112 kelime · ~51 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan oku, ekranda tam grafik olacak, sen görünmeyeceksin.
+
+(5 saniye sus)
+
+1 [KAMERA] Başardığını hayal etmek, seni çalıştırmıyor.
+           Bunu sınava girecek öğrencilerle denediler.
+           Ve asıl fark, neyi hayal ettiklerinde çıktı.
+
+2 [SES]    Öğrencilerin bir kısmı her gün birkaç dakika sonucu hayal etti.
+           Notunu görüyor, seviniyor, gurur duyuyordu.
+
+3 [SES]    Diğer kısmı ise çalışmayı hayal etti.
+           Masaya oturuyor, kitabı açıyor, notlarını okuyordu.
+
+4 [SES]    Sonucu hayal edenler kendini daha istekli hissetti.
+           Ama çalıştıkları süre neredeyse hiç değişmedi.
+
+5 [SES]    Çalışmayı hayal edenler ise daha erken başladı, daha uzun çalıştı.
+           Sınavdan da daha yüksek not aldı.
+
+6 [SES]    Hedefin olsun, hayalin de olsun.
+           Ama her akşam gözünde canlandıracağın sahne, bitiş çizgisi değil. İlk on dakika.
+
+7 [SES]    Nereye oturuyorsun? Önce neyi açıyorsun? Telefon nerede duruyor?
+           Bu akşam gözlerini kapat ve sadece bunu izle.
+
+8 [SES]    Hayal kurmayı bırakma. Sadece sahneyi değiştir.
+
+(3 saniye sus)
+
+İki sürüm de aynı cümleyle biter. PLAN yok, çağrı yok: son cümle tek başına güçlü. İstersen açıklamaya soru konur.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- Pham, L. B. & Taylor, S. E. (1999), "From Thought to Action", Personality and Social Psychology Bulletin 25(2), 250-260.
+  Ayrıntılar Shelley Taylor'ın 2011 tarihli kendi özetinden okundu (UCLA, "Envisioning the Future and Self-Regulation"):
+  sınavdan önce 5-7 gün, günde 5-7 dakika; süreç grubu daha erken başladı, daha çok çalıştı, notu yükseldi; sonuç grubu
+  en istekli gruptu ama çalışma süresine etkisi "ihmal edilebilir" düzeydeydi.
+- Aynı özette bir proje çalışmasında sonucu hayal edenler de kontrol grubundan biraz iyiydi. Yani "hayal kurmak zararlı"
+  DENMEZ. Kapanış bu yüzden "hayal kurmayı bırakma" diyor.
+- Araştırma öğrencilerle ve sınavla yapıldı; iş hayatına uyarlama bizim yorumumuz. Üniversite ve ülke adı geçmiyor.
+- Kazanç ya da başarı sözü yok.
+
+VİRAL PUAN
+Kanca 5 (çok yaygın bir inancın tersi)
+Merak / açık döngü 5 (neyi hayal etmek gerekiyor?)
+Özdeşleşme 4 (hedefini gözünde canlandıran herkes)
+Kaydetme / paylaşma 5 (bu akşam denenecek üç soru)
+Döngü sonu 5 ("sahneyi değiştir" ilk cümleyi tamamlıyor)
+ORTALAMA 4.8
+
+GÖRSEL PLAN (logo yok; güvenli alanlar boş)
+- Kanca (yüz): İLK KAREDEN itibaren büyük yazı "HAYAL ETMEK YETMİYOR" (sarı kutu).
+- 2: sinema perdesi çizimi: perdede kupa ve yıldızlı not kâğıdı. Etiket "SONUÇ".
+- 3: perde değişir: masa, lamba, açık kitap. Etiket "ÇALIŞMAK".
+- 4: iki gösterge: "istek" yükselir, "çalışma süresi" yerinde kalır. Rakam yazılmaz (kaynakta kesin sayı yok).
+- 5: ikinci perdenin altında üç onay: erken başladı ✓ uzun çalıştı ✓ notu yükseldi ✓. Kaynak: Pham ve Taylor, 1999.
+- 6: bitiş çizgisi silikleşir, "İLK 10 DAKİKA" büyür (kaydetme anı).
+- 7: üç soru tek tek gelir: nereye oturuyorum · neyi açıyorum · telefon nerede.
+- 8: perde yeniden açılır, "sahne 1: masa" yazar (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Karanlık küçük bir sinema salonu; perdede sade bir çalışma masası görüntüsü.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Small dark empty cinema, the glowing screen shows a simple desk with a lamp, soft projector beam. All key objects clustered large in the RIGHT 40%, presenter
+stands in front of the left and center. Shallow depth of field, subtle film grain. No text, no logos, no people."
+
+ÇEKİM
+- Gün 3 (Motivasyonu bekleme) ile akraba bir konu. İkisinin arasına en az iki video koy.
+- "Neyi hayal ettiklerinde çıktı" kısmını yavaş söyle, merak orada açılıyor.
+- Dikey, 1080p 30 fps, ışık önden, mikrofon 15-20 cm, başta 5 sn sessizlik, gürültülü cihazlar kapalı.
+- Işık, videoyu paylaşacağın saate uysun: gündüz paylaşımı gündüz ışığı, akşam paylaşımı akşam ışığı.
+- Takılırsan dur, 2 saniye bekle, cümleyi baştan söyle. Tekrarları kurguda ben temizlerim.
+
+
+###############################################################
+
+YORGUN LİSTESİ  (Kişisel, yaklaşık 62 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-31
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · içindeki ses → çözüm merakı]
+  İlk 2 sn:   "'Bugün çok yorgunum, yarın yaparım.'"
+  Kişisel:    "Dokuz yıldır vardiyalı çalışıyorum, bu cümleyi iyi bilirim."
+  Merak:      "Buna karşı irade değil, bir liste gerekiyor."
+[B · ters köşe] "Yorgun günün planı, yorgunken yapılmaz."
+[C · sahne] "Saat gece bir. Vardiyadan yeni gelmişsin. Şimdi kendi işin için ne yapabilirsin?"
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+OKUNACAK METİN  (~137 kelime · ~62 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan oku, ekranda tam grafik olacak, sen görünmeyeceksin.
+
+(5 saniye sus)
+
+1 [KAMERA] "Bugün çok yorgunum, yarın yaparım."
+           Dokuz yıldır vardiyalı çalışıyorum, bu cümleyi iyi bilirim.
+           Buna karşı irade değil, bir liste gerekiyor.
+
+2 [SES]    Bazı geceler eve saat birde giriyorum.
+           O saatte zor bir işin başına oturmak gerçekçi değil.
+
+3 [SES]    Ama yorgunken yapılabilecek işler de var.
+           Sorun şu: Yorgun kafa, hangisini yapacağını seçemiyor.
+           Seçemeyince de telefonu eline alıyor.
+
+4 [SES]    O yüzden listeyi dinlenmiş bir günde yaz.
+           Bir kâğıdı ikiye böl.
+
+5 [SES]    Sol tarafa dinç işleri yaz. Düşünmek, yazmak, plan yapmak.
+           Sağ tarafa yorgun işleri yaz. Bir mesaja cevap vermek, masayı toplamak, yarının ilk işini not etmek.
+
+6 [SES]    Sağ taraftaki her iş on dakikada bitmeli.
+           Ve en alta şunu ekle: Bazen doğru iş, uyumaktır.
+
+7 [SES]    Eve yorgun geldiğinde karar vermiyorsun.
+           Sadece sağ taraftan bir satır seçiyorsun.
+
+8 [SES]    "Bugün çok yorgunum" artık bir bahane değil.
+           Sadece hangi tarafa bakacağını söylüyor.
+           Senin yorgun listende ilk sırada ne olurdu? Yoruma yaz.
+
+(3 saniye sus)
+
+YouTube sürümü "...hangi tarafa bakacağını söylüyor." cümlesinde biter. PLAN yok; kapanış yorum sorusu.
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- FERHAT'IN ONAYLAYACAĞI KİŞİSEL CÜMLELER: "Dokuz yıldır vardiyalı çalışıyorum" (kayıtlı bilgi) ve "Bazı geceler eve saat
+  birde giriyorum" (16.00-00.00 vardiyası için bize yazdığın bilgi). Sana uymayan varsa çekimde değiştir.
+- "Ben bu listeyi kullanıyorum" DENMİYOR, çünkü öyle bir şey söylemedin. Gerçekten kullanırsan bir cümle ekleyebilirsin.
+- Araştırma iddiası yok; pratik bir yöntem. "Yorgun kafa seçemiyor" günlük gözlem olarak söyleniyor.
+- Uyku ve yorgunluk hakkında sağlık iddiası yok. İşyeri adı yok.
+
+VİRAL PUAN
+Kanca 5 (izleyenin her akşam kurduğu cümle)
+Merak / açık döngü 4 (nasıl bir liste?)
+Özdeşleşme 5 (vardiyadan eve dönüş)
+Kaydetme / paylaşma 5 (kâğıda çizilecek hazır bir şablon)
+Döngü sonu 5 (ilk cümle son blokta geri geliyor)
+ORTALAMA 4.8
+
+GÖRSEL PLAN (logo yok; güvenli alanlar boş)
+- Kanca (yüz): İLK KAREDEN itibaren büyük yazı "BUGÜN ÇOK YORGUNUM" (sarı kutu).
+- 2: saat 01.00, kapı ve anahtar çizimi.
+- 3: üç iş kutusu dönüp durur, sonra telefon ekranı hepsini kapatır.
+- 4: kâğıt ortadan ikiye bölünür: "DİNÇ" ve "YORGUN".
+- 5: işler iki sütuna tek tek yazılır. Tamamı 3 sn ekranda kalır (ekran görüntüsü alınacak an).
+- 6: "10 dk" etiketi; en alta "uyku ✓" satırı eklenir.
+- 7: parmak sağ sütundan bir satır seçer, onay gelir.
+- 8: baştaki cümle geri gelir, altına ok: "→ sağ taraf" (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Gece yarısı sakin bir ev içi; sağda askıda bir mont, küçük bir lamba, masada katlanmış bir kâğıt.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Calm apartment interior past midnight, a work jacket on a hook, small warm lamp, folded paper on a side table. All key objects clustered large in the RIGHT 40%, presenter
+stands in front of the left and center. Shallow depth of field, subtle film grain. No text, no logos, no people."
+
+ÇEKİM
+- Vardiyadan geldiğin bir gece 01.00'de çekersen en gerçek hâli olur. İlk cümleyi gerçekten yorgunmuş gibi, alçak sesle söyle.
+- "Üç vardiya, üç plan" ile arka arkaya koyma. O, saatleri anlatıyor; bu, enerjiyi.
+- Dikey, 1080p 30 fps, ışık önden, mikrofon 15-20 cm, başta 5 sn sessizlik, gürültülü cihazlar kapalı.
+- Işık, videoyu paylaşacağın saate uysun: gündüz paylaşımı gündüz ışığı, akşam paylaşımı akşam ışığı.
+- Takılırsan dur, 2 saniye bekle, cümleyi baştan söyle. Tekrarları kurguda ben temizlerim.
+
+
+###############################################################
+
+ÜÇ DAKİKALIK İŞ NEDEN BÜTÜN GÜN SÜRÜYOR?  (Zaman yönetimi, yaklaşık 57 sn)
+Seri: İşini Bırakmadan Başla · Hafta 2026-12-31
+===============================================================
+
+KANCA: 3 SEÇENEK
+[A - ÖNERİLEN · çelişki → merak]
+  İlk 2 sn:   "Bir kartpostal yazmak, bütün gün sürebilir."
+  Kırılma:    "Aynı işi meşgul biri üç dakikada bitirir."
+  Merak:      "Farkı yaratan şey, işin kendisi değil."
+[B · doğrudan sen] "Boş günün olduğunda neden hiçbir iş bitmiyor, hiç düşündün mü?"
+[C · ters köşe] "Daha çok zaman, işini bitirmene yardım etmeyebilir. Bazen tam tersi olur."
+
+(Metin A ile başlıyor. B veya C'yi seçersen 1. bloğun yerine onu söyle.)
+
+OKUNACAK METİN  (~125 kelime · ~57 sn)
+---------------------------------------------------------------
+[KAMERA] = kameraya bakarak söyle.  [SES] = kâğıttan oku, ekranda tam grafik olacak, sen görünmeyeceksin.
+
+(5 saniye sus)
+
+1 [KAMERA] Bir kartpostal yazmak, bütün gün sürebilir.
+           Aynı işi meşgul biri üç dakikada bitirir.
+           Farkı yaratan şey, işin kendisi değil.
+
+2 [SES]    Yazar Northcote Parkinson bunu yıllar önce mizahi bir örnekle anlattı.
+           Bütün günü boş olan yaşlı bir hanım, yeğenine kartpostal yollayacak.
+
+3 [SES]    Bir saat kartı arıyor. Bir saat gözlüğünü.
+           Yarım saat adresi. Bir saat on beş dakika ne yazacağını düşünüyor.
+
+4 [SES]    Yirmi dakika da, postaneye giderken şemsiye alsam mı, diye.
+
+5 [SES]    Parkinson'ın cümlesi şu:
+           "İş, ona ayrılan süreyi dolduracak kadar genişler."
+
+6 [SES]    İzin gününde de böyle oluyor. "Bugün boşum, hallederim" diyorsun.
+           Akşam oluyor, iş hâlâ duruyor.
+
+7 [SES]    O yüzden işine boş bir gün verme. Bir bitiş saati ver.
+           Tek iş seç. Kırk dakika kur. Süre bitince, elindeki hâliyle kapat.
+
+8 [SES]    Belki daha çok zamana ihtiyacın yok.
+           Belki o kartpostalı üç dakikada yazman gerekiyor.
+
+(3 saniye sus)
+
+İki sürüm de aynı cümleyle biter. PLAN yok. Açıklamaya soru: "Senin kartpostalın hangi iş?"
+
+BİLGİ KONTROLÜ (videoda geçmez)
+- C. Northcote Parkinson, "Parkinson Yasası" (ilk yazı 19 Kasım 1955, kitap 1957). Kartpostal bölümü kitabın metninden okundu:
+  kart 1 saat, gözlük 1 saat, adres yarım saat, yazmak 1 saat 15 dk, şemsiye kararı 20 dk; meşgul birine toplam 3 dk.
+- Metindeki yer adı videoda geçmiyor. "Postane" uyarlama: asıl metinde yan sokaktaki posta kutusu.
+- Bu bir araştırma değil, mizahi bir gözlem. Metinde "mizahi bir örnekle" sözü kalmalı, "bilim kanıtladı" denmez.
+- Yazının devamı devlet dairelerini hicvediyor. Siyasete çekilmesin diye o kısım hiç anılmıyor.
+- "Kırk dakika" bizim önerimiz, kaynakta yok.
+
+VİRAL PUAN
+Kanca 5 (küçücük iş ile bütün gün çelişkisi)
+Merak / açık döngü 4 (fark neymiş?)
+Özdeşleşme 5 (izin gününde bitmeyen iş)
+Kaydetme / paylaşma 4 (tek cümlelik yasa ve 40 dakika kuralı)
+Döngü sonu 5 (kartpostal ilk cümleye dönüyor)
+ORTALAMA 4.6
+
+GÖRSEL PLAN (logo yok; güvenli alanlar boş)
+- Kanca (yüz): İLK KAREDEN itibaren büyük yazı "3 DAKİKALIK İŞ = 1 GÜN" (sarı kutu).
+- 2: masada boş bir kartpostal, yanında bütün gün boş bir takvim.
+- 3: saat döner, liste birikir: kart 1 sa · gözlük 1 sa · adres 30 dk · yazmak 1 sa 15 dk.
+- 4: şemsiye açılır kapanır, "20 dk" (gülümseten an).
+- 5: tam ekran söz: "İş, ona ayrılan süreyi dolduracak kadar genişler." · C. N. Parkinson (kaydetme anı).
+- 6: "boş gün" kutusunun içinde küçük iş şişip kutuyu doldurur.
+- 7: üç satır: tek iş · 40 dk · süre bitince kapat.
+- 8: kartpostal damgalanır, sayaç "03:00" gösterir (döngü).
+- Kapanış: @ferhat.cerrahligil · Bağımsız Herbalife Distribütörü.
+
+TV SAHNESİ ÖNERİSİ
+Gündüz ışığında eski bir yazı masası; üstünde kartpostal, gözlük ve kapalı bir şemsiye.
+Prompt (EN): "Wide 16:9 cinematic still, photorealistic. Vintage writing desk in soft daylight, a blank postcard, reading glasses and a closed umbrella, nostalgic mood. All key objects clustered large in the RIGHT 40%, presenter
+stands in front of the left and center. Shallow depth of field, subtle film grain. No text, no logos, no people."
+
+ÇEKİM
+- Şemsiye cümlesini hafif gülümseyerek oku, ses olsa da duyulur.
+- "İşler neden hep uzun sürer?" ile arka arkaya koyma: o, süreyi eksik tahmin etmeyi anlatıyor; bu, fazla süre vermeyi.
+- Dikey, 1080p 30 fps, ışık önden, mikrofon 15-20 cm, başta 5 sn sessizlik, gürültülü cihazlar kapalı.
+- Işık, videoyu paylaşacağın saate uysun: gündüz paylaşımı gündüz ışığı, akşam paylaşımı akşam ışığı.
+- Takılırsan dur, 2 saniye bekle, cümleyi baştan söyle. Tekrarları kurguda ben temizlerim.
