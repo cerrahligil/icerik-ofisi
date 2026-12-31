@@ -3,13 +3,13 @@ import cv2,sys,os,subprocess,numpy as np
 sys.path[:0]=[os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','ortak')]
 from zaman import m,ham,SON,N
 from stok import Klip,kes
-from kapanis import Kapanis
+from kapanis import Kapanis,KISI
 HAM,MK,GF,ST,KD,SES,O=sys.argv[1:8];w,h=1080,1920;al=Klip(ST);c=cv2.VideoCapture(HAM);KV=[]
 while 1:
     ok_,g_=c.read()
     if not ok_:break
     KV.append(g_)
-KP=Kapanis(GF,KD,'esra')
+KISI['esra']['golge']='#000000';KP=Kapanis(GF,KD,'esra').L[0]   # sabit fotograf katmani; zemin ve yazilar gfx.html'de (videonun tarzi)
 E=lambda x:1-(1-min(1,max(0,x)))**3
 def aff(g,s,sx,sy,dx,dy):   # ust kenar: duvar deseni yukari uzatilir (basin kadrajda oldugu sahnelerde)
     return cv2.warpAffine(g,np.float32([[s,0,dx-sx*s],[0,s,dy-sy*s]]),(w,h),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
@@ -37,7 +37,9 @@ def kart(z,t,a):   # altta duz kart; ust kenari kaynagin ust kenari
     return (z*(1-A)+G*A).astype('u1')
 def kare(i):
     t=i/30+.001;b,o=f'{GF}/b{i:04d}.png',f'{GF}/t{i:04d}.png'
-    if t>=SON:return ust(KP(t-SON),o)
+    if t>=SON:
+        u=t-SON;q=E((u-.05)/.4);z=1.04+.014*u;W=cv2.warpAffine(KP,np.float32([[z,0,540*(1-z)],[0,z,738-300*z+110*(1-q)]]),(w,h))*min(1,q*1.6);g=cv2.imread(b)[...,:3]*1.
+        return ust((g*(1-W[...,3:]/255)+W[...,:3]).clip(0,255).astype('u1'),o)
     if t<m(2.92):return ust(yuz(t,1.3,0,770,1),o)
     if t<m(4.04):return ust(yuz(t,1.5,m(3.2),800),o)
     if m(7.48)<=t<m(8.82):u=t-m(7.48);return ust((renk(kes(al('salata',2+u),.5,.5,1+.04*u),1.12)*GL).clip(0,255).astype('u1'),o)

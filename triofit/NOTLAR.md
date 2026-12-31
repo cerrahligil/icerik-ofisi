@@ -145,3 +145,4 @@
 - Bazı karelerde saç üst kenardan taşıyor (ham 4,1-5,4 / 6,6-7,6 / 8,4-9,8 / 10,6-11,0): bu anlarda düz kart ya da tam ekran grafik kullanılır. Diğerlerinde duvar yukarı uzatılıp kelime başın arkasına konur. Gözün kapandığı anlar grafikle örtülü.
 - Sonda sabit fotoğraflı `ortak/kapanis.py` kartı + "Takip et". Kapak: `kapak/kapak_vakit.js` (aynı fotoğraf). Söz "spor hocanım" ve "Beslenmede" diye yazıldı (kayıtta son ekler net değil).
 - Kapak v2: Ferhat "kapağı da videonun tarzıyla yap" dedi. `kapak/kapak_video_tarzi.js` (koyu yeşil, arkada büyük sarı kelime); A = sabit fotoğraf, B = videodan kare (`kapak/kare_kisi.py`, kare 106). Seçim Ferhat'ta.
+- Son kart v2: Ferhat "videonun sonunu da düzelt" dedi. Turuncu kart yerine videonun tarzı: koyu yeşil zemin, TrioFit24, aynı sabit fotoğraf, isim ve "Takip et". Gerçek çekim Esra videolarında bu son kullanılır.
