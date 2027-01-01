@@ -1,9 +1,9 @@
-"""TrioFit24 metal logo (altin/gumus, arkadan isikli). python3 metal3d.py <cikti.png> <boy> <ornek> [tam|isaret] [yeni|ilk]   (ilk = ekibin kendi logosu: halter T + yaprak + beyin)"""
+"""TrioFit24 metal logo (altin/gumus, arkadan isikli). python3 metal3d.py <cikti.png> <boy> <ornek> [tam|isaret] [yeni|ilk] [duvar rengi] [yaprak rengi]   (ilk = ekibin kendi logosu: halter T + yaprak + beyin)"""
 import sys,math,numpy as np,bpy
 from mathutils import Vector
 from shapely.geometry import LineString,Polygon,box
 from shapely.ops import unary_union
-O,W,SP=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]);MOD=sys.argv[4] if len(sys.argv)>4 else 'tam';ILK=len(sys.argv)>5 and sys.argv[5]=='ilk'
+O,W,SP=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]);MOD=sys.argv[4] if len(sys.argv)>4 else 'tam';ILK=len(sys.argv)>5 and sys.argv[5]=='ilk';DUV=sys.argv[6] if len(sys.argv)>6 else '24322b';YP=sys.argv[7] if len(sys.argv)>7 else '4fbf6b'
 F1='/usr/share/fonts/opentype/inter/InterDisplay-ExtraBold.otf';F2='/usr/share/fonts/opentype/inter/Inter-SemiBold.otf'
 pah=lambda g,c:g.buffer(-c,join_style=2).buffer(c,join_style=3)      # dis koseleri pahla
 ser=lambda P,w:LineString(P).buffer(w/2,cap_style=2,join_style=2,mitre_limit=9)
@@ -32,10 +32,11 @@ def metal(ad,c,ro,koyu=.24):
     ge=t.nodes.new('ShaderNodeNewGeometry');m2=t.nodes.new('ShaderNodeMapping');m2.inputs['Rotation'].default_value=(0,0,math.radians(-52));m2.inputs['Location'].default_value=(.18,0,0);wv=t.nodes.new('ShaderNodeTexWave');wv.inputs['Scale'].default_value=.36;wv.inputs['Distortion'].default_value=0;cr=t.nodes.new('ShaderNodeValToRGB');L_=lin(c)   # capraz isik gecisi
     cr.color_ramp.elements[0].color=(*[q*koyu for q in L_],1);cr.color_ramp.elements[1].color=(*[min(1,q*1.12) for q in L_],1);cr.color_ramp.elements[0].position=.05;cr.color_ramp.elements[1].position=.80
     t.links.new(ge.outputs['Position'],m2.inputs[0]);t.links.new(m2.outputs[0],wv.inputs['Vector']);t.links.new(wv.outputs[1],cr.inputs[0]);t.links.new(cr.outputs[0],b.inputs['Base Color']);return m
-ALT,GUM=metal('altin','eeb145',.20),metal('gumus','dfe3e6',.20)
+CAN=DUV!='24322b'   # canli zeminde metal daha parlak, hale daha kisik
+ALT,GUM=(metal('altin','ffc81e',.20,.24),metal('gumus','ffffff',.20,.28)) if CAN else (metal('altin','eeb145',.20),metal('gumus','dfe3e6',.20))
 def isikm(c,g):
     m=bpy.data.materials.new('i');m.use_nodes=True;t=m.node_tree;t.nodes.clear();e=t.nodes.new('ShaderNodeEmission');e.inputs[0].default_value=(*c,1);e.inputs[1].default_value=g;o=t.nodes.new('ShaderNodeOutputMaterial');t.links.new(e.outputs[0],o.inputs[0]);return m
-DUZ=metal('duz','e4e7e9',.3,.95);HAL=isikm((1,.50,.16),15)
+DUZ=metal('duz','e4e7e9',.3,.95);HAL=isikm((1,.78,.42),5) if CAN else isikm((1,.50,.16),15)
 Z=.10   # duvardan uzaklik
 def levha(g,m,dx,dy,s,ex=.055,bv=.012,hal=True):
     for kat in((0,1) if hal else (0,)):
@@ -59,14 +60,14 @@ def yazi(t,f,m,x,y,b,ara,ex,hiza='LEFT',hal=True,bv=.006):
         if not kat:bpy.context.view_layer.update();r=o.dimensions.x
     return r
 tam=MOD=='tam';s=.66 if tam else 1.0;dy=(.43 if ILK else .50) if tam else (0 if ILK else .12)
-YSL=metal('yesil','4fbf6b',.22,.34)
+YSL=metal('yesil',YP,.22,.34 if YP=='4fbf6b' else .5)
 for g,m in(((iT,GUM),(iH,ALT),(iY,YSL),(iB,ALT)) if ILK else ((yaprak,GUM),(zihin,ALT),(ag1,GUM),(ag2,ALT),(ag3,GUM))):levha(g,m,0,dy,s)
 if tam:
     a=yazi('TrioFit',F1,GUM,0,-5,.52,1.0,.045,hal=False);b=yazi('24',F1,ALT,0,-5,.52,1.0,.045,hal=False);to=a+b+.035;x=-to/2
     yazi('TrioFit',F1,GUM,x,-.60,.52,1.0,.045);yazi('24',F1,ALT,x+a+.035,-.60,.52,1.0,.045)
     yazi('BESLENME  ·  SPOR  ·  ZİHİN',F2,DUZ,0,-.84,.118,1.22,.012,'CENTER',hal=False,bv=.0015)
 # duvar: ince siva dokusu, koyu yesil
-bpy.ops.mesh.primitive_plane_add(size=14);d=bpy.context.object;m=bpy.data.materials.new('duvar');m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*lin('24322b'),1);b.inputs['Roughness'].default_value=.62
+bpy.ops.mesh.primitive_plane_add(size=14);d=bpy.context.object;m=bpy.data.materials.new('duvar');m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*lin(DUV),1);b.inputs['Roughness'].default_value=.62
 n=t.nodes.new('ShaderNodeTexNoise');n.inputs['Scale'].default_value=26;n.inputs['Detail'].default_value=12;bu=t.nodes.new('ShaderNodeBump');bu.inputs['Strength'].default_value=.16;bu.inputs['Distance'].default_value=.03;t.links.new(n.outputs[0],bu.inputs['Height']);t.links.new(bu.outputs[0],b.inputs['Normal']);d.data.materials.append(m)
 def isik(p,h,b,e,r=(1,1,1),tip='AREA'):
     l=bpy.data.lights.new('l',tip);l.energy=e;l.color=r
@@ -76,7 +77,7 @@ def isik(p,h,b,e,r=(1,1,1),tip='AREA'):
 isik((0,3.1,2.0),(0,.2,0),62,120,(1,.90,.74),'SPOT');isik((-2.6,1.8,4.2),(0,0,0),1.5,46,(1,.96,.9));isik((2.8,-.6,4.4),(0,0,0),1.2,16,(.85,1,.93))
 # metalin yansittigi studyo perdesi: duvari aydinlatmaz
 bpy.ops.mesh.primitive_plane_add(size=9,location=(0,1.2,8.5),rotation=(math.radians(170),0,0));q=bpy.context.object;q.visible_diffuse=False;q.visible_camera=False
-m=bpy.data.materials.new('perde');m.use_nodes=True;t=m.node_tree;t.nodes.clear();e=t.nodes.new('ShaderNodeEmission');e.inputs[1].default_value=1.25;o=t.nodes.new('ShaderNodeOutputMaterial');t.links.new(e.outputs[0],o.inputs[0]);tc=t.nodes.new('ShaderNodeTexCoord');ma=t.nodes.new('ShaderNodeMapping');ma.inputs['Rotation'].default_value=(0,0,math.radians(38));wv=t.nodes.new('ShaderNodeTexWave');wv.inputs['Scale'].default_value=1.15;wv.inputs['Distortion'].default_value=.8;cr=t.nodes.new('ShaderNodeValToRGB');cr.color_ramp.elements[0].color=(.05,.05,.05,1);cr.color_ramp.elements[1].color=(1,.97,.9,1)
+m=bpy.data.materials.new('perde');m.use_nodes=True;t=m.node_tree;t.nodes.clear();e=t.nodes.new('ShaderNodeEmission');e.inputs[1].default_value=2.6 if CAN else 1.25;o=t.nodes.new('ShaderNodeOutputMaterial');t.links.new(e.outputs[0],o.inputs[0]);tc=t.nodes.new('ShaderNodeTexCoord');ma=t.nodes.new('ShaderNodeMapping');ma.inputs['Rotation'].default_value=(0,0,math.radians(38));wv=t.nodes.new('ShaderNodeTexWave');wv.inputs['Scale'].default_value=1.15;wv.inputs['Distortion'].default_value=.8;cr=t.nodes.new('ShaderNodeValToRGB');cr.color_ramp.elements[0].color=(.05,.05,.05,1);cr.color_ramp.elements[1].color=(1,.97,.9,1)
 t.links.new(tc.outputs['Generated'],ma.inputs[0]);t.links.new(ma.outputs[0],wv.inputs[0]);t.links.new(wv.outputs[1],cr.inputs[0]);t.links.new(cr.outputs[0],e.inputs[0]);q.data.materials.append(m)
 wd=bpy.data.worlds.new('w');wd.use_nodes=True;t=wd.node_tree;b=t.nodes['Background'];tc=t.nodes.new('ShaderNodeTexCoord');gr=t.nodes.new('ShaderNodeTexGradient');ma=t.nodes.new('ShaderNodeMapping');ma.inputs['Rotation'].default_value=(0,0,math.radians(-60));cr=t.nodes.new('ShaderNodeValToRGB');cr.color_ramp.elements[0].color=(.01,.015,.012,1);cr.color_ramp.elements[1].color=(.55,.55,.5,1);t.links.new(tc.outputs['Generated'],ma.inputs[0]);t.links.new(ma.outputs[0],gr.inputs[0]);t.links.new(gr.outputs[0],cr.inputs[0]);t.links.new(cr.outputs[0],b.inputs[0]);b.inputs[1].default_value=.35;sc.world=wd
 c=bpy.data.cameras.new('c');c.lens=88 if tam else 70;k=bpy.data.objects.new('c',c);k.location=(0,-.30,6.2);k.rotation_euler=(math.radians(3.0 if tam else 2.8),0,0);sc.collection.objects.link(k);sc.camera=k
