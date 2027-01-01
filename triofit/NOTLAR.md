@@ -209,3 +209,4 @@
 
 ## "Kendine ne yazdın?" kapağı (Meryem)
 - Ferhat avatarlı kapağı gönderdi, aynı düzen avatar yerine Meryem Hanım'ın kırmızı eşarplı fotoğrafıyla yapıldı. Araç: `kapak/kapak_halka.js` (sarı halka, altta büyük TrioFit24 + "Beslenme · Spor · Zihin").
+- v2: Ferhat "el görünmesin" dedi. **Meryem'in kapak fotoğrafında el olmaz.** Kaynak: oturarak çekilen video, kare 349 (gülümsüyor), yandaki el kesim dışında.
