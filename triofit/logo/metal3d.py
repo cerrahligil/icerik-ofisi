@@ -1,9 +1,9 @@
-"""TrioFit24 metal logo (altin/gumus, arkadan isikli). python3 metal3d.py <cikti.png> <boy> <ornek> [tam|isaret] [yeni|ilk] [duvar rengi] [yaprak rengi]   (ilk = ekibin kendi logosu: halter T + yaprak + beyin)"""
+"""TrioFit24 metal logo (altin/gumus, arkadan isikli). python3 metal3d.py <cikti.png> <boy> <ornek> [tam|isaret] [yeni|ilk|uc] [duvar rengi] [yaprak rengi]   (ilk = ekibin kendi logosu: halter T + yaprak + beyin)"""
 import sys,math,numpy as np,bpy
 from mathutils import Vector
 from shapely.geometry import LineString,Polygon,box
 from shapely.ops import unary_union
-O,W,SP=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]);MOD=sys.argv[4] if len(sys.argv)>4 else 'tam';ILK=len(sys.argv)>5 and sys.argv[5]=='ilk';DUV=sys.argv[6] if len(sys.argv)>6 else '24322b';YP=sys.argv[7] if len(sys.argv)>7 else '4fbf6b'
+O,W,SP=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]);MOD=sys.argv[4] if len(sys.argv)>4 else 'tam';ILK=len(sys.argv)>5 and sys.argv[5]=='ilk';UC=len(sys.argv)>5 and sys.argv[5]=='uc';DUV=sys.argv[6] if len(sys.argv)>6 else '24322b';YP=sys.argv[7] if len(sys.argv)>7 else '4fbf6b'
 F1='/usr/share/fonts/opentype/inter/InterDisplay-ExtraBold.otf';F2='/usr/share/fonts/opentype/inter/Inter-SemiBold.otf'
 pah=lambda g,c:g.buffer(-c,join_style=2).buffer(c,join_style=3)      # dis koseleri pahla
 ser=lambda P,w:LineString(P).buffer(w/2,cap_style=2,join_style=2,mitre_limit=9)
@@ -24,6 +24,37 @@ iY=Polygon([c_(*q) for q in bez((222,432),(340,432),(432,520),(424,690))+bez((42
 BY=[[9.5,2],[9.84,2.02],[10.18,2.09],[10.5,2.21],[10.81,2.37],[11.09,2.57],[11.34,2.8],[11.55,3.07],[11.73,3.37],[11.86,3.68],[11.95,4.01],[12,4.36],[12,4.7],[12,5.04],[12,5.39],[12,5.73],[12,6.08],[12,6.42],[12,6.76],[12,7.11],[12,7.45],[12,7.8],[12,8.14],[12,8.48],[12,8.83],[12,9.17],[12,9.51],[12,9.86],[12,10.2],[12,10.55],[12,10.89],[12,11.23],[12,11.58],[12,11.92],[12,12.27],[12,12.61],[12,12.95],[12,13.3],[12,13.64],[12,13.99],[12,14.33],[12,14.67],[12,15.02],[12,15.36],[12,15.71],[12,16.05],[12,16.39],[12,16.74],[12,17.08],[12,17.43],[12,17.77],[12,18.11],[12,18.46],[12,18.8],[12,19.15],[12,19.49],[11.98,19.83],[11.91,20.17],[11.79,20.49],[11.63,20.8],[11.44,21.08],[11.2,21.33],[10.93,21.54],[10.64,21.72],[10.32,21.86],[9.99,21.95],[9.65,21.99],[9.31,21.99],[8.97,21.94],[8.64,21.84],[8.32,21.7],[8.03,21.52],[7.77,21.3],[7.54,21.04],[7.34,20.76],[7.19,20.45],[7.08,20.13],[6.89,19.97],[6.55,20],[6.2,19.98],[5.87,19.92],[5.54,19.81],[5.23,19.66],[4.95,19.46],[4.69,19.23],[4.47,18.97],[4.29,18.68],[4.15,18.36],[4.05,18.03],[4,17.69],[4,17.35],[4.05,17.01],[3.9,16.8],[3.59,16.65],[3.29,16.47],[3.02,16.26],[2.78,16.02],[2.56,15.75],[2.38,15.46],[2.23,15.15],[2.11,14.83],[2.04,14.49],[2,14.15],[2,13.81],[2.05,13.47],[2.13,13.13],[2.24,12.81],[2.4,12.5],[2.59,12.22],[2.81,11.95],[3.06,11.72],[3.33,11.51],[3.63,11.33],[3.59,11.12],[3.39,10.84],[3.22,10.54],[3.1,10.22],[3.03,9.88],[3,9.54],[3.02,9.2],[3.08,8.86],[3.19,8.54],[3.35,8.23],[3.54,7.95],[3.77,7.69],[4.04,7.47],[4.33,7.29],[4.64,7.15],[4.97,7.06],[5.02,6.79],[5,6.44],[5.03,6.1],[5.11,5.77],[5.23,5.45],[5.4,5.15],[5.6,4.87],[5.84,4.62],[6.12,4.42],[6.41,4.25],[6.73,4.12],[7.05,4.01],[7.14,3.68],[7.27,3.36],[7.45,3.07],[7.66,2.8],[7.91,2.57],[8.19,2.37],[8.5,2.21],[8.82,2.09],[9.16,2.02]];b_=lambda P,a:[c_(553+(24.0-x+.75 if a else x-.75)*11.6,424+y*11.6) for x,y in P]
 KI=[bez((5.9,9.6),(7.4,9.4),(8.5,10.1),(8.8,11.5)),bez((6.1,15.6),(7.4,16.1),(8.7,15.7),(9.4,14.6)),bez((8.7,5.9),(8.9,6.9),(9.6,7.5),(10.6,7.6))]
 iB=unary_union([Polygon(b_(BY,a)).buffer(0).difference(unary_union([LineString(b_(q,a)).buffer(.019) for q in KI])) for a in(0,1)])
+# uc bicimden T (sade.js A) + ic ayrinti: yaprak damari, labirent, agirlik plakalari
+d_=lambda x,y:((x-500)/318,(513-y)/318);yy_=lambda cx,cy,q,a,b,n=40:[d_(cx+q*math.cos(t),cy+q*math.sin(t)) for t in np.radians(np.linspace(a,b,n))]
+uY=Polygon([d_(192,205)]+yy_(312,377,172,-90,0)+[d_(484,497)]+yy_(364,325,172,90,180))
+SL=lambda P,w:LineString([d_(*q) for q in P]).buffer(w/318/2)
+uY=uY.difference(unary_union([SL([(520,533),(262,275)],17),SL([(412,425),(412,318)],13),SL([(412,425),(305,425)],13),SL([(345,358),(345,268)],13),SL([(345,358),(255,358)],13)]))
+YL=lambda q,a,b:LineString(yy_(662,351,q,a,b,90)).buffer(.024);IS=lambda t,q1,q2:LineString([d_(662+q*math.cos(math.radians(t)),351+q*math.sin(math.radians(t))) for q in(q1,q2)]).buffer(.024)
+uD=Polygon(yy_(662,351,146,0,360,160)).difference(unary_union([YL(112,-75,255),YL(72,105,435),IS(90,112,150),IS(-90,72,112),Polygon(yy_(662,351,30,0,360,60))]))   # labirent: giristen merkeze
+pl_=lambda x0,y0,x1,y1,q=.045:box(*d_(x0,y1),*d_(x1,y0)).buffer(-q).buffer(q)
+kb=Polygon(yy_(500,722,142,0,360,160)).intersection(box(*d_(300,842),*d_(700,500)))   # girya: govde + kulp, T'nin govdesi
+kl=Polygon([d_(392,529),d_(608,529),d_(634,565),d_(590,680),d_(410,680),d_(366,565)]).buffer(-.04).buffer(.04);ki=Polygon([d_(428,569),d_(572,569),d_(584,582),d_(560,622),d_(440,622),d_(416,582)]).buffer(-.02).buffer(.02)
+uB=unary_union([kb,kl]).buffer(.02).buffer(-.04).buffer(.02).difference(ki)
+from shapely import affinity
+if UC:   # giryanin uzerine 24 (gercek agirlik boyu + isim)
+    from fontTools.ttLib import TTFont;from fontTools.pens.recordingPen import DecomposingRecordingPen
+    tf=TTFont(F1);gs=tf.getGlyphSet();cm=tf.getBestCmap();em=tf['head'].unitsPerEm;x0=0;say=[]
+    for ch in '24':
+        pn=DecomposingRecordingPen(gs);gs[cm[ord(ch)]].draw(pn);R=[];cur=None
+        for op,ar in pn.value:
+            if op=='moveTo':R.append([ar[0]]);cur=ar[0]
+            elif op=='lineTo':R[-1].append(ar[0]);cur=ar[0]
+            elif op=='curveTo':R[-1]+=bez(cur,*ar);cur=ar[-1]
+            elif op=='qCurveTo':
+                pts=list(ar)
+                for i in range(len(pts)-1):
+                    c0=pts[i];e0=pts[-1] if i==len(pts)-2 else ((c0[0]+pts[i+1][0])/2,(c0[1]+pts[i+1][1])/2)
+                    R[-1]+=[tuple((1-t)**2*cur[j]+2*t*(1-t)*c0[j]+t*t*e0[j] for j in(0,1)) for t in np.linspace(.1,1,10)];cur=e0
+        g=Polygon()
+        for q in R:g=g.symmetric_difference(Polygon(q).buffer(0))
+        say.append(affinity.translate(g,x0,0));x0+=gs[cm[ord(ch)]].width*.97
+    say=unary_union(say);b_=say.bounds;f_=104/318/(b_[3]-b_[1]);say=affinity.scale(say,f_,f_,origin=(0,0));b_=say.bounds;mx,my=d_(500,733)
+    uB=uB.difference(affinity.translate(say,mx-(b_[0]+b_[2])/2,my-(b_[1]+b_[3])/2).buffer(.004))
 bpy.ops.wm.read_factory_settings(use_empty=True);sc=bpy.context.scene;lin=lambda c:[((int(c[i:i+2],16)/255+.055)/1.055)**2.4 for i in(0,2,4)]
 def metal(ad,c,ro,koyu=.24):
     m=bpy.data.materials.new(ad);m.use_nodes=True;t=m.node_tree;b=t.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*lin(c),1);b.inputs['Metallic'].default_value=1;b.inputs['Roughness'].default_value=ro
@@ -59,9 +90,9 @@ def yazi(t,f,m,x,y,b,ara,ex,hiza='LEFT',hal=True,bv=.006):
         cu.materials.append(HAL if kat else m);o=bpy.data.objects.new('t',cu);sc.collection.objects.link(o);o.location=(x,y,(Z+ex) if not kat else Z-.03)
         if not kat:bpy.context.view_layer.update();r=o.dimensions.x
     return r
-tam=MOD=='tam';s=.66 if tam else 1.0;dy=(.43 if ILK else .50) if tam else (0 if ILK else .12)
-YSL=metal('yesil',YP,.22,.34 if YP=='4fbf6b' else .5)
-for g,m in(((iT,GUM),(iH,ALT),(iY,YSL),(iB,ALT)) if ILK else ((yaprak,GUM),(zihin,ALT),(ag1,GUM),(ag2,ALT),(ag3,GUM))):levha(g,m,0,dy,s)
+tam=MOD=='tam';s=.66 if tam else 1.0;dy=(.43 if ILK or UC else .50) if tam else (0 if ILK or UC else .12)
+YSL=metal('yesil',YP if YP!='g' else 'ffffff',.22,.34 if YP=='4fbf6b' else .5)
+for g,m in(((iT,GUM),(iH,ALT),(iY,YSL),(iB,ALT)) if ILK else ((uY,GUM if YP=='g' else YSL),(uD,ALT),(uB,GUM)) if UC else ((yaprak,GUM),(zihin,ALT),(ag1,GUM),(ag2,ALT),(ag3,GUM))):levha(g,m,0,dy,s)
 if tam:
     a=yazi('TrioFit',F1,GUM,0,-5,.52,1.0,.045,hal=False);b=yazi('24',F1,ALT,0,-5,.52,1.0,.045,hal=False);to=a+b+.035;x=-to/2
     yazi('TrioFit',F1,GUM,x,-.60,.52,1.0,.045);yazi('24',F1,ALT,x+a+.035,-.60,.52,1.0,.045)
