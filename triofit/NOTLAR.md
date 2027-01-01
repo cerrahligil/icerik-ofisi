@@ -206,3 +206,6 @@
 - Ferhat bitmiş, grafikli bir video (478x850, 21,6 sn) ve başörtülü 3D avatar resmi gönderdi: "bu videoya avatarı ekle". İçerik biraz küçültülüp yukarı alındı, altta sarı halkalı dairede avatar konuşuyor (`meryem_04_besin_ogesi/avatar.py`: ağız sese göre açılır, göz kırpar). Sahne ve ses aynı.
 - **Kapakta Meryem Hanım = kırmızı eşarplı, mikrofonlu kare** (ayakta çekim videosu, kare 243). Desenli eşarplı eski fotoğraf Zeynep Hanım'ındır, karıştırma.
 - `kapak_video_tarzi.js` yeni ayar: `golge` (alttaki karartmanın yüksekliği).
+
+## "Kendine ne yazdın?" kapağı (Meryem)
+- Ferhat avatarlı kapağı gönderdi, aynı düzen avatar yerine Meryem Hanım'ın kırmızı eşarplı fotoğrafıyla yapıldı. Araç: `kapak/kapak_halka.js` (sarı halka, altta büyük TrioFit24 + "Beslenme · Spor · Zihin").
