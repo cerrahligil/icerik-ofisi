@@ -30,4 +30,4 @@ def isaret(zemin,tek=None):
 def svg(ic,z):return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">'+(f'<rect width="1000" height="1000" fill="{z}"/>' if z else '')+ic+'</svg>'
 def tam(z,zem,ya,tek=None):return svg(f'<g transform="translate(150 14) scale(.70)">{isaret(zem,tek)}</g>'+yazi('TrioFit24',500,774,92,[ya]*7+[tek or SA]*2,-3)+yazi('BESLENME',346,862,25,tek or YE,5,'Inter-SemiBold')+yazi('SPOR',556,862,25,tek or SA,5,'Inter-SemiBold')+yazi('ZİHİN',710,862,25,tek or MO,5,'Inter-SemiBold'),z)
 o=sys.argv[1]
-for ad,s in {'Tam':tam(Z,Z,W),'Profil':svg(f'<g transform="translate(-50 -78) scale(1.10)">{isaret(Z)}</g>',Z),'TekRenk':tam('#ffffff','#ffffff',Z,Z)}.items():open(f'{o}/TrioFit24_Logo_Vektor_{ad}_v1.svg','w').write(s)
+for ad,s in {'Tam':tam(Z,Z,W),'Profil':svg(f'<g transform="translate(10 6) scale(.98)">{isaret(Z)}</g>',Z),'TekRenk':tam('#ffffff','#ffffff',Z,Z)}.items():open(f'{o}/TrioFit24_Logo_Vektor_{ad}_v1.svg','w').write(s)
