@@ -153,3 +153,10 @@
 - Sıra: `zaman.py` (zaman.js üretir) → `gfx.js` → `ses.py` → `foto.py` → `kurgu.py ... parca` (4 parça aynı anda, sonra birleştir; ~1,5 dk).
 - Açık soru: son cümle "yarın tabağındaki duygularınla tanışıyoruz"; o konunun kaydı henüz gelmedi.
 - v6 + Kapak v4: Ferhat "Zeynep hocanın resmi yuvarlak daire içinde olsun" dedi. **Kural:** Zeynep Hanım'ın fotoğrafı hep sarı halkalı daire içinde, kendi zeminiyle gösterilir (videoda `kurgu.py`, kapakta `daire:{cy,r}`). `foto.py` artık gerekmiyor.
+
+## Esra 13: "Telefonu bırakma" (2027-01-01)
+- Klasör: `esra_13_telefonu_birakma/`. 37,0 sn, -15 LUFS. Kaynak 720p: önce 1080x1920 dik `up.mp4` yapılır, `kurgu.py` onu alır.
+- Hareket (ham 2-13,4 sn) bütün bedenle gösterilir, bacaklara bakması hareketin parçasıdır. Telefondan okuduğu yer (13,65-29 sn) yalnız ses + grafik. 29 sn sonrası kameraya bakıyor, görünür.
+- Kapanış "Takip et" değil "Mesaj gönder: BİLGİ" (konuşmadaki çağrı bu).
+- Reklam olarak kullanılacaksa önce Meta kurallarına göre bakılır.
+- Kapak: A sabit fotoğraf, B videodan kare. `kapak_video_tarzi.js` yeni ayar: `ky` (baş üstünün yeri).
