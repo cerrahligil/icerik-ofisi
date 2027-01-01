@@ -184,3 +184,10 @@
 - Ferhat'ın kararı: çizgi film gibi animasyon **olmasın**. Hareketler yüzsüz, tek renk **grafik figürle** (piktogram) gösterilir; çizim kodu `gfx.html` içinde (`yan`, `on_`, `ayak`).
 - Stok çamaşır makinesinde marka kadraj dışında tutulur (Coverr preparing-a-washing-machine, yalnız 15.9. sn sonrası, sağ taraf).
 - Kapanış: Esra 12/13 ile aynı (koyu yeşil, TrioFit24, sabit fotoğraf, Takip et).
+- v3: açılıştaki "ÇAMAŞIR" yazısında Ç/Ş çengelleri kesikti, düzeltildi. `.ark` ve kapak `.k` sınıfında `padding-bottom:.18em` şart (Ç, Ş, Ğ olan büyük kelimeler).
+
+## Esra 7 yeni tarz: Çocuğunla oyuna gir (v2)
+- Klasör: `esra_07_yeni_tarz/`. Aynı ses kaydı, 31,5 sn. Teslim: `TrioFit24_Esra_07_Oyun_v2.mp4` + `Kapak_v2.png`.
+- 3D çocuk karakteri çıktı. Yetişkin ve çocuk yüzsüz grafik figür (`grup`, `coc`, `kos`, `koltuk`, `balon` gfx.html içinde). Çocuk daha kısa ve açık yeşil.
+- Gerçek görüntü: oyuncak hayvanlar (çocuk kadrajda değil) ve balonla oynayan anne-kız (Coverr). Küçük çocuk yüzü kullanılmaz.
+- Kapanış: yorum yazılıyor → Paylaşıldı, sonra Esra'nın sabit fotoğraflı takip ekranı.
