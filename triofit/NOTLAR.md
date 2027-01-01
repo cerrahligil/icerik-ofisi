@@ -193,3 +193,7 @@
 - Kapanış: yorum yazılıyor → Paylaşıldı, sonra Esra'nın sabit fotoğraflı takip ekranı.
 - **Ferhat: "TrioFit24 Takip et olsun sonda."** Esra videolarının kapanış butonu "TrioFit24 Takip et" → "✓ TrioFit24 takip ediliyor". Yalın "Takip et" yazma. Güncel teslimler: `Esra_06_Camasir_v4`, `Esra_07_Oyun_v3`.
 - Zeynep 1 Kapak v5: Ferhat'ın isteğiyle kapak yazısı "O elindeki NE?" oldu (önceki: "Dur, bir saniye. ACIKTIN MI?"). Daire ayarı v4 ile aynı.
+
+## Esra 1 (evde spor salonu): yeni tarz kapak (v5)
+- Ferhat bu videoda yalnızca **kapak** istedi, video değişmedi (`Evde_Hareket_v4` geçerli). Kapak: "En yakın spor salonu NEREDE?" (z 1.27, ky 590, punto 206).
+- Ders: Ferhat bir videoyu hatırlatıp ne istediğini yazmazsa kurguya başlamadan önce sor.
