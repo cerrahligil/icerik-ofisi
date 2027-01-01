@@ -166,3 +166,9 @@
 - Zeynep 1 yeni tarzı. Üzgün = gri, kutlama = renkli. Fotoğraf yalnız "Bu bir kusur değil" anında, sarı halkalı daire içinde; takip ekranında fotoğraf yok.
 - Defterdeki kelimeler (Yorgun, Neşeli, Özlem) ve çikolata/pasta örnektir, kayıtta geçmez.
 - Ek Coverr klipleri: putting-sprinkles-on-a-cake-4710, boiling-vegetable-soup-6177, handwriting-a-note-8044.
+
+## Zeynep 2 v2: nefes molası, yeni tarz (`zeynep_02_yeni_tarz/`, 2027-01-01)
+- Ferhat aynı kaydı (WA0041) yeniden gönderdi; Zeynep 1 gibi yeni temada yapıldı. Eski sürüm `zeynep_02_nefes/`. Paylaşım metni aynı.
+- Nefes halkası `gfx.html` `halka()`: 4'e kadar büyür, 5'e kadar küçülür. Omuz çizimi sade, yüz ifadesi yok (çizgi film görünümü Zeynep'te istenmiyor).
+- Fotoğraf yalnız "O fikir DURUNCA gelir" anında, daire içinde. Büyük yazı stoktaki kişinin yüzüne denk getirilmez.
+- Kapak v2: `kapak_video_tarzi.js`, punto 164.
