@@ -191,3 +191,4 @@
 - 3D çocuk karakteri çıktı. Yetişkin ve çocuk yüzsüz grafik figür (`grup`, `coc`, `kos`, `koltuk`, `balon` gfx.html içinde). Çocuk daha kısa ve açık yeşil.
 - Gerçek görüntü: oyuncak hayvanlar (çocuk kadrajda değil) ve balonla oynayan anne-kız (Coverr). Küçük çocuk yüzü kullanılmaz.
 - Kapanış: yorum yazılıyor → Paylaşıldı, sonra Esra'nın sabit fotoğraflı takip ekranı.
+- **Ferhat: "TrioFit24 Takip et olsun sonda."** Esra videolarının kapanış butonu "TrioFit24 Takip et" → "✓ TrioFit24 takip ediliyor". Yalın "Takip et" yazma. Güncel teslimler: `Esra_06_Camasir_v4`, `Esra_07_Oyun_v3`.
