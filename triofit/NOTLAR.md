@@ -210,3 +210,9 @@
 ## "Kendine ne yazdın?" kapağı (Meryem)
 - Ferhat avatarlı kapağı gönderdi, aynı düzen avatar yerine Meryem Hanım'ın kırmızı eşarplı fotoğrafıyla yapıldı. Araç: `kapak/kapak_halka.js` (sarı halka, altta büyük TrioFit24 + "Beslenme · Spor · Zihin").
 - v2: Ferhat "el görünmesin" dedi. **Meryem'in kapak fotoğrafında el olmaz.** Kaynak: oturarak çekilen video, kare 349 (gülümsüyor), yandaki el kesim dışında.
+
+## Zeynep 5: "Bugün nasıl geçti?" (`zeynep_05_nasil_gecti/`)
+- 37,4 sn, Zeynep yeni tarzı, program daveti. Fotoğraf yalnız "Bugün nasıl geçti?" anında, daire içinde.
+- Kapanış "Takip et" değil "Mesaj gönder: BİLGİ" (konuşmadaki çağrı bu, Esra 13 ile aynı). Reklam olacaksa önce Meta kurallarına bakılır.
+- Plan kartındaki saatler, "Kahvaltıda/Akşam ne yedin?" balonları ve arama ekranı eklemedir, kayıtta geçmez.
+- Coverr: conference-meeting-9389 (silüet), rush-hour-traffic-5496, salata, makarna. Trafik koyu olduğu için `tara.py` onu siyah sayar; gözle bakıldı.
