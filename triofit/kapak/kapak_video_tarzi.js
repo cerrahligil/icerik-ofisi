@@ -12,6 +12,6 @@ fs.writeFileSync(W+'/kv.html',`<!doctype html><meta charset=utf-8><style>@font-f
 i{font-family:IS;font-weight:400;color:#ffd21f}</style>
 ${T=='foto'?'<div class="a z"></div>':'<img src=arka.png class=a style="left:0;top:0"><div class=a style="inset:0;background:linear-gradient(#06110bd9,#06110b80 45%,#06110b30 70%)"></div>'}
 <div class="a c" style="top:232px;font-size:104px;letter-spacing:-.03em">${S.ust}</div><div class="a c k" style="top:362px;font-size:${S.punto}px">${S.b[0]}</div><div class="a c k" style="top:582px;font-size:${S.punto}px">${S.b[1]}</div>
-${daire||kisi}<div class=a style="left:0;right:0;bottom:0;height:${S.daire?420:760}px;background:linear-gradient(transparent,#06110bd0 45%,#06110b)"></div>
+${daire||kisi}<div class=a style="left:0;right:0;bottom:0;height:${S.golge||(S.daire?420:760)}px;background:linear-gradient(transparent,#06110bd0 45%,#06110b)"></div>
 <div class="a c" style="top:1530px;font-size:0"><span style="display:inline-block;background:#1c6e41;border-radius:99px;font-size:62px;padding:14px 40px">TrioFit<span style="color:#ffd21f">24</span></span></div><div class="a c" style="top:1408px;font-family:IS;font-weight:400;font-size:100px;color:#ffd21f;text-shadow:0 4px 18px #000c">${S.ad}</div>`);
 await p.goto('file://'+W+'/kv.html');await p.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()))});await p.waitForTimeout(200);await p.screenshot({path:O});await b.close()})()

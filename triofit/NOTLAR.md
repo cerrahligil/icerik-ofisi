@@ -201,3 +201,8 @@
 
 ## Esra 2 (banyo): yeni tarz kapak (v5)
 - Yalnızca kapak yenilendi, video aynı (`Esra_02_Banyo.mp4`). "Dişini fırçalarken AYAKLARIN NE YAPIYOR?" (z 1.16, ky 765, punto 160, ikinci satır 34 px yukarıda).
+
+## Meryem 4: Besin ögesi, avatarlı (v1)
+- Ferhat bitmiş, grafikli bir video (478x850, 21,6 sn) ve başörtülü 3D avatar resmi gönderdi: "bu videoya avatarı ekle". İçerik biraz küçültülüp yukarı alındı, altta sarı halkalı dairede avatar konuşuyor (`meryem_04_besin_ogesi/avatar.py`: ağız sese göre açılır, göz kırpar). Sahne ve ses aynı.
+- **Kapakta Meryem Hanım = kırmızı eşarplı, mikrofonlu kare** (ayakta çekim videosu, kare 243). Desenli eşarplı eski fotoğraf Zeynep Hanım'ındır, karıştırma.
+- `kapak_video_tarzi.js` yeni ayar: `golge` (alttaki karartmanın yüksekliği).
