@@ -217,3 +217,7 @@
 - Plan kartındaki saatler, "Kahvaltıda/Akşam ne yedin?" balonları ve arama ekranı eklemedir, kayıtta geçmez.
 - Coverr: conference-meeting-9389 (silüet), rush-hour-traffic-5496, salata, makarna. Trafik koyu olduğu için `tara.py` onu siyah sayar; gözle bakıldı.
 - Kapak v2: Ferhat'ın isteğiyle kapak yazısı "Kimse bunu SORMUYOR" (önceki: "Bugün NASIL GEÇTİ?").
+
+## Logo (`logo/logo.js`)
+- Ferhat'ın gönderdiği logo (T = halter, yaprak = beslenme, beyin = zihin) aynı fikirle yenilendi: halter sarı, yeşil videolardaki yeşil, beyin dolu çizim, isim "TrioFit24".
+- `TrioFit24_Logo_Profil` (yazısız, profil resmi), `_Tam` (yazılı), `_Seffaf` (zeminsiz, yalnız koyu zemin üstüne). Videolara henüz eklenmedi; Ferhat onaylarsa eklenir.
