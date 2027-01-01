@@ -172,3 +172,9 @@
 - Nefes halkası `gfx.html` `halka()`: 4'e kadar büyür, 5'e kadar küçülür. Omuz çizimi sade, yüz ifadesi yok (çizgi film görünümü Zeynep'te istenmiyor).
 - Fotoğraf yalnız "O fikir DURUNCA gelir" anında, daire içinde. Büyük yazı stoktaki kişinin yüzüne denk getirilmez.
 - Kapak v2: `kapak_video_tarzi.js`, punto 164.
+
+## Zeynep 4: "Tek molan yemek miydi?" (`zeynep_04_tek_mola/`, 2027-01-01)
+- 36,5 sn, Zeynep yeni tarzı. Fotoğraf yalnız "Bugün kendine sor / Aslında neye ihtiyacın vardı?" bölümünde, daire içinde.
+- Kayıtta "koşturdun/koşturdum" ve "yorgunsan/yoğunsan" net ayrılmıyor; anlama göre "koşturdun" ve "yorgunsan" yazıldı.
+- Mesajlaşma ("Yanındayım"), uyku/yürüyüş/çay/sessizlik kartları ve "+1 iş" etiketleri eklemedir, kayıtta geçmez.
+- Coverr: going-up-the-stairs-3911, eating-gnocchi-pasta-7594, chilling-on-a-hammock-3211, salata, tea-at-home-1182.
