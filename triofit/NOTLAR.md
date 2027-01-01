@@ -226,3 +226,4 @@
 - Denenip bırakılanlar: kabartmalı taş küre (ekmeğe benzedi), kesikli küre (yüze benzedi), yuvarlak filiz.
 - **İlk logonun metal hâli:** Ferhat "ilk logoyu böyle yapabilir miyiz" dedi. `metal3d.py <çıktı> <boy> <örnek> tam|isaret ilk`. Şekil ekibin logosuyla aynı; T gümüş, halter ve beyin altın, yaprak yeşil metal. Teslim: `TrioFit24_Logo_Ilk_Metal_Tam_v1`, `_Profil_v1`.
 - Ferhat arka fonu canlı yeşil istedi: `... tam|isaret ilk 00a84f 0a6b38` (duvar, yaprak). Canlı zeminde ışık kısık, metal daha parlak. Teslim: `TrioFit24_Logo_Yesil_Tam_v1`, `_Profil_v1`.
+- **Sade taslaklar (`logo/sade.js`):** Ferhat healf, bhq, FIBO, HYROX örneklerini gönderdi; düz, resimsiz 3 taslak: A üç biçimden T (yaprak köşesi, daire, blok), B birleşik "tf", C isim içinde üç işaret. `teslim/TrioFit24_Logo_Sade_Taslaklar_v1.png`. Seçim bekleniyor.
