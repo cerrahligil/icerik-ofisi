@@ -197,3 +197,4 @@
 ## Esra 1 (evde spor salonu): yeni tarz kapak (v5)
 - Ferhat bu videoda yalnızca **kapak** istedi, video değişmedi (`Evde_Hareket_v4` geçerli). Kapak: "En yakın spor salonu NEREDE?" (z 1.27, ky 590, punto 206).
 - Ders: Ferhat bir videoyu hatırlatıp ne istediğini yazmazsa kurguya başlamadan önce sor.
+- `esra_01_yeni_tarz/`: videonun yarım kalan yeni tarz denemesi. Ferhat istemedi, **teslim edilmedi**; istemeden devam etme.
