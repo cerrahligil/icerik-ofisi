@@ -160,3 +160,9 @@
 - Kapanış "Takip et" değil "Mesaj gönder: BİLGİ" (konuşmadaki çağrı bu).
 - Reklam olarak kullanılacaksa önce Meta kurallarına göre bakılır.
 - Kapak: A sabit fotoğraf, B videodan kare. `kapak_video_tarzi.js` yeni ayar: `ky` (baş üstünün yeri).
+
+## Zeynep 3: "Üzgünken ne yersin?" (`zeynep_03_tabak_duygu/`, 2027-01-01)
+- 31 sn. Zeynep 1'in sonunda söz verilen konu ("yarın tabağındaki duygularınla tanışıyoruz"); Zeynep 1'den hemen sonra paylaşılır. Zeynep 1'in son cümlesi kalabilir.
+- Zeynep 1 yeni tarzı. Üzgün = gri, kutlama = renkli. Fotoğraf yalnız "Bu bir kusur değil" anında, sarı halkalı daire içinde; takip ekranında fotoğraf yok.
+- Defterdeki kelimeler (Yorgun, Neşeli, Özlem) ve çikolata/pasta örnektir, kayıtta geçmez.
+- Ek Coverr klipleri: putting-sprinkles-on-a-cake-4710, boiling-vegetable-soup-6177, handwriting-a-note-8044.
