@@ -178,3 +178,9 @@
 - Kayıtta "koşturdun/koşturdum" ve "yorgunsan/yoğunsan" net ayrılmıyor; anlama göre "koşturdun" ve "yorgunsan" yazıldı.
 - Mesajlaşma ("Yanındayım"), uyku/yürüyüş/çay/sessizlik kartları ve "+1 iş" etiketleri eklemedir, kayıtta geçmez.
 - Coverr: going-up-the-stairs-3911, eating-gnocchi-pasta-7594, chilling-on-a-hammock-3211, salata, tea-at-home-1182.
+
+## Esra 6 yeni tarz: Bir makine çamaşır (v2)
+- Klasör: `esra_06_yeni_tarz/`. Aynı ses kaydı, 31 sn. Teslim: `TrioFit24_Esra_06_Camasir_v2.mp4` + `Kapak_v2.png`.
+- Ferhat'ın kararı: çizgi film gibi animasyon **olmasın**. Hareketler yüzsüz, tek renk **grafik figürle** (piktogram) gösterilir; çizim kodu `gfx.html` içinde (`yan`, `on_`, `ayak`).
+- Stok çamaşır makinesinde marka kadraj dışında tutulur (Coverr preparing-a-washing-machine, yalnız 15.9. sn sonrası, sağ taraf).
+- Kapanış: Esra 12/13 ile aynı (koyu yeşil, TrioFit24, sabit fotoğraf, Takip et).
