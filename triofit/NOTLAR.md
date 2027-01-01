@@ -221,3 +221,4 @@
 ## Logo (`logo/logo.js`)
 - Ferhat'ın gönderdiği logo (T = halter, yaprak = beslenme, beyin = zihin) aynı fikirle yenilendi: halter sarı, yeşil videolardaki yeşil, beyin dolu çizim, isim "TrioFit24".
 - `TrioFit24_Logo_Profil` (yazısız, profil resmi), `_Tam` (yazılı), `_Seffaf` (zeminsiz, yalnız koyu zemin üstüne). Videolara henüz eklenmedi; Ferhat onaylarsa eklenir.
+- Ferhat "aynısı oldu sanki" dedi: 3 yeni fikir + şimdiki logo tek sayfada (`logo/secenekler.js`, `teslim/TrioFit24_Logo_Secenekler_v1.png`). Seçim bekleniyor. "T24" kısaltması kullanılmaz (haber sitesi).
