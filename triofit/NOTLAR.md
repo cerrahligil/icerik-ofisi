@@ -216,3 +216,4 @@
 - Kapanış "Takip et" değil "Mesaj gönder: BİLGİ" (konuşmadaki çağrı bu, Esra 13 ile aynı). Reklam olacaksa önce Meta kurallarına bakılır.
 - Plan kartındaki saatler, "Kahvaltıda/Akşam ne yedin?" balonları ve arama ekranı eklemedir, kayıtta geçmez.
 - Coverr: conference-meeting-9389 (silüet), rush-hour-traffic-5496, salata, makarna. Trafik koyu olduğu için `tara.py` onu siyah sayar; gözle bakıldı.
+- Kapak v2: Ferhat'ın isteğiyle kapak yazısı "Kimse bunu SORMUYOR" (önceki: "Bugün NASIL GEÇTİ?").
