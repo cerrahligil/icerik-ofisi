@@ -43,8 +43,8 @@ function arka(t){let o='';const Z=D('','','zem');
  if(sn(t,10.61,14.98)){let g=[10.65,11.86].map(m),sec=t<m(11.84)?0:1,cx=t<m(12.1)?L(1000,330,E((t-m(10.7))/.4)):L(330,800,E((t-m(12.1))/.35));o=Z+D(`top:300px;opacity:${E((t-m(10.61))/.22)}`,sec?'Yoksa elin <i>kendiliğinden mi?</i>':'Acıktın <i>mı?</i>','c bas');if(t>=m(12.1))sec=t<m(12.3)?-1:1;
   [['catal','Acıktım'],['el','Elim gitti']].forEach(([a,s],i)=>{let p=B((t-m(10.61)-i*.1)/.3),v=i==sec;o+=D(`left:${90+i*465}px;top:${500+(1-p)*80}px;width:435px;height:520px;opacity:${Math.min(1,p)};transform:scale(${v?1.04:1});color:${v?'#0c2417':'#fff'};${v?'background:linear-gradient(#ffe25e,#ffc81a);border-color:#fff':''};padding-top:80px`,lu(a,230,1.4)+`<div style="font-size:62px;letter-spacing:-.03em;margin-top:56px">${s}</div>`,'kr')});return o+ok(cx,930,1.3)}
  if(sn(t,18.99,23.08))return Z+bsl(t,18.99,t<m(20.96)?'O <i>küçük an</i>':'Bir şey <i>anlatıyor</i>',232);
- if(sn(t,23.08,27.89)){if(t<m(26.23)){let q=E((t-m(23.3))/.25);return Z+(q>0?D(`top:318px;opacity:${q};font-size:226px;transform:scale(${1.18-.18*q+.012*(t-m(23.3))})`,'ZEYNEP','c ark'):'')}
-  let q=E((t-m(26.23))/.25);return Z+D(`top:330px;opacity:${q};font-size:200px;letter-spacing:-.045em;transform:scale(${1.15-.15*q+.012*(t-m(26.23))})`,'TrioFit<u>24</u>','c lg')}
+ if(sn(t,23.08,27.89)){if(t<m(26.23)){let q=E((t-m(23.3))/.25);return Z+(q>0?D(`top:262px;opacity:${q};font-size:226px;transform:scale(${1.18-.18*q+.012*(t-m(23.3))})`,'ZEYNEP','c ark'):'')}
+  let q=E((t-m(26.23))/.25);return Z+D(`top:240px;opacity:${q};font-size:200px;letter-spacing:-.045em;transform:scale(${1.15-.15*q+.012*(t-m(26.23))})`,'TrioFit<u>24</u>','c lg')}
  if(sn(t,27.89,31.98)){let a=B((t-m(28.9))/.3),c=E((t-m(29.5))/.4),b=B((t-m(29.84))/.3),h=B((t-m(30.7))/.35),z=1+.06*Math.sin(Math.PI*Math.min(1,Math.max(0,h)));o=Z+bsl(t,27.9,t<m(30.3)?'Beslenmeyle <i>ilgili</i>':'Yanında <i>destek var</i>');
   if(t<m(28.9)+.02)return o+yuv(ik('Beslenme',230),540,740,200,B((t-m(27.95))/.3));
   return o+D(`left:400px;top:735px;width:${280*c}px;height:10px;border-radius:9px;background:#ffd21f`,'')+yuv(lu('goz',190),270,740,165,a*z)+yuv(ik('Zihin',180),810,740,165,b*z)+D(`left:60px;top:945px;width:420px;text-align:center;font-size:56px;opacity:${Math.min(1,a)}`,'Farkındalık')+D(`left:600px;top:945px;width:420px;text-align:center;font-size:56px;opacity:${Math.min(1,b)}`,'Dönüşüm')}
@@ -61,7 +61,6 @@ function on(t){let o='';if(t>=SON)return'';
  if(sn(t,8.78,10.61))o+=bb(t,8.95,'Tatlı mı?',90,1010,'#fff',-2)+bb(t,9.24,'Tuzlu mu?',585,1030,'#ffd21f',2);
  if(sn(t,14.98,18.99))o+=bsl(t,14.98,t<m(16.9)?'Biliyor <i>musun?</i>':'Düşünmeyiz <i>bile</i>',232);
  if(sn(t,18.99,23.08))o+=bb(t,21.05,'Yorgunum',80,980,'#fff',-3)+bb(t,21.35,'Sıkıldım',650,900,'#ffd21f',3)+bb(t,21.65,'Canım sıkkın',420,1080,'#fff',-1);
- if(sn(t,23.08,27.89))o+=D('left:0;top:1000px;width:1080px;height:920px;background:linear-gradient(transparent,#06110bc0 50%,#06110b)','');
  if(sn(t,23.08,27.89))o+=D(`top:1375px;opacity:${E((t-m(23.5))/.3)};font-family:IS;font-weight:400;font-size:92px;color:#ffd21f;text-shadow:0 4px 18px #000c`,'Zeynep Gökçen Düzova','c')+D('left:60px;top:1500px','TrioFit<u>24</u>','et');
  if(sn(t,31.98,35.09))o+=bsl(t,31.98,'Küçük <i>kriz anları</i>',232);if(sn(t,35.09,36.95))o+=bsl(t,35.09,'Birlikte <i>bakacağız</i>',232);
  if(t>=m(42.98))o+=bsl(t,42.98,'Yarın <i>tanışıyoruz</i>',232)+bb(t,44.3,'😊',120,420,'#fff',-4,120)+bb(t,44.55,'😔',430,520,'#ffd21f',2,120)+bb(t,44.8,'😤',740,410,'#fff',4,120);

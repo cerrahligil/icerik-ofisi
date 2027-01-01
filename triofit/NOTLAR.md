@@ -152,3 +152,4 @@
 - **Fotoğraf kuralı güncellendi:** fotoğrafı bu iş için kendisi gönderdi (pembe ceketli); "Ben Zeynep" bölümünde ve kapakta kullanıldı. Takip ekranında yine fotoğraf yok, yalnız TrioFit24 + isim. Fotoğraf depoya konmaz, yüzüne dokunulmaz (`foto.py` yalnız zemini ayırır).
 - Sıra: `zaman.py` (zaman.js üretir) → `gfx.js` → `ses.py` → `foto.py` → `kurgu.py ... parca` (4 parça aynı anda, sonra birleştir; ~1,5 dk).
 - Açık soru: son cümle "yarın tabağındaki duygularınla tanışıyoruz"; o konunun kaydı henüz gelmedi.
+- v6 + Kapak v4: Ferhat "Zeynep hocanın resmi yuvarlak daire içinde olsun" dedi. **Kural:** Zeynep Hanım'ın fotoğrafı hep sarı halkalı daire içinde, kendi zeminiyle gösterilir (videoda `kurgu.py`, kapakta `daire:{cy,r}`). `foto.py` artık gerekmiyor.
