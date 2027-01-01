@@ -146,3 +146,9 @@
 - Sonda sabit fotoğraflı `ortak/kapanis.py` kartı + "Takip et". Kapak: `kapak/kapak_vakit.js` (aynı fotoğraf). Söz "spor hocanım" ve "Beslenmede" diye yazıldı (kayıtta son ekler net değil).
 - Kapak v2: Ferhat "kapağı da videonun tarzıyla yap" dedi. `kapak/kapak_video_tarzi.js` (koyu yeşil, arkada büyük sarı kelime); A = sabit fotoğraf, B = videodan kare (`kapak/kare_kisi.py`, kare 106). Seçim Ferhat'ta.
 - Son kart v2: Ferhat "videonun sonunu da düzelt" dedi. Turuncu kart yerine videonun tarzı: koyu yeşil zemin, TrioFit24, aynı sabit fotoğraf, isim ve "Takip et". Gerçek çekim Esra videolarında bu son kullanılır.
+
+## Zeynep 1 v5: yeni tarz (`zeynep_01_yeni_tarz/`)
+- Ferhat aynı "Acıktın mı?" kaydını yeni bir fotoğrafla yeniden gönderdi: "bu temaya göre video hazırla". Meryem/Esra tarzı (koyu yeşil, sarı büyük kelime, kartlar, kutulu altyazı) + Coverr görüntüleri. 40 sn. Kapak v3: `kapak/kapak_video_tarzi.js` (metin ve foto JSON ile verilir).
+- **Fotoğraf kuralı güncellendi:** fotoğrafı bu iş için kendisi gönderdi (pembe ceketli); "Ben Zeynep" bölümünde ve kapakta kullanıldı. Takip ekranında yine fotoğraf yok, yalnız TrioFit24 + isim. Fotoğraf depoya konmaz, yüzüne dokunulmaz (`foto.py` yalnız zemini ayırır).
+- Sıra: `zaman.py` (zaman.js üretir) → `gfx.js` → `ses.py` → `foto.py` → `kurgu.py ... parca` (4 parça aynı anda, sonra birleştir; ~1,5 dk).
+- Açık soru: son cümle "yarın tabağındaki duygularınla tanışıyoruz"; o konunun kaydı henüz gelmedi.
