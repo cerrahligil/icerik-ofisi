@@ -1,0 +1,18 @@
+// node logo.js <cikti klasoru> <onizleme.png> : profil (yazisiz), tam logo (yazili), seffaf; SVG + PNG
+const{chromium}=require('playwright'),fs=require('fs');const[,,O,ON]=process.argv;
+const isaret=(h,g)=>{const beyin=(x,y,s)=>{const sol='M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z',kiv='M5.9 9.6c1.5-.2 2.6.5 2.9 1.9M6.1 15.6c1.3.5 2.6.1 3.3-1M8.7 5.9c.2 1 .9 1.6 1.9 1.7';
+ const y_=`<path d="${sol}" fill="#ffd21f"/><path d="${kiv}" fill="none" stroke="${g}" stroke-width="1.15" stroke-linecap="round"/>`;return `<g transform="translate(${x} ${y}) scale(${s})"><g transform="translate(-.45 0)">${y_}</g><g transform="translate(24.45 0) scale(-1 1)">${y_}</g></g>`};
+return `<rect x="196" y="221" width="54" height="130" rx="20" fill="${h}"/><rect x="262" y="186" width="68" height="200" rx="22" fill="${h}"/><rect x="670" y="186" width="68" height="200" rx="22" fill="${h}"/><rect x="750" y="221" width="54" height="130" rx="20" fill="${h}"/>
+<path d="M330 248H670V324H542V742a18 18 0 0 1-18 18H476a18 18 0 0 1-18-18V324H330Z" fill="#fff"/>
+<path d="M222 432C340 432 432 520 424 690C292 704 206 590 222 432Z" fill="#5fc86f"/><path d="M276 492C330 536 368 590 388 650" fill="none" stroke="${g}" stroke-width="17" stroke-linecap="round"/>${beyin(553,424,11.6)}`};
+const zem='<defs><radialGradient id="z" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#1c6e41"/><stop offset=".6" stop-color="#0f4428"/><stop offset="1" stop-color="#08251a"/></radialGradient></defs><rect width="1000" height="1000" fill="url(#z)"/>';
+const svg=(ic,z,vb='0 0 1000 1000')=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}">${z?zem:''}${ic}</svg>`;
+const yazi='<text x="500" y="838" text-anchor="middle" font-family="Inter" font-weight="800" font-size="150" letter-spacing="-7" fill="#fff">TrioFit<tspan fill="#ffd21f">24</tspan></text>';
+const S='#ffd21f',T='#ff8a5c',G='#125233',kucuk=h=>`<g transform="translate(500 400) scale(.76) translate(-500 -473)">${isaret(h,G)}</g>`,prof=h=>`<g transform="translate(500 500) scale(1.08) translate(-500 -480)">${isaret(h,G)}</g>`;
+const D={TrioFit24_Logo_Profil:svg(prof(S),1),TrioFit24_Logo_Tam:svg(kucuk(S)+yazi,1),TrioFit24_Logo_Seffaf:svg(kucuk(S)+yazi,0)};
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1080}});
+const cek=async(h,f,t)=>{await p.setContent('<style>*{margin:0}body{background:transparent}</style>'+h);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(150);await p.screenshot({path:f,omitBackground:t})};
+for(const[a,s]of Object.entries(D)){await cek(`<div style="width:1080px;height:1080px">${s}</div>`,`${O}/${a}.png`,true);fs.writeFileSync(__dirname+`/${a}.svg`,s)}
+const d=(s,w)=>`<div style="width:${w}px;height:${w}px;border-radius:50%;overflow:hidden;flex:none">${s}</div>`;
+if(ON){await p.setViewportSize({width:1500,height:1080});await cek(`<div style="background:#fff;width:1500px;height:1080px;font:600 30px Inter;color:#222;display:grid;grid-template-columns:repeat(3,1fr);place-items:center">${d(D.TrioFit24_Logo_Profil,430)}${d(D.TrioFit24_Logo_Tam,430)}${d(svg(prof(T),1),430)}<div style="display:flex;gap:26px;align-items:center">${d(D.TrioFit24_Logo_Profil,150)}${d(D.TrioFit24_Logo_Profil,64)}${d(D.TrioFit24_Logo_Profil,40)}</div><div style="width:400px;background:#0a1f15">${D.TrioFit24_Logo_Seffaf}</div><div style="display:flex;gap:26px;align-items:center">${d(svg(prof(T),1),150)}${d(svg(prof(T),1),64)}${d(svg(prof(T),1),40)}</div></div>`,ON,false)}
+await b.close()})()

@@ -1,0 +1,59 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:IS;src:url(InstrumentSerif-Italic.ttf)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;font-family:Inter;font-weight:800;color:#fff}
+#k{position:absolute;inset:0}.a{position:absolute}.c{left:0;width:1080px;text-align:center}
+.zem{inset:0;background:radial-gradient(900px 700px at 540px 560px,#12402a 0,#0a1f15 55%,#06110b 100%)}
+.gri{filter:grayscale(1) brightness(.8)}.zem:after{content:'';position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:54px 54px;-webkit-mask:radial-gradient(700px 700px at 540px 560px,#000,transparent)}
+i{padding:0 .06em 0 0;font-family:IS;font-weight:400;color:#ffd21f;font-size:1.22em;letter-spacing:-.01em}
+.bas{font-size:74px;letter-spacing:-.03em;line-height:1.05;text-shadow:0 0 34px #ffffff55}
+.alt{font-size:66px;letter-spacing:-.02em;text-shadow:0 4px 14px #000c,0 0 5px #000a;white-space:nowrap}
+.alt b{display:inline-block;padding:4px 12px;margin:0 2px;border-radius:12px;border:4px solid transparent;font-weight:800}
+.alt b.v{border-color:#ffd21f;background:#1c6e41cc;text-shadow:none}
+.ark{font-weight:900;letter-spacing:-.045em;line-height:1;background:linear-gradient(#ffe873,#ffc400);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 34px #ffd21f88)}
+.bal{padding:26px 40px;border-radius:44px;font-size:52px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;box-shadow:0 18px 50px #0008}
+.kr{border-radius:40px;background:linear-gradient(#1b4a33,#0f2d1f);border:3px solid #ffffff2e;text-align:center;box-shadow:0 18px 50px #0007}
+svg{fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.et{background:#1c6e41f5;border-radius:99px;font-size:42px;padding:8px 22px;line-height:1.2}.et u,.lg u{color:#ffd21f;text-decoration:none}
+</style><div id=k></div><script>
+const E=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)},B=x=>{x=Math.max(0,Math.min(1,x));return x==0?0:1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2)},L=(a,b,q)=>a+(b-a)*q;
+const IK={Beslenme:'<path d="M50 30C38 18 14 24 14 50c0 22 16 40 26 40 5 0 7-3 10-3s5 3 10 3c10 0 26-18 26-40 0-26-24-32-36-20zM50 30c0-10 4-18 14-22"/>',
+Spor:'<path d="M30 50h40M22 28v44M10 36v28M78 28v44M90 36v28"/>',Zihin:'<path d="M34 90V74H24c-4 0-6-3-5-7l2-9-8-3 9-16C24 20 38 10 54 10c20 0 34 14 34 33 0 14-8 22-14 28v19"/><path d="M54 62V44M54 48c-9 0-13-5-13-13 9 0 13 5 13 13zM54 42c0-8 5-13 13-13 0 9-5 13-13 13z"/>'};
+const AD=['Beslenme','Spor','Zihin'],ik=(a,s)=>`<svg width=${s} height=${s} viewBox="0 0 100 100">${IK[a]}</svg>`;
+const D=(s,h,c='')=>`<div class="a ${c}" style="${s}">${h}</div>`;
+const ok=(x,y,z)=>`<svg class=a style="left:${x}px;top:${y}px;transform:scale(${z});transform-origin:0 0;filter:drop-shadow(0 6px 10px #0009)" width=70 height=80 viewBox="0 0 70 80"><path d="M6 4l52 30-23 6-13 22z" fill="#fff" stroke="#111" stroke-width=4 /></svg>`;
+// altyazi: [kelime, sn, vurgu]; [satir, bitis]
+const Y=[[[['bilmiyorum',.95,1]],1.5],[[['Bu',1.58],['cümleleri',1.7],['çok',2.14],['duyduk,',2.4,1]],2.74],[[['o',2.74],['yüzden',2.92],['bir',3.24],['ekip',3.64,1],['olduk.',3.9]],4.4],
+[[['Burada',4.44],['hepimiz',4.7],['koçuz',5.2,1]],5.6],[[['ama',5.6,1]],5.95],[[['her',5.95],['birimizin',6.24]],6.76],[[['ayrı',6.76,1],['bir',7.1],['gücü',7.28,1],['var.',7.48]],7.74],
+[[['Ben',7.78],['Meryem',8.1,1],['Soylu,',8.54,1]],9.14],[[['beslenme',9.16,1],['koçuyum.',9.54]],10.08],[[['Hangimizden',10.12],['başlarsan',10.62,1],['başla.',11.1]],11.667]];
+// kisi yalniz kameraya baktigi anlarda: KP = kartin gorundugu araliklar, geri kalan bolumler tam ekran grafik
+const bol=t=>t>=1.42&&t<5||t>=5.53&&t<8.42||t>=10.42&&t<11.667,KP=[[3,4.13],[6.5,7.64],[10.97,99]],
+pr=t=>{for(const[a,b]of KP)if(t>=a&&t<b)return E((t-a)/.2)*(1-E((t-b+.16)/.16));return 0};
+const kartlar=(t,g,sec)=>AD.map((a,i)=>{let q=B((t-g[i])/.35),v=sec(i),x=78+i*314;return D(`left:${x}px;top:${450+(1-q)*90}px;width:296px;height:380px;opacity:${Math.min(1,q*1.5)};transform:scale(${(.85+.15*q)*(1+.05*v)});color:${v>.5?'#0c2417':'#fff'};${v>.5?'background:linear-gradient(#ffe25e,#ffc81a);border-color:#fff':''};padding-top:62px`,ik(a,150)+`<div style="font-size:50px;letter-spacing:-.03em;margin-top:44px">${a}</div>`,'kr')}).join('');
+function arka(t){
+ if(t<1.42){let q=E((t-.4)/.28),z=1+.03*(t-.4);return D(`top:${318-(1-q)*40}px;opacity:${q};font-size:164px;transform:scale(${z*(1.25-.25*q)})`,'NE YESEM?','c ark')}
+ if(t>=9.1&&t<10.42){let q=E((t-9.1)/.25)*(1-E((t-10.05)/.2));return D(`top:${312-(1-q)*40}px;opacity:${q};font-size:176px;transform:scale(${1.2-.2*q+.03*(t-9.1)})`,'BESLENME','c ark')}
+ if(t>=11.667){let u=t-11.667,q=E(u/.35),p=B((u-.2)/.35),c=E((u-.35)/.5),bs=u>.92,dd=1-.06*Math.exp(-Math.pow((u-.92)/.07,2));
+  return D('','','zem')+D(`top:640px;font-size:170px;letter-spacing:-.04em;opacity:${q};transform:scale(${.9+.1*q})`,'TrioFit<u>24</u>','c lg')+D(`top:872px;font-size:54px;font-weight:600;color:#dceee3;opacity:${q}`,'Beslenme · Spor · Zihin','c')
+  +D(`left:290px;top:1030px;width:500px;height:128px;border-radius:64px;text-align:center;line-height:122px;font-size:58px;letter-spacing:-.02em;opacity:${Math.min(1,p)};transform:scale(${p*dd});${bs?'background:#1c6e41;color:#fff;border:4px solid #ffd21f':'background:#ffd21f;color:#0c2417;border:4px solid #ffd21f'}`,bs?'✓ Takip ediliyor':'Takip et')+(u>.35?ok(L(900,752,c),L(1420,1118,c),1.25):'')}
+ if(!bol(t))return'';
+ let o='';const Z=D('','',t>=5.53&&t<5.95?'zem gri':'zem'),sar=h=>Z+`<div class=a style="inset:0;transform-origin:540px 560px;transform:translateY(${(1-pr(t))*250}px) scale(${1+.1*(1-pr(t))})">${h}</div>`;
+ if(t<5){let c=E((t-2.74)/.3);
+  if(c<1){let q=E((t-1.42)/.22);o+=D(`top:225px;opacity:${q*(1-E((t-2.7)/.12))}`,'Tanıdık <i>geldi mi?</i>','c bas');
+   [['Ne yesem bilmiyorum…',90,380,1.47,'#fff','#10291c'],['Bugün ne yesem?',400,530,1.8,'#ffd21f','#10291c'],['Yine ne yesem?',150,680,2.15,'#fff','#10291c']].forEach(([s,x,y,g,b,r],i)=>{let p=B((t-g)/.3);o+=D(`left:${x+(i%2?1:-1)*c*700}px;top:${y+(1-p)*40}px;background:${b};color:${r};opacity:${Math.min(1,p)*(1-c)};transform:scale(${.7+.3*p});transform-origin:${i%2?'100%':'0'} 100%;border-bottom-${i%2?'right':'left'}-radius:8px`,s,'bal')})}
+  if(t>2.7){let m=E((t-3.1)/.6),yk=B((t-3.64)/.4),q=E((t-2.8)/.3),R=L(235,150,m),d=(t-2.8)*.0;
+   o+=D(`top:225px;opacity:${E((t-2.86)/.25)}`,t<4.4?'Bir <i>ekip</i> olduk':'Burada <i>hepimiz</i>','c bas');
+   let G=[[0,-1],[-.87,.5],[.87,.5]],cy=655;
+   o+=`<svg class=a style="left:0;top:0;opacity:${q*.9};color:#ffd21f" width=1080 height=1920><path stroke-width=7 stroke-dasharray="1200" stroke-dashoffset="${1200*(1-E((t-3.3)/.6))}" d="M${G.map(([x,y])=>(540+x*R)+' '+(cy+y*R)).join('L')}Z"/></svg>`;
+   G.forEach(([x,y],i)=>{let p=B((t-2.8-i*.1)/.3),z=1+.07*Math.sin(Math.PI*Math.max(0,Math.min(1,(t-3.64)/.35)));o+=D(`left:${540+x*R-92}px;top:${cy+y*R-92}px;width:184px;height:184px;border-radius:50%;background:${['#1c6e41','#14563a','#23804d'][i]};border:5px solid ${yk>.3?'#ffd21f':'#ffffff55'};padding:40px 0 0 41px;transform:scale(${p*z});box-shadow:0 0 ${60*Math.min(1,Math.max(0,yk))}px #ffd21f66`,ik(AD[i],92))})}
+ }else if(t<5.95){let q=B((t-5.55)/.22);o+=D(`top:430px;font-size:300px;font-weight:900;letter-spacing:-.05em;opacity:${Math.min(1,q)};transform:scale(${.8+.2*q+.06*(t-5.55)})`,'ama','c')}
+ else if(t>=7.66&&t<8.42){let q=E((t-7.7)/.25),u=B((t-7.95)/.3);o+=D(`top:400px;font-size:84px;font-weight:600;opacity:${q}`,'Ben','c')+D(`top:510px;font-size:168px;letter-spacing:-.045em;opacity:${Math.min(1,u)};transform:scale(${.85+.15*u})`,'Meryem','c')+D(`top:670px;font-size:168px;opacity:${Math.min(1,u)};transform:scale(${.85+.15*u})`,'<i>Soylu</i>','c')}
+ else if(t<7.74){o+=D(`top:225px;opacity:${E((t-5.95)/.25)}`,'Her birinin <i>ayrı gücü</i>','c bas')+kartlar(t,[5.98,6.08,6.18],i=>t>6.7+i*.24&&t<6.7+i*.24+(i==2?.6:.24)?1:0)}
+ else{let s=t<10.68?-1:t<10.95?0:t<11.25?1:2,X=[226,540,854],h=(a,b,u)=>L(a,b,E(u/.24)),x=t<10.86?h(980,X[0],t-10.44):t<11.12?h(X[0],X[1],t-10.86):h(X[1],X[2],t-11.12);
+  o+=D(`top:225px`,'Kimden <i>başlayacaksın?</i>','c bas')+kartlar(t,[9,9,9],i=>i==s?1:0)+ok(x+72,L(900,765,E((t-10.44)/.24)),1.2)}
+ return sar(o)}
+function on(t){let o='';
+ if(t<11.667)o+=D('left:60px;top:1500px','TrioFit<u>24</u>','et');
+ for(const[S,b]of Y)if(t>=S[0][1]&&t<b&&!(t>=5.53&&t<5.95)&&!(t>=7.66&&t<8.42)){o+=D(`top:${bol(t)?905+325*(1-pr(t)):1180}px;font-size:${t>10.08?58:66}px;transform:scale(${.94+.06*E((t-S[0][1])/.15)})`,S.map(([k,s,v])=>`<b class="${v&&t>=s?'v':''}" style="opacity:${t>=s?1:.55}">${k}</b>`).join(''),'c alt')}
+ return o}
+window.render=(t,k)=>{if(k=='k'){document.getElementById('k').innerHTML=D('top:1130px;font-size:104px;text-shadow:0 6px 24px #000d,0 0 8px #000a','Tanıdık <i>geldi mi?</i>','c bas')+D('left:0;top:1300px;width:1080px;text-align:center','<span class=et style="font-size:58px;padding:14px 34px;display:inline-block">TrioFit<u>24</u></span>');return}document.getElementById('k').innerHTML=k=='b'?arka(t):on(t)}
+</script>
